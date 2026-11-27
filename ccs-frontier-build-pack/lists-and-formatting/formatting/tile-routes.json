@@ -1,6 +1,6 @@
 {
   "$schema": "https://developer.microsoft.com/json-schemas/sp/v2/tile-formatting.schema.json",
-  "height": 262,
+  "height": 236,
   "width": 380,
   "hideSelection": true,
   "fillHorizontally": true,
@@ -42,8 +42,8 @@
             "style": {
               "display": "=if([$IconImage] == '', 'none', 'block')",
               "width": "100%",
-              "height": "140px",
-              "flex": "0 0 140px",
+              "height": "120px",
+              "flex": "0 0 120px",
               "object-fit": "cover"
             }
           },
@@ -51,8 +51,8 @@
             "elmType": "div",
             "style": {
               "display": "=if([$IconImage] == '', 'block', 'none')",
-              "height": "140px",
-              "flex": "0 0 140px",
+              "height": "120px",
+              "flex": "0 0 120px",
               "background-color": "#1E0D3D"
             }
           },
