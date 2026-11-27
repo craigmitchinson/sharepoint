@@ -1,6 +1,6 @@
 {
   "$schema": "https://vega.github.io/schema/vega-lite/v5.json",
-  "description": "Technology radar: four rings (Adopt, Trial, Assess, Hold) and four quadrants, one numbered dot per technology, with the numbered list beside it. Fields: Number, Name, Quadrant (Agents and AI, Automation, Data and insight, Colleague experience), Ring (Adopt, Trial, Assess, Hold). Dots spread themselves within their ring and quadrant.",
+  "description": "Technology radar: four rings (Adopt, Trial, Assess, Hold) and four quadrants, one numbered dot per technology, with the numbered list beside it. Fields: Number, Name, Quadrant (Agents and AI, Automation, Data and insight, Colleague tools), Ring (Adopt, Trial, Assess, Hold). Dots spread themselves within their ring and quadrant.",
   "title": {
     "text": "Technology radar",
     "subtitle": "What we use, trial, assess or avoid · reviewed quarterly"
@@ -157,7 +157,7 @@
               "as": "ri"
             },
             {
-              "calculate": "indexof(['Automation','Agents and AI','Data and insight','Colleague experience'], datum.Quadrant)",
+              "calculate": "indexof(['Automation','Agents and AI','Data and insight','Colleague tools'], datum.Quadrant)",
               "as": "qi"
             },
             {
@@ -364,7 +364,7 @@
             "Agents and AI",
             "Automation",
             "Data and insight",
-            "Colleague experience"
+            "Colleague tools"
           ]
         },
         "x": {

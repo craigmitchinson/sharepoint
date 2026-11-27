@@ -92,25 +92,25 @@
  {
   "Number": 16,
   "Name": "Knowledge search",
-  "Quadrant": "Colleague experience",
+  "Quadrant": "Colleague tools",
   "Ring": "Adopt"
  },
  {
   "Number": 17,
   "Name": "Voice notes",
-  "Quadrant": "Colleague experience",
+  "Quadrant": "Colleague tools",
   "Ring": "Trial"
  },
  {
   "Number": 18,
   "Name": "One sign-in",
-  "Quadrant": "Colleague experience",
+  "Quadrant": "Colleague tools",
   "Ring": "Assess"
  },
  {
   "Number": 19,
   "Name": "Simulated customer practice",
-  "Quadrant": "Colleague experience",
+  "Quadrant": "Colleague tools",
   "Ring": "Assess"
  }
 ]

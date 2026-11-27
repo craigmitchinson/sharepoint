@@ -1,5 +1,7 @@
 # Frontier build guide
 
+> **27 November 2026.** The pages were rebuilt for SharePoint Online as built by a site owner. Follow `01a-build-without-admin.md` for the site, theme and navigation (there is no hub bar), and `02-page-build-sheets.md` for every page. Where this guide mentions hub association, a tenant theme or a Board view inside a page, the two files above take precedence. The Frontier mark, logo, title image and news thumbnails in `assets/` are the current mark. Labs are now 24/7 Customer Support, Customer Journey Transformation and Colleague Experience.
+
 Frontier is the CCS innovation forum: colleagues bring a problem, Frontier looks at it without a technology in mind, checks what CCS already runs, and tests the way most likely to improve the service, the speed or the risk, with evidence. What proves out is handed to a Lab through the CCS front door.
 
 No admin rights? Follow `01a-build-without-admin.md` for the site, theme (Purple), navigation and lists, then come back here for the pages and Power BI.
@@ -55,7 +57,7 @@ All on the communication site. Definitions in `lists-and-formatting/lists-fronti
 |---|---|---|
 | Ideas | Title, Outcome, Theme, Business area, The problem, Status (New, Shortlisted, Chosen, Parked) | Gallery "Most liked" sorted by likes, format `tile-ideas.json`; Status column `col-ideastatus.json`, Outcome `col-outcome.json`. Rating settings: Likes on |
 | Experiments | Title, Stage (Explore, Test, Decide, Handed over, Stopped), Outcome, Technology, Sponsor, Handed to, Outcome achieved (the measured result), Now, Experiment page, From idea | Board "Board" grouped by Stage, buckets in that order, format `tile-experiment-board.json` (outcome first, then technology and sponsor); gallery "Handed over", format `tile-handed-over.json`; Stage column `col-experimentstage.json` |
-| Radar | Title, Number, Quadrant (Agents and AI, Automation, Data and insight, Colleague experience), Ring (Adopt, Trial, Assess, Hold), Why | Source for the technology radar |
+| Radar | Title, Number, Quadrant (Agents and AI, Automation, Data and insight, Colleague tools), Ring (Adopt, Trial, Assess, Hold), Why | Source for the technology radar |
 | Methods (library) | Name, Method, Time needed | Templates: problem framing canvas, design sprint plan, experiment brief, shadow test results, synthetic data request |
 | Documents (library) | | One folder per experiment holding the published evidence |
 

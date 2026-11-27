@@ -118,14 +118,14 @@
    "Title": "One sign-in for every tool",
    "Stage": "Decide",
    "Technology": "Identity",
-   "SponsorArea": "Colleague Tooling",
+   "SponsorArea": "Colleague Experience",
    "Outcome": "Faster"
   },
   {
    "Title": "Complaint preparation agent",
    "Stage": "Handed over",
    "Technology": "Agent",
-   "HandedTo": "Automated Operations",
+   "HandedTo": "Customer Journey Transformation",
    "Outcome": "Lower risk",
    "Result": "Handlers start every complaint with the facts gathered and checked.",
    "NowStatus": "In shadow testing"
@@ -134,7 +134,7 @@
    "Title": "Knowledge search that answers",
    "Stage": "Handed over",
    "Technology": "Search, Language model",
-   "HandedTo": "Colleague Tooling",
+   "HandedTo": "Colleague Experience",
    "Outcome": "Faster",
    "Result": "Answers in 38 seconds on average, down from 59.",
    "NowStatus": "Live"
@@ -248,25 +248,25 @@
   {
    "Title": "Knowledge search",
    "Number": 16,
-   "Quadrant": "Colleague experience",
+   "Quadrant": "Colleague tools",
    "Ring": "Adopt"
   },
   {
    "Title": "Voice notes",
    "Number": 17,
-   "Quadrant": "Colleague experience",
+   "Quadrant": "Colleague tools",
    "Ring": "Trial"
   },
   {
    "Title": "One sign-in",
    "Number": 18,
-   "Quadrant": "Colleague experience",
+   "Quadrant": "Colleague tools",
    "Ring": "Assess"
   },
   {
    "Title": "Simulated customer practice",
    "Number": 19,
-   "Quadrant": "Colleague experience",
+   "Quadrant": "Colleague tools",
    "Ring": "Assess"
   }
  ]
