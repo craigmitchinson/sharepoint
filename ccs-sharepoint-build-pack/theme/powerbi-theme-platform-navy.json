@@ -1,14 +1,14 @@
 {
-  "name": "CCS platform-navy",
+  "name": "CCS platform",
   "dataColors": [
     "#243B6B",
     "#7C89A6",
     "#243B6B",
-    "#ACB5C7",
+    "#7C89A6",
     "#DFB866",
-    "#00838F",
-    "#18519D",
-    "#7C89A6"
+    "#ACB5C7",
+    "#ACB5C7",
+    "#1C2E53"
   ],
   "background": "#FFFFFF",
   "foreground": "#252423",
@@ -121,53 +121,6 @@
         "outspace": [
           {
             "color": {
-              "solid": {
-                "color": "#FFFFFF"
-              }
-            }
-          }
-        ]
-      }
-    },
-    "tableEx": {
-      "*": {
-        "grid": [
-          {
-            "gridHorizontal": true,
-            "gridHorizontalColor": {
-              "solid": {
-                "color": "#EDEBE9"
-              }
-            },
-            "gridVertical": false,
-            "rowPadding": 8
-          }
-        ],
-        "columnHeaders": [
-          {
-            "fontColor": {
-              "solid": {
-                "color": "#3B3A39"
-              }
-            },
-            "fontFamily": "Segoe UI Semibold",
-            "fontSize": 11,
-            "backColor": {
-              "solid": {
-                "color": "#FFFFFF"
-              }
-            }
-          }
-        ],
-        "values": [
-          {
-            "fontSize": 12,
-            "fontColor": {
-              "solid": {
-                "color": "#252423"
-              }
-            },
-            "backColorSecondary": {
               "solid": {
                 "color": "#FFFFFF"
               }

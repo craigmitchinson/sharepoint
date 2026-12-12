@@ -26,10 +26,11 @@ In the theme designer, add the colours below with + Add color (custom colour, ty
 | Theme name | Colours to add | Combinations (background / accent) |
 |---|---|---|
 | CCS platform | #243B6B, #15223E, #D8DCE4, #ACB5C7 | #FFFFFF / #243B6B · #D8DCE4 / #243B6B · #243B6B / #FFFFFF · #15223E / #ACB5C7 |
-| CCS Automated Operations | #CE143D, #470C1E, #F6D5DC, #ECA6B5 | #FFFFFF / #CE143D · #F6D5DC / #A11030 · #CE143D / #FFFFFF · #470C1E / #ECA6B5 |
-| CCS 24x7 Services | #B84C14, #5C260A, #FBE3D5, #F2BC9C | #FFFFFF / #B84C14 · #FBE3D5 / #8F3A0E · #B84C14 / #FFFFFF · #5C260A / #F2BC9C |
-| CCS Colleague Tooling | #18519D, #0E2F5B, #D5E0ED, #A7BDDA | #FFFFFF / #18519D · #D5E0ED / #133F7A · #18519D / #FFFFFF · #0E2F5B / #A7BDDA |
-| CCS Data & Insights | #00838F, #004C53, #D1E9EB, #9ED0D4 | #FFFFFF / #00838F · #D1E9EB / #006670 · #00838F / #FFFFFF · #004C53 / #9ED0D4 |
+| CCS 24/7 Customer Support | #C8401A, #24100C, #FCEBE4, #F4B9A3 | #FFFFFF / #C8401A · #FCEBE4 / #8A2A0E · #C8401A / #FFFFFF · #24100C / #F4B9A3 |
+| CCS Colleague Experience | #0B7A69, #06382F, #E0F4EF, #9FDCCE | #FFFFFF / #0B7A69 · #E0F4EF / #085C4F · #0B7A69 / #FFFFFF · #06382F / #9FDCCE |
+| CCS Customer Journey Transformation | #CE143D, #4A0816, #FBE7EB, #ECA6B5 | #FFFFFF / #CE143D · #FBE7EB / #A11030 · #CE143D / #FFFFFF · #4A0816 / #ECA6B5 |
+| CCS Data | #A6168F, #3F0836, #F8E4F4, #E3A6D8 | #FFFFFF / #A6168F · #F8E4F4 / #7D106B · #A6168F / #FFFFFF · #3F0836 / #E3A6D8 |
+| CCS Payments | #1B4FC4, #0A1F52, #E3EAFB, #A9BEF1 | #FFFFFF / #1B4FC4 · #E3EAFB / #143B94 · #1B4FC4 / #FFFFFF · #0A1F52 / #A9BEF1 |
 | CCS Frontier | #4F2391, #1E0D3D, #EDE6F7, #D3C3EE | #FFFFFF / #4F2391 · #EDE6F7 / #4F2391 · #4F2391 / #FFFFFF · #1E0D3D / #BBA3EA |
 
 The first colour is the primary (buttons, links, active navigation). The combinations become the section backgrounds you pick when editing a page: white, Soft (light tint), Strong (primary) and Dark (the title-image ground). Where the page build sheets say Neutral, use the grey section background if the theme still offers it, or white.

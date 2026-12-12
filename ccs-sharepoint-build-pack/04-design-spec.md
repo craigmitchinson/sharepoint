@@ -1,5 +1,7 @@
 # Design spec
 
+> **December 2026.** The estate is being built by a site owner with no admin help, so `01a-build-without-admin.md` and `05-page-build-sheets/` are the working instructions and take precedence over this file. There are no hubs, no tenant themes and no provisioning scripts in that route. Labs are now 24/7 Customer Support (ember), Colleague Experience (seafoam), Customer Journey Transformation (crimson), Data (magenta) and Payments (sapphire). Ember, seafoam, magenta and sapphire are provisional colours until the final Lab marks arrive.
+
 Everything needed to match the designs exactly. SharePoint controls some sizes itself (title area heights, section padding, navigation); where it does, the spec names the setting to use rather than a pixel value.
 
 ## Canvas and grid
@@ -53,16 +55,16 @@ LBG theme colours and tonal steps. Steps run 1 (lightest) to 6 (darkest); step 4
 | Family | 1 | 2 | 3 | 4 | 5 | 6 | Used for |
 |---|---|---|---|---|---|---|---|
 | Navy | #D8DCE4 | #ACB5C7 | #7C89A6 | #243B6B | #1C2E53 | #15223E | CCS platform; structure everywhere: the Cs of the mark, footer, suite bar, secondary chart series |
-| Crimson | #F6D5DC | #ECA6B5 | #E2728B | #CE143D | #A11030 | #770C23 | Automated Operations Lab and its teams (title image ground #470C1E) |
-| Burnt orange | #FBE3D5 | #F2BC9C | #E58A5A | #B84C14 | #8F3A0E | #5C260A | 24x7 Services Lab and its teams |
-| Blue | #D5E0ED | #A7BDDA | #7497C4 | #18519D | #133F7A | #0E2F5B | Colleague Tooling Lab and its teams |
-| Teal | #D1E9EB | #9ED0D4 | #66B5BC | #00838F | #006670 | #004C53 | Data & Insights Lab and its teams |
+| Crimson | #F6D5DC | #ECA6B5 | #E2728B | #CE143D | #A11030 | #770C23 | Customer Journey Transformation Lab and its teams (title image ground #470C1E) |
+| Burnt orange | #FBE3D5 | #F2BC9C | #E58A5A | #B84C14 | #8F3A0E | #5C260A | 24/7 Customer Support Lab and its teams |
+| Blue | #D5E0ED | #A7BDDA | #7497C4 | #18519D | #133F7A | #0E2F5B | Colleague Experience Lab and its teams |
+| Teal | #D1E9EB | #9ED0D4 | #66B5BC | #00838F | #006670 | #004C53 | Data Lab and its teams |
 | Purple | #EDE6F7 | #D3C3EE | #7A4CC4 | #4F2391 | #2E1458 | #1E0D3D | Frontier (mark on dark: #9370DB and #BBA3EA; radar rings #D9C9EE, #E5DAF3, #EFE8F8, #F7F4FC) |
 | Gold | #F5EAD1 | #EAD29E | #DFB866 | #C98900 | #9D6B00 | #754F00 | Single highlight on every site: "Next" and "Building" |
 
-Text 4.5:1 or better on white: every step 4 passes (burnt orange 5.1:1, teal 4.6:1).
+Text 4.5:1 or better on white: every step 4 passes (ember 5.1:1, teal 4.6:1).
 
-Status pills (light fill, dark text, the same on every site): Live or done #E3F1DF / #39682E; in progress or Pilot #DDE3EF / #273860; long-build #F6DFD5 / #6B3415; problem #F6D5DC / #A11030; next or Building #F5EAD1 / #754F00. Lab pills (Tools list "Used by"): 24x7 Services #FBE3D5 / #5C260A, Automated Operations #D8DCE4 / #1C2E53, Colleague Tooling #D5E0ED / #133F7A, Data & Insights #D1E9EB / #006670. Frontier stage pills: Explore #EDE6F7 / #4F2391, Test #DDE3EF / #273860, Decide #F5EAD1 / #754F00, Handed over #E3F1DF / #39682E, Stopped #F3F2F1 / #605E5C.
+Status pills (light fill, dark text, the same on every site): Live or done #E3F1DF / #39682E; in progress or Pilot #DDE3EF / #273860; long-build #F6DFD5 / #6B3415; problem #F6D5DC / #A11030; next or Building #F5EAD1 / #754F00. Lab pills (Tools list "Used by"): 24/7 Customer Support #FBE3D5 / #5C260A, Customer Journey Transformation #D8DCE4 / #1C2E53, Colleague Experience #D5E0ED / #133F7A, Data #D1E9EB / #006670. Frontier stage pills: Explore #EDE6F7 / #4F2391, Test #DDE3EF / #273860, Decide #F5EAD1 / #754F00, Handed over #E3F1DF / #39682E, Stopped #F3F2F1 / #605E5C.
 
 Neutrals: headings #252423, body #323130, secondary #605E5C, lines #EDEBE9 and #E1DFDD, Neutral section background #F3F2F1.
 
@@ -71,10 +73,10 @@ Neutrals: headings #252423, body #323130, secondary #605E5C, lines #EDEBE9 and #
 | Site | SharePoint theme (`theme/`) | Power BI theme | Deneb config | Site logo | Title image (Image layout pages) |
 |---|---|---|---|---|---|
 | CCS | `sharepoint-theme-platform-navy.json` | `powerbi-theme-platform-navy.json` | `ccs-config-platform-navy.json` | `footer-logo-ccs-platform-light_300x300.png` | `title-area-platform-navy_2560x1440.png` |
-| Automated Operations Lab and teams | `sharepoint-theme-automated-operations.json` | `powerbi-theme-automated-operations.json` | `ccs-config-automated-operations.json` | `lab-mark-automated-operations_300x300.png` | `title-area-lab-automated-operations_2560x1440.png`; team Home `title-area-hero-navy_2560x1440.png` |
-| 24x7 Services Lab and teams | `sharepoint-theme-24x7-services.json` | `powerbi-theme-24x7-services.json` | `ccs-config-24x7-services.json` | `lab-mark-24x7-services_300x300.png` | `title-area-lab-24x7-services_2560x1440.png` |
-| Colleague Tooling Lab and teams | `sharepoint-theme-colleague-tooling.json` | `powerbi-theme-colleague-tooling.json` | `ccs-config-colleague-tooling.json` | `lab-mark-colleague-tooling_300x300.png` | `title-area-lab-colleague-tooling_2560x1440.png` |
-| Data & Insights Lab and teams | `sharepoint-theme-data-and-insights.json` | `powerbi-theme-data-and-insights.json` | `ccs-config-data-and-insights.json` | `lab-mark-data-and-insights_300x300.png` | `title-area-lab-data-and-insights_2560x1440.png` |
+| Customer Journey Transformation Lab and teams | `sharepoint-theme-crimson.json` | `powerbi-theme-crimson.json` | `ccs-config-automated-operations.json` | `lab-mark-automated-operations_300x300.png` | `title-area-lab-customer-journey-transformation_2560x1440.png`; team Home `title-area-hero-navy_2560x1440.png` |
+| 24/7 Customer Support Lab and teams | `sharepoint-theme-ember.json` | `powerbi-theme-ember.json` | `ccs-config-24x7-services.json` | `lab-mark-24x7-services_300x300.png` | `title-area-lab-customer-support_2560x1440.png` |
+| Colleague Experience Lab and teams | `sharepoint-theme-seafoam.json` | `powerbi-theme-seafoam.json` | `ccs-config-colleague-tooling.json` | `lab-mark-colleague-tooling_300x300.png` | `title-area-lab-colleague-experience_2560x1440.png` |
+| Data Lab and teams | `sharepoint-theme-magenta.json` | `powerbi-theme-magenta.json` | `ccs-config-data-and-insights.json` | `lab-mark-data-and-insights_300x300.png` | `title-area-lab-data_2560x1440.png` |
 | Frontier | `sharepoint-theme-frontier.json` | `powerbi-theme-frontier.json` | `ccs-config-frontier.json` | `site-logo-frontier_300x300.png` | `title-area-frontier_2560x1440.png` |
 
 Team sites inherit their Lab hub's theme. News thumbnails: `news-thumb-lab-{lab}_1200x675.png` for Lab news, `news-thumb-navy` and `news-thumb-light` for CCS, `news-thumb-frontier` and `news-thumb-frontier-light` for Frontier.
@@ -119,14 +121,14 @@ Every file in `assets/`, with its size and use. The Deneb previews are in `06-po
 | `assets/backgrounds/news-thumb-frontier-light_1200x675.svg` | SVG | 1200 × 675 | News thumbnails |
 | `assets/backgrounds/news-thumb-frontier_1200x675.png` | PNG | 1200 × 675 | News thumbnails |
 | `assets/backgrounds/news-thumb-frontier_1200x675.svg` | SVG | 1200 × 675 | News thumbnails |
-| `assets/backgrounds/news-thumb-lab-24x7-services_1200x675.png` | PNG | 1200 × 675 | News thumbnails |
-| `assets/backgrounds/news-thumb-lab-24x7-services_1200x675.svg` | SVG | 1200 × 675 | News thumbnails |
-| `assets/backgrounds/news-thumb-lab-automated-operations_1200x675.png` | PNG | 1200 × 675 | News thumbnails |
-| `assets/backgrounds/news-thumb-lab-automated-operations_1200x675.svg` | SVG | 1200 × 675 | News thumbnails |
-| `assets/backgrounds/news-thumb-lab-colleague-tooling_1200x675.png` | PNG | 1200 × 675 | News thumbnails |
-| `assets/backgrounds/news-thumb-lab-colleague-tooling_1200x675.svg` | SVG | 1200 × 675 | News thumbnails |
-| `assets/backgrounds/news-thumb-lab-data-and-insights_1200x675.png` | PNG | 1200 × 675 | News thumbnails |
-| `assets/backgrounds/news-thumb-lab-data-and-insights_1200x675.svg` | SVG | 1200 × 675 | News thumbnails |
+| `assets/backgrounds/news-thumb-lab-customer-support_1200x675.png` | PNG | 1200 × 675 | News thumbnails |
+| `assets/backgrounds/news-thumb-lab-customer-support_1200x675.svg` | SVG | 1200 × 675 | News thumbnails |
+| `assets/backgrounds/news-thumb-lab-customer-journey-transformation_1200x675.png` | PNG | 1200 × 675 | News thumbnails |
+| `assets/backgrounds/news-thumb-lab-customer-journey-transformation_1200x675.svg` | SVG | 1200 × 675 | News thumbnails |
+| `assets/backgrounds/news-thumb-lab-colleague-experience_1200x675.png` | PNG | 1200 × 675 | News thumbnails |
+| `assets/backgrounds/news-thumb-lab-colleague-experience_1200x675.svg` | SVG | 1200 × 675 | News thumbnails |
+| `assets/backgrounds/news-thumb-lab-data_1200x675.png` | PNG | 1200 × 675 | News thumbnails |
+| `assets/backgrounds/news-thumb-lab-data_1200x675.svg` | SVG | 1200 × 675 | News thumbnails |
 | `assets/backgrounds/news-thumb-light_1200x675.png` | PNG | 1200 × 675 | News thumbnails |
 | `assets/backgrounds/news-thumb-light_1200x675.svg` | SVG | 1200 × 675 | News thumbnails |
 | `assets/backgrounds/news-thumb-navy_1200x675.png` | PNG | 1200 × 675 | News thumbnails |
@@ -137,14 +139,14 @@ Every file in `assets/`, with its size and use. The Deneb previews are in `06-po
 | `assets/backgrounds/title-area-frontier_2560x1440.svg` | SVG | 2560 × 1440 | Title area, Image layout: Frontier Home and Showcase |
 | `assets/backgrounds/title-area-hero-navy_2560x1440.png` | PNG | 2560 × 1440 | Title area, Image layout: team Home |
 | `assets/backgrounds/title-area-hero-navy_2560x1440.svg` | SVG | 2560 × 1440 | Title area, Image layout: team Home |
-| `assets/backgrounds/title-area-lab-24x7-services_2560x1440.png` | PNG | 2560 × 1440 | Title area, Image layout: that Lab's Home and its teams' Our Lab work |
-| `assets/backgrounds/title-area-lab-24x7-services_2560x1440.svg` | SVG | 2560 × 1440 | Title area, Image layout: that Lab's Home and its teams' Our Lab work |
-| `assets/backgrounds/title-area-lab-automated-operations_2560x1440.png` | PNG | 2560 × 1440 | Title area, Image layout: that Lab's Home and its teams' Our Lab work |
-| `assets/backgrounds/title-area-lab-automated-operations_2560x1440.svg` | SVG | 2560 × 1440 | Title area, Image layout: that Lab's Home and its teams' Our Lab work |
-| `assets/backgrounds/title-area-lab-colleague-tooling_2560x1440.png` | PNG | 2560 × 1440 | Title area, Image layout: that Lab's Home and its teams' Our Lab work |
-| `assets/backgrounds/title-area-lab-colleague-tooling_2560x1440.svg` | SVG | 2560 × 1440 | Title area, Image layout: that Lab's Home and its teams' Our Lab work |
-| `assets/backgrounds/title-area-lab-data-and-insights_2560x1440.png` | PNG | 2560 × 1440 | Title area, Image layout: that Lab's Home and its teams' Our Lab work |
-| `assets/backgrounds/title-area-lab-data-and-insights_2560x1440.svg` | SVG | 2560 × 1440 | Title area, Image layout: that Lab's Home and its teams' Our Lab work |
+| `assets/backgrounds/title-area-lab-customer-support_2560x1440.png` | PNG | 2560 × 1440 | Title area, Image layout: that Lab's Home and its teams' Our Lab work |
+| `assets/backgrounds/title-area-lab-customer-support_2560x1440.svg` | SVG | 2560 × 1440 | Title area, Image layout: that Lab's Home and its teams' Our Lab work |
+| `assets/backgrounds/title-area-lab-customer-journey-transformation_2560x1440.png` | PNG | 2560 × 1440 | Title area, Image layout: that Lab's Home and its teams' Our Lab work |
+| `assets/backgrounds/title-area-lab-customer-journey-transformation_2560x1440.svg` | SVG | 2560 × 1440 | Title area, Image layout: that Lab's Home and its teams' Our Lab work |
+| `assets/backgrounds/title-area-lab-colleague-experience_2560x1440.png` | PNG | 2560 × 1440 | Title area, Image layout: that Lab's Home and its teams' Our Lab work |
+| `assets/backgrounds/title-area-lab-colleague-experience_2560x1440.svg` | SVG | 2560 × 1440 | Title area, Image layout: that Lab's Home and its teams' Our Lab work |
+| `assets/backgrounds/title-area-lab-data_2560x1440.png` | PNG | 2560 × 1440 | Title area, Image layout: that Lab's Home and its teams' Our Lab work |
+| `assets/backgrounds/title-area-lab-data_2560x1440.svg` | SVG | 2560 × 1440 | Title area, Image layout: that Lab's Home and its teams' Our Lab work |
 | `assets/backgrounds/title-area-platform-navy_2560x1440.png` | PNG | 2560 × 1440 | Title area, Image layout: CCS Home |
 | `assets/backgrounds/title-area-platform-navy_2560x1440.svg` | SVG | 2560 × 1440 | Title area, Image layout: CCS Home |
 | `assets/icons/icon-copilot-sparkle.svg` | SVG | 24 × 24 | Interface icon |

@@ -8,10 +8,10 @@ Run once per site, as an owner of that site, with PnP.PowerShell 2.x and an Entr
 your tenant has approved for PnP (pass its client ID). Run against test sites first.
 
   ./Provision-Lists.ps1 -Site Platform      -Url https://contoso.sharepoint.com/sites/ccs -ClientId <app-id> -SeedData
-  ./Provision-Lists.ps1 -Site Lab           -Url https://contoso.sharepoint.com/sites/ccs-autoops -ClientId <app-id> -SeedData
+  ./Provision-Lists.ps1 -Site Lab           -Url https://contoso.sharepoint.com/sites/ccs-journeys -ClientId <app-id> -SeedData
   ./Provision-Lists.ps1 -Site Frontier      -Url https://contoso.sharepoint.com/sites/ccs-frontier -ClientId <app-id> -SeedData
-  ./Provision-Lists.ps1 -Site 'Team business' -Url https://contoso.sharepoint.com/sites/ccs-autoops-services -ClientId <app-id>
-  ./Provision-Lists.ps1 -Site 'Team private'  -Url https://contoso.sharepoint.com/sites/ccs-autoops-services-team -ClientId <app-id>
+  ./Provision-Lists.ps1 -Site 'Team business' -Url https://contoso.sharepoint.com/sites/ccs-journeys-services -ClientId <app-id>
+  ./Provision-Lists.ps1 -Site 'Team private'  -Url https://contoso.sharepoint.com/sites/ccs-journeys-services-team -ClientId <app-id>
 
 Board and gallery views can't be created by script with the board layout, so create them in the
 browser (names in lists.json, 'views'), then run again with -ApplyCardFormats.

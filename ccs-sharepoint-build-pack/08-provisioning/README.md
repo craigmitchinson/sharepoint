@@ -1,8 +1,10 @@
 # Provisioning
 
+> **December 2026.** The estate is being built by a site owner with no admin help, so `01a-build-without-admin.md` and `05-page-build-sheets/` are the working instructions and take precedence over this file. There are no hubs, no tenant themes and no provisioning scripts in that route. Labs are now 24/7 Customer Support (ember), Colleague Experience (seafoam), Customer Journey Transformation (crimson), Data (magenta) and Payments (sapphire). Ember, seafoam, magenta and sapphire are provisional colours until the final Lab marks arrive.
+
 | Script | Does | Run as |
 |---|---|---|
-| `Provision-Sites.ps1` | Adds the six tenant themes; creates the CCS hub, the four Lab hubs and Frontier; joins each Lab hub to CCS and associates Frontier with CCS; creates one team business site and joins it to its Lab; sets Compact headers, logos and each site's theme; creates and registers the BrandAssets organisation assets library | SharePoint admin |
+| `Provision-Sites.ps1` | Adds the six tenant themes; creates the CCS hub, the five Lab hubs and Frontier; joins each Lab hub to CCS and associates Frontier with CCS; creates one team business site and joins it to its Lab; sets Compact headers, logos and each site's theme; creates and registers the BrandAssets organisation assets library | SharePoint admin |
 | `Provision-Lists.ps1` | For one site at a time: every list in `07-lists-and-formatting/lists.json` for that site, with columns, content types, views, column formats, item-level permissions on Requests, Likes on Ideas and optional seed rows; applies the card formats once the board and gallery views exist; prints the four front-door form links on CCS | Owner of that site |
 
 Both need PnP.PowerShell 2.x and an Entra app registration approved for PnP in your tenant. Run against a test tenant first.

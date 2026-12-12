@@ -1,14 +1,14 @@
 {
-  "name": "CCS frontier",
+  "name": "CCS Frontier",
   "dataColors": [
     "#4F2391",
     "#7C89A6",
     "#243B6B",
-    "#ACB5C7",
+    "#7A4CC4",
     "#DFB866",
-    "#00838F",
-    "#18519D",
-    "#7A4CC4"
+    "#D3C3EE",
+    "#ACB5C7",
+    "#2E1458"
   ],
   "background": "#FFFFFF",
   "foreground": "#252423",
@@ -121,53 +121,6 @@
         "outspace": [
           {
             "color": {
-              "solid": {
-                "color": "#FFFFFF"
-              }
-            }
-          }
-        ]
-      }
-    },
-    "tableEx": {
-      "*": {
-        "grid": [
-          {
-            "gridHorizontal": true,
-            "gridHorizontalColor": {
-              "solid": {
-                "color": "#EDEBE9"
-              }
-            },
-            "gridVertical": false,
-            "rowPadding": 8
-          }
-        ],
-        "columnHeaders": [
-          {
-            "fontColor": {
-              "solid": {
-                "color": "#3B3A39"
-              }
-            },
-            "fontFamily": "Segoe UI Semibold",
-            "fontSize": 11,
-            "backColor": {
-              "solid": {
-                "color": "#FFFFFF"
-              }
-            }
-          }
-        ],
-        "values": [
-          {
-            "fontSize": 12,
-            "fontColor": {
-              "solid": {
-                "color": "#252423"
-              }
-            },
-            "backColorSecondary": {
               "solid": {
                 "color": "#FFFFFF"
               }

@@ -1,5 +1,5 @@
 <#
-Creates the CCS estate: the CCS platform hub, the four Lab hubs, Frontier, and one Lab's team
+Creates the CCS estate: the CCS platform hub, the five Lab hubs, Frontier, and one Lab's team
 business site. Registers the hubs, joins each Lab hub to CCS, associates Frontier with CCS, joins
 the team site to its Lab, adds the six tenant themes, applies each site's theme and logo, sets
 Compact headers and registers the BrandAssets organisation assets library.
@@ -32,10 +32,10 @@ $ccs   = "$root/sites/ccs"
 
 # Every Lab: address code, title, theme file and logo
 $labs = @(
-  @{ Code = '247';      Title = '24x7 Services Lab';        Theme = '24x7-services';        Logo = 'lab-mark-24x7-services_300x300.png' },
-  @{ Code = 'autoops';  Title = 'Automated Operations Lab'; Theme = 'automated-operations'; Logo = 'lab-mark-automated-operations_300x300.png' },
-  @{ Code = 'tooling';  Title = 'Colleague Tooling Lab';    Theme = 'colleague-tooling';    Logo = 'lab-mark-colleague-tooling_300x300.png' },
-  @{ Code = 'insights'; Title = 'Data & Insights Lab';      Theme = 'data-and-insights';    Logo = 'lab-mark-data-and-insights_300x300.png' }
+  @{ Code = '247';      Title = '24/7 Customer Support Lab';        Theme = '24x7-services';        Logo = 'lab-mark-24x7-services_300x300.png' },
+  @{ Code = 'autoops';  Title = 'Customer Journey Transformation Lab'; Theme = 'automated-operations'; Logo = 'lab-mark-automated-operations_300x300.png' },
+  @{ Code = 'tooling';  Title = 'Colleague Experience Lab';    Theme = 'colleague-tooling';    Logo = 'lab-mark-colleague-tooling_300x300.png' },
+  @{ Code = 'insights'; Title = 'Data Lab';      Theme = 'data-and-insights';    Logo = 'lab-mark-data-and-insights_300x300.png' }
 )
 $lab = $labs | Where-Object { $_.Code -eq $LabCode }
 if (-not $lab) { throw "Unknown LabCode $LabCode. Use one of: $($labs.Code -join ', ')" }

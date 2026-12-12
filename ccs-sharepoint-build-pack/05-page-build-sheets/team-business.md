@@ -1,172 +1,175 @@
-# Team business site: Automated Services (`/sites/ccs-autoops-services`)
+# Automated Services business site: page build sheets
 
-Theme: CCS automated-operations (crimson (inherited from the Lab hub)). Header: Compact layout · site title shown.
-Hub navigation: Automated Operations Lab hub (associated with the CCS platform hub). Links: About the Lab, Automated Services, Agent Engineering, Process Intelligence, Front door, CCS platform.
-Site navigation: Home, What we deliver, Our people, What we can do, Trust and controls ↗, Our Lab work, Contact us.
-Footer: Colleague & Customer Service Contact the team Trust and controls How we count value.
+Built as a site owner in SharePoint Online: standard sections (one, two or three columns, one-third left or right), standard web parts, list and view formatting JSON. No hub, no tenant theme, no custom web part.
+Section backgrounds come from the site theme: None (white), Soft, Strong and Dark. List and document library web parts always keep a white background, so they sit on white sections.
+A List web part shows only lists on its own site, grows with its list and never shows a scroll bar. Home pages use views with an item limit and a See all link.
+The same notes, with the JSON to copy, are on every page of the design: open the page on the Claude canvas, or from `design/offline/index.html`, and use the purple markers.
+Every other team copies these sheets with its own names, Lab theme and figures.
 
-Each table lists the page top to bottom. "Web part and settings" is exactly what to add; "Content" is the opening of the copy as designed (open the page in the offline copy for every word). Background: None is white, Neutral is the grey section background, Soft and Strong are the theme section backgrounds.
+## Business site · Home
 
-## Home
+Address: `/sites/ccs-journeys-services (home page)` · Design: `design/offline/pages/Main.html`
 
-Address: `/sites/ccs-autoops-services` · Design: `Main` in the offline copy and on the canvas.
+| Where | Web part | Settings | JSON |
+|---|---|---|---|
+| Title | Title area | 1. Edit the page, select the title area, choose layout Image and title. 2. Change image: Brand library, backgrounds/title-area-crimson_2560x1440.png. Leave the focal point in the centre: the image is flat colour with the mark on the right, so the title always has a clear ground. 3. Alignment: Left. Turn on Show text block above title and type: Automated Services · a team in the Customer Journey Transformation Lab. 4. Turn off Show published date and remove the author. |  |
+| Section 1, column 1 | Text web part | 1. Add a Text web part. 2. Headings use the Heading 2 and Heading 3 styles; body copy is Normal text. Type the copy as shown. 3. One paragraph, Normal text. |  |
+| Section 1, column 2 | Button web part and Text web part | 1. Add a Button web part. Label: Contact us. Alignment: Left. 2. Link: the Contact us page. 3. Add a Text web part under it with one line at size 15. |  |
+| Section 2, column 1 | Text web part | 1. Add a Text web part. 2. Headings use the Heading 2 and Heading 3 styles; body copy is Normal text. Type the copy as shown. 3. Line 1: the figure at size 68, bold. Type the unit after it at size 24 in the lightest theme colour. 4. Line 2: Normal text. Line 3: a link at size 15. 5. These are typed, so anyone can update a figure in seconds. Update them monthly from the estate report; use published figures only. |  |
+| Section 2, column 2 | Text web part | 1. Add a Text web part. 2. Headings use the Heading 2 and Heading 3 styles; body copy is Normal text. Type the copy as shown. 3. Line 1: the figure at size 68, bold. Type the unit after it at size 24 in the lightest theme colour. 4. Line 2: Normal text. Line 3: a link at size 15. 5. These are typed, so anyone can update a figure in seconds. Update them monthly from the estate report; use published figures only. |  |
+| Section 2, column 3 | Text web part | 1. Add a Text web part. 2. Headings use the Heading 2 and Heading 3 styles; body copy is Normal text. Type the copy as shown. 3. Line 1: the figure at size 68, bold. Type the unit after it at size 24 in the lightest theme colour. 4. Line 2: Normal text. Line 3: a link at size 15. 5. These are typed, so anyone can update a figure in seconds. Update them monthly from the estate report; use published figures only. |  |
+| Section 3 | Text web part | 1. Add a Text web part. 2. Headings use the Heading 2 and Heading 3 styles; body copy is Normal text. Type the copy as shown. 3. Heading 2. |  |
+| Section 3 | Quick links web part | 1. Add a Quick links web part. Layout: Button. Show descriptions: on. Show icons: on, icon on the left. Button appearance: Outline. 2. Clear the web part title. 3. Add four links, one per route. For each: the title, the description as shown, and an icon picked from the built-in icon list. 4. Quick links takes the site theme colours by itself and reflows to the column width, so there is no JSON and nothing to line up. 5. Each link opens the matching form of the Requests list on the CCS site: open that list, choose New, pick the request type, and copy the address. 6. Four cards sit four across in a one-column section and wrap two by two on narrower screens. It is one web part, so SharePoint does the spacing. |  |
+| Section 4 | Text web part | 1. Add a Text web part. 2. Headings use the Heading 2 and Heading 3 styles; body copy is Normal text. Type the copy as shown. 3. Heading 2, then one line at size 15 with a link to What we can do. |  |
+| Section 4 | List web part · Capabilities, view Featured | 1. In the Capabilities list, create a view named Featured: layout Gallery, filter Featured is equal to Yes, sorted by SortOrder. Show these columns, because formatting can only read columns the view includes: Title, Description, Example, Featured, SortOrder. 2. In Edit view set Item limit to 3 and choose Limit the total number of items returned, so the page stays the same length as the list grows. 3. View menu, Format current view, Advanced mode. Paste the JSON below and save. 4. On the page add a List web part: list Capabilities, view Featured, size Autosize. Turn off the command bar and See all, and clear the web part title. 5. A list web part grows with its list and never shows a scroll bar of its own. It always keeps a white background, so it sits on a white section. 6. The Capabilities list is a list on this site (Automated Services). A List web part can only show a list from its own site. 7. Cards are 372 wide and stretch to fill the row, so three sit across a one-column section. | `tile-capabilities.json` |
+| Section 5, column 1 | News web part | 1. Add a News web part. Source: This site. Layout: List. Number of posts: 3. 2. Title: Outcome stories. 3. Turn off Show author and Show views, keep Show date. 4. Each post uses the dark or the light site thumbnail from backgrounds until it has a photo or screenshot of its own. Alternate them. 5. Write every headline as the outcome, with the number in it where there is one. |  |
+| Section 5, column 2 | People web part | 1. Add a People web part, layout Descriptive. Title: Who to talk to. 2. Add each person by name; photo, name and job title come from their profile. 3. Type the one-line description under each person. The circle shows their photo, or their initials in a colour SharePoint picks. |  |
 
-| # | Background | Layout | Web part and settings | Content |
-|---|---|---|---|---|
-| Title | Image `title-area-hero-navy_2560x1440.png` | Full width | Title area · Image layout · topic header on | Automated Services · a team in the Automated Operations Lab Our digital workforce takes the routine work off your teams. |
-| 1 | None | One column | Text web part · lead | So colleagues spend their time on the decisions that need them. How can we help? |
-|  |  |  | Quick links web part · Button layout, descriptions on · links open each Requests form | Ask a question About any automation, app, agent or this site. Reply in 2 working days. Report a problem Something isn't working as it should. Triage in 1 working day. Change something What it does, when it runs, or a sys |
-| 2 | Neutral | One column | Embed web part · Power BI secure embed, row-level security by business area, iframe height 220 | Cases completed 512k ▲ 9% vs last year Capacity returned 78 FTE Time back to your teams Value delivered £3.5m 3.1x what it costs to run Cost per case £0.27 By hand: £4.60 |
-| 3 | None | One column | List web part · Capabilities · view: Featured (gallery) | What we can do for you All capabilities |
-| 4 | None | Two columns | Power BI web part · 16:9 report page | Cases completed by business area Year to date, all areas Insurance 512k Pensions 389k Investments 254k Shared services 87k 1.24m Total cases 142 Automations live 96.4% Completed first time |
-|  |  |  | News web part · list layout | How claims triage gave handlers back 310 hours a week Insurance Operations · 12 Sep Pension transfers: from three systems to one check Pensions Operations · 28 Aug Our first agent goes into shadow testing Automated Servi |
-| 5 | Neutral | One column | People web part · descriptive layout | PO [Name] Lead Product Owner · new work and priorities EL [Name] Engineering Lead · platforms, cost and delivery SL [Name] Service Team lead · anything already live |
+## Business site · What we deliver
 
-## What we deliver
+Address: `/sites/ccs-journeys-services/SitePages/what-we-deliver.aspx` · Design: `design/offline/pages/Deliver.html`
 
-Address: `SitePages/what-we-deliver.aspx` · Design: `Deliver` in the offline copy and on the canvas.
+| Where | Web part | Settings | JSON |
+|---|---|---|---|
+| Title | Title area | 1. Edit the page, select the title area, choose layout Plain, alignment Left. 2. Turn on Show text block above title and type: What we deliver. 3. Turn off Show published date and remove the author. |  |
+| Section 1, column 1 | Text web part | 1. Add a Text web part. 2. Headings use the Heading 2 and Heading 3 styles; body copy is Normal text. Type the copy as shown. |  |
+| Section 1, column 2 | Button web part and Text web part | 1. Add a Button web part. Label: See your area’s statement. Alignment: Left. 2. Link: the Value statement page. 3. Add a Text web part under it with one line at size 15. |  |
+| Section 2, column 1 | Image web part, then Power BI web part | 1. Until the report is published: Image web part with a placeholder PNG from the Brand library, alt text "Placeholder: {visual name}". 2. When the report is live: delete the image and add the Power BI web part with the report page link. Turn off the navigation pane, filter pane and action bar. 3. One Power BI web part holds the whole visual, so nothing inside it has to be lined up by hand in SharePoint. 4. Report page: Value against run cost, 16:9. |  |
+| Section 2, column 2 | Image web part, then Power BI web part | 1. Until the report is published: Image web part with a placeholder PNG from the Brand library, alt text "Placeholder: {visual name}". 2. When the report is live: delete the image and add the Power BI web part with the report page link. Turn off the navigation pane, filter pane and action bar. 3. One Power BI web part holds the whole visual, so nothing inside it has to be lined up by hand in SharePoint. 4. Report page: Cost per case, 16:9. |  |
+| Section 3 | Text web part | 1. Add a Text web part. 2. Headings use the Heading 2 and Heading 3 styles; body copy is Normal text. Type the copy as shown. 3. Heading 2. |  |
+| Section 3 | List web part · Stories, view Cards | 1. In the Stories list, create a view named Cards: layout Gallery, sorted by SortOrder. Show these columns, because formatting can only read columns the view includes: Title, Business area, Before, After, Quote, SortOrder. 2. In Edit view set Item limit to 3 and choose Limit the total number of items returned, so the page stays the same length as the list grows. 3. View menu, Format current view, Advanced mode. Paste the JSON below and save. 4. On the page add a List web part: list Stories, view Cards, size Autosize. Turn off the command bar and See all, and clear the web part title. 5. A list web part grows with its list and never shows a scroll bar of its own. It always keeps a white background, so it sits on a white section. 6. The Stories list must be on this site: a List web part only shows lists from its own site. Create it here with the same columns as the one in the pack. 7. Cards are 372 wide and stretch to fill the row, so three sit across. | `tile-stories.json` |
+| Section 4 | Text web part | 1. Add a Text web part. 2. Headings use the Heading 2 and Heading 3 styles; body copy is Normal text. Type the copy as shown. 3. Heading 2, then Normal text. |  |
+| Section 4 | Quick links web part | 1. Add a Quick links web part. Layout: Button. Show descriptions: on. Show icons: on, icon on the left. Button appearance: Outline. 2. Clear the web part title. 3. Add one link per business area. For each: the title, the description as shown, and an icon picked from the built-in icon list. 4. Quick links takes the site theme colours by itself and reflows to the column width, so there is no JSON and nothing to line up. 5. Each link opens the Solutions catalogue on the CCS site, filtered to that area. In the Solutions list create a view per area (Live in Insurance, and so on) and link to it. 6. The catalogue lives on the CCS site and a List web part cannot show a list from another site, so this page links to it instead of trying to embed it. |  |
+| Section 4 | Text web part | 1. Add a Text web part. 2. Headings use the Heading 2 and Heading 3 styles; body copy is Normal text. Type the copy as shown. 3. One line at size 15. |  |
+| Section 5 | Text web part | 1. Add a Text web part. 2. Headings use the Heading 2 and Heading 3 styles; body copy is Normal text. Type the copy as shown. 3. Heading 2. |  |
+| Section 5 | Image web part, then Power BI web part | 1. Until the report is published: Image web part with a placeholder PNG from the Brand library, alt text "Placeholder: {visual name}". 2. When the report is live: delete the image and add the Power BI web part with the report page link. Turn off the navigation pane, filter pane and action bar. 3. One Power BI web part holds the whole visual, so nothing inside it has to be lined up by hand in SharePoint. 4. Report page: a table visual, one row per hero journey, with the example linking to its solution page. |  |
+| Section 6, column 1 | Text web part | 1. Add a Text web part. 2. Headings use the Heading 2 and Heading 3 styles; body copy is Normal text. Type the copy as shown. 3. Heading 3, a bulleted list, then one line at size 15. |  |
+| Section 6, column 2 | Text web part | 1. Add a Text web part. 2. Headings use the Heading 2 and Heading 3 styles; body copy is Normal text. Type the copy as shown. 3. Heading 3, then Normal text. |  |
 
-| # | Background | Layout | Web part and settings | Content |
-|---|---|---|---|---|
-| Title | Plain | Full width | Title area · Plain layout · topic header on | What we deliver What we deliver, and what it returns. |
-| 1 | None | One column | Text web part · lead paragraph | The value our automations hold today, where it lands, and what changed for the teams who use them. We count value only once an automation is live and measured, and stop counting it if it stops holding. |
-| 2 | None | Two columns | Power BI web part · 16:9 report page | Value against run cost By quarter Q1 25 Q2 25 Q3 25 Q4 25 Q1 26 Q2 26 Value Run cost |
-|  |  |  | Power BI web part · 16:9 report page | Cost per case Automated, against the same case done by hand (the line marks the cost by hand) Insurance £0.27 Pensions £0.38 Investments £0.29 Shared services £0.24 Average £0.31 automated against £4.80 by hand Microsoft |
-| 3 | Neutral | One column | List web part · Stories (gallery) | What changed for the teams we work with |
-| 4 | None | Three columns | Embed web part · Solutions list on CCS, view URL with ?env=WebViewList (the List web part only shows lists on its own site) · view: Live in Insurance | Insurance |
-|  |  |  | Embed web part · Solutions list on CCS, view URL with ?env=WebViewList (the List web part only shows lists on its own site) · view: Live in Pensions | Pensions |
-|  |  |  | Embed web part · Solutions list on CCS, view URL with ?env=WebViewList (the List web part only shows lists on its own site) · view: Live in Investments | Investments |
-| 5 | Neutral | One column | Power BI web part · table visual, links to each solution page | Hero journey Area Live solutions Cases this year Value this year For example Make a claim Insurance 31 284k £1.4m Claims triage Change a policy Insurance 18 141k £0.6m Policy amendments Transfer a pension Pensions 22 96k |
-| 6 | Neutral | Two columns | Text web part | How we count value |
-|  |  |  | Text web part | Why it lasts |
+## Business site · Our people
 
-## Our people
+Address: `/sites/ccs-journeys-services/SitePages/our-people.aspx` · Design: `design/offline/pages/Team.html`
 
-Address: `SitePages/our-people.aspx` · Design: `Team` in the offline copy and on the canvas.
+| Where | Web part | Settings | JSON |
+|---|---|---|---|
+| Title | Title area | 1. Edit the page, select the title area, choose layout Plain, alignment Left. 2. Turn on Show text block above title and type: Our people. 3. Turn off Show published date and remove the author. |  |
+| Section 1, column 1 | Text web part | 1. Add a Text web part. 2. Headings use the Heading 2 and Heading 3 styles; body copy is Normal text. Type the copy as shown. |  |
+| Section 1, column 2 | Button web part and Text web part | 1. Add a Button web part. Label: Talk to us. Alignment: Left. 2. Link: the Contact us page. 3. Add a Text web part under it with one line at size 15. |  |
+| Section 2 | Text web part | 1. Add a Text web part. 2. Headings use the Heading 2 and Heading 3 styles; body copy is Normal text. Type the copy as shown. 3. Heading 2. |  |
+| Section 2 | List web part · Skills, view Cards | 1. In the Skills list, create a view named Cards: layout Gallery, sorted by SortOrder. Show these columns, because formatting can only read columns the view includes: Title, Headcount, Description, SortOrder. 2. View menu, Format current view, Advanced mode. Paste the JSON below and save. 3. On the page add a List web part: list Skills, view Cards, size Autosize. Turn off the command bar; leave See all on, and clear the web part title. 4. A list web part grows with its list and never shows a scroll bar of its own. It always keeps a white background, so it sits on a white section. 5. The Skills list is a list on this site (Automated Services). A List web part can only show a list from its own site. 6. Cards are 372 wide and stretch to fill the row: three across, two rows. 7. Headcount is a number column the Engineering Lead updates when the team changes. | `tile-skills.json` |
+| Section 3, column 1 | Text web part | 1. Add a Text web part. 2. Headings use the Heading 2 and Heading 3 styles; body copy is Normal text. Type the copy as shown. 3. Heading 3, a bulleted list, then one line at size 15. |  |
+| Section 3, column 2 | Image web part, then Power BI web part | 1. Until the report is published: Image web part with a placeholder PNG from the Brand library, alt text "Placeholder: {visual name}". 2. When the report is live: delete the image and add the Power BI web part with the report page link. Turn off the navigation pane, filter pane and action bar. 3. One Power BI web part holds the whole visual, so nothing inside it has to be lined up by hand in SharePoint. 4. Report page: Primary skillsets, fed from the Skills list. |  |
+| Section 4 | People web part | 1. Add a People web part, layout Descriptive. Title: Who to talk to. 2. Add each person by name; photo, name and job title come from their profile. 3. Type the one-line description under each person. The circle shows their photo, or their initials in a colour SharePoint picks. 4. Six people at most. A structure chart, if one is ever needed, is a single Image web part, not a custom layout. |  |
+| Section 5 | Text web part | 1. Add a Text web part. 2. Headings use the Heading 2 and Heading 3 styles; body copy is Normal text. Type the copy as shown. 3. Heading 2. |  |
+| Section 5 | List web part · Quotes, view Cards | 1. In the Quotes list, create a view named Cards: layout Gallery, sorted by SortOrder. Show these columns, because formatting can only read columns the view includes: Title (the person), Role, Quote, SortOrder. 2. In Edit view set Item limit to 3 and choose Limit the total number of items returned, so the page stays the same length as the list grows. 3. View menu, Format current view, Advanced mode. Paste the JSON below and save. 4. On the page add a List web part: list Quotes, view Cards, size Autosize. Turn off the command bar and See all, and clear the web part title. 5. A list web part grows with its list and never shows a scroll bar of its own. It always keeps a white background, so it sits on a white section. 6. The Quotes list must be on this site: a List web part only shows lists from its own site. | `tile-quotes.json` |
 
-| # | Background | Layout | Web part and settings | Content |
-|---|---|---|---|---|
-| Title | Plain | Full width | Title area · Plain layout · topic header on | Our people 37 specialists who know your processes and the platforms behind them. |
-| 1 | None | One column | Text web part · lead paragraph | Every person has one primary skillset. Together they cover the whole journey, from finding the work to keeping it running. |
-| 2 | None | One column | List web part · Skills (gallery) | The skills we bring |
-| 3 | Neutral | Two columns | Text web part | How we are organised |
-|  |  |  | Power BI web part · 16:9 report page | Primary skillsets Across the Service Team and build squads Digital Worker · 15 AI engineering · 9 Power Platform · 6 Certified developers 24 Blue Prism and Microsoft Years running the estate 7 Since 2019 Microsoft Power |
-| 4 | None | One column | People web part · descriptive layout | PO [Name] Lead Product Owner EL [Name] Engineering Lead SA [Name] Lead Solution Architect CJ [Name] Lead Customer Journey Manager LI [Name] Lead Integrator PO [Name] Product Owner, build squads SL [Name] Service Team lea |
-| 5 | Neutral | One column | List web part · Quotes (gallery) | In their own words |
-| 6 | None | One column | Image web part · lab family strip, 2408 × 240 |  |
+## Business site · What we can do
 
-## What we can do
+Address: `/sites/ccs-journeys-services/SitePages/what-we-can-do.aspx` · Design: `design/offline/pages/Platforms.html`
 
-Address: `SitePages/what-we-can-do.aspx` · Design: `Platforms` in the offline copy and on the canvas.
+| Where | Web part | Settings | JSON |
+|---|---|---|---|
+| Title | Title area | 1. Edit the page, select the title area, choose layout Plain, alignment Left. 2. Turn on Show text block above title and type: What we can do. 3. Turn off Show published date and remove the author. |  |
+| Section 1, column 1 | Text web part | 1. Add a Text web part. 2. Headings use the Heading 2 and Heading 3 styles; body copy is Normal text. Type the copy as shown. |  |
+| Section 1, column 2 | Button web part and Text web part | 1. Add a Button web part. Label: Bring us something new. Alignment: Left. 2. Link: the Contact us page. 3. Add a Text web part under it with one line at size 15. |  |
+| Section 2 | Text web part | 1. Add a Text web part. 2. Headings use the Heading 2 and Heading 3 styles; body copy is Normal text. Type the copy as shown. 3. Heading 2. |  |
+| Section 2 | List web part · Capabilities, view All | 1. In the Capabilities list, create a view named All: layout Gallery, sorted by SortOrder. Show these columns, because formatting can only read columns the view includes: Title, Description, Example, Featured, SortOrder. 2. View menu, Format current view, Advanced mode. Paste the JSON below and save. 3. On the page add a List web part: list Capabilities, view All, size Autosize. Turn off the command bar; leave See all on, and clear the web part title. 4. A list web part grows with its list and never shows a scroll bar of its own. It always keeps a white background, so it sits on a white section. 5. The Capabilities list is a list on this site (Automated Services). A List web part can only show a list from its own site. 6. Cards are 372 wide and stretch to fill the row: three across, two rows. | `tile-capabilities.json` |
+| Section 3, column 1 | Text web part | 1. Add a Text web part. 2. Headings use the Heading 2 and Heading 3 styles; body copy is Normal text. Type the copy as shown. 3. Heading 2, then two paragraphs of Normal text. |  |
+| Section 3, column 2 | Image web part | 1. Add an Image web part with six-layers-automated-services_1584x720.png from the Brand library. 2. The diagram is one picture, so it never needs lining up in SharePoint. Alt text: the six layers, and that this team builds in the middle two. 3. The highlighted layers use the site theme colour. Re-export the picture if the layers change. |  |
+| Section 4 | Text web part | 1. Add a Text web part. 2. Headings use the Heading 2 and Heading 3 styles; body copy is Normal text. Type the copy as shown. 3. Heading 2. |  |
+| Section 4 | List web part · Platforms, view Cards | 1. In the Platforms list, create a view named Cards: layout Gallery, sorted by SortOrder. Show these columns, because formatting can only read columns the view includes: Title, Description, Status, SortOrder. 2. View menu, Format current view, Advanced mode. Paste the JSON below and save. 3. On the page add a List web part: list Platforms, view Cards, size Autosize. Turn off the command bar; leave See all on, and clear the web part title. 4. A list web part grows with its list and never shows a scroll bar of its own. It always keeps a white background, so it sits on a white section. 5. The Platforms list is a list on this site (Automated Services). A List web part can only show a list from its own site. 6. Cards are 586 wide and stretch to fill the row, so two sit across a one-column section. 7. Status choices: Live, Pilot, Next, Planned. The pill colour is set by the JSON. | `tile-platforms.json` |
 
-| # | Background | Layout | Web part and settings | Content |
-|---|---|---|---|---|
-| Title | Plain | Full width | Title area · Plain layout · topic header on | What we can do What we can do for your area. |
-| 1 | None | One column | Text web part · lead paragraph | What we build is used within hero journeys, the division's priority customer journeys. These are the six things we are asked to do most, and the platforms we do them on. |
-| 2 | None | One column | List web part · Capabilities · view: All (gallery) | Capabilities |
-| 3 | Neutral | One column | Image web part · 2408 × 940, one column |  |
-| 4 | None | One column | List web part · Platforms (gallery) | Platforms we build on |
+## Business site · Contact us (the front door)
 
-## Our Lab work
+Address: `/sites/ccs-journeys-services/SitePages/contact-us.aspx` · Design: `design/offline/pages/WorkWithUs.html`
 
-Address: `SitePages/our-lab-work.aspx` · Design: `Lab` in the offline copy and on the canvas.
+| Where | Web part | Settings | JSON |
+|---|---|---|---|
+| Title | Title area | 1. Edit the page, select the title area, choose layout Plain, alignment Left. 2. Turn on Show text block above title and type: Contact us. 3. Turn off Show published date and remove the author. |  |
+| Section 1, column 1 | Text web part | 1. Add a Text web part. 2. Headings use the Heading 2 and Heading 3 styles; body copy is Normal text. Type the copy as shown. |  |
+| Section 1, column 2 | Button web part and Text web part | 1. Add a Button web part. Label: Raise an incident. Alignment: Left. 2. Link: the ServiceNow incident form, with the assignment group IA-Automation-Support filled in. 3. Add a Text web part under it at size 15. The urgent route sits beside the title so nobody has to look for it. |  |
+| Section 2 | Quick links web part | 1. Add a Quick links web part. Layout: Button. Show descriptions: on. Show icons: on, icon on the left. Button appearance: Outline. 2. Clear the web part title. 3. Add four links, one per route. For each: the title, the description as shown, and an icon picked from the built-in icon list. 4. Quick links takes the site theme colours by itself and reflows to the column width, so there is no JSON and nothing to line up. 5. Each link opens the matching form of the Requests list on the CCS site: open that list, choose New, pick the request type, and copy the address. 6. Four cards sit four across in a one-column section and wrap two by two on narrower screens. It is one web part, so SharePoint does the spacing. |  |
+| Section 3, column 1 | Text web part | 1. Add a Text web part. 2. Headings use the Heading 2 and Heading 3 styles; body copy is Normal text. Type the copy as shown. 3. Heading 2, then Normal text. |  |
+| Section 3, column 1 | Button web part · SharePoint agent | 1. On this site select Copilot in the top right, open the agent menu and choose Create an agent. 2. Sources: this site (Site Pages, Capabilities, Platforms, Documents) and the Solutions list on the CCS site. 3. Paste the name, description, instructions and starter prompts below, then save. SharePoint stores it as Ask Automated Services.agent in Site Assets, Copilots. 4. As site owner, set it as the approved agent for this site, so it is what visitors get from the Copilot button. 5. Link the button to the .agent file: opening that file opens the agent. 6. A SharePoint agent answers and links; it cannot create a request. The person raises the request from the link it gives them. 7. Visitors need a Microsoft 365 Copilot licence, or your organisation needs pay-as-you-go agents switched on by an admin. Check before you publish this section. | `Agent set-up text` |
+| Section 3, column 2 | Text web part | 1. Add a Text web part. 2. Headings use the Heading 2 and Heading 3 styles; body copy is Normal text. Type the copy as shown. 3. First line in capitals, size 12, bold. Then three lines of Normal text, one question each. |  |
+| Section 4, column 1 | Text web part | 1. Add a Text web part. 2. Headings use the Heading 2 and Heading 3 styles; body copy is Normal text. Type the copy as shown. 3. Heading 3, then a numbered list. |  |
+| Section 4, column 2 | Text web part | 1. Add a Text web part. 2. Headings use the Heading 2 and Heading 3 styles; body copy is Normal text. Type the copy as shown. 3. Heading 3, then Normal text. |  |
+| Section 4, column 2 | Button web part | 1. Add a Button web part. Label: See your requests. Alignment: Left. 2. Link: the My requests view of the Requests list on the CCS site (filter Created By is equal to [Me]). 3. The Requests list lives on the CCS site, so one front door serves every team. A List web part cannot show a list from another site, which is why this is a link and not a table on the page. |  |
+| Section 5 | People web part | 1. Add a People web part, layout Descriptive. Title: Talk to a person. 2. Add each person by name; photo, name and job title come from their profile. 3. Type the one-line description under each person. The circle shows their photo, or their initials in a colour SharePoint picks. |  |
+| Sections 6 to 9 | Collapsible sections | 1. Each question is its own one-column section. In the section settings turn on Make this section collapsible. 2. Section display name: the question. Heading level 3. Turn on the divider line. Default display: collapsed, except the first. 3. Inside each section add a Text web part with the answer. |  |
 
-| # | Background | Layout | Web part and settings | Content |
-|---|---|---|---|---|
-| Title | Image `title-area-lab-automated-operations_2560x1440.png` | Full width | Title area · Image layout · topic header on | Automated Operations Lab Our part in the Automated Operations Lab. |
-| 1 | None | One column | Text web part · lead paragraph | Automated Services is one of the teams in the Automated Operations Lab. The Lab's own site covers its full programme; this page covers what we are building for it, inside our own team and budget. |
-| 2 | None | One column | Image web part · animated GIF, 760 × 760, plays once and rests on the finished mark |  |
-|  |  |  | Text web part | Agents prepare, people decide |
-|  |  |  | Text web part | Prove it before it goes live |
-|  |  |  | Text web part | Build once, use everywhere |
-| 3 | Neutral | One column | Embed web part · Programme list (gallery view, dark cards) on the Lab hub, view URL with ?env=WebViewList (the List web part only shows lists on its own site) | What's coming |
-| 4 | None | Three columns | Text web part | A hero journey to measure |
-|  |  |  | Text web part | A process still being designed |
-|  |  |  | Text web part | A team to pilot the dashboard |
+## Business site · Contact us, with the site agent open
 
-## Contact us
+Address: `/sites/ccs-journeys-automated-services/SitePages/contact-us.aspx (same page, with the Copilot pane open)` · Design: `design/offline/pages/AgentContact.html`
 
-Address: `SitePages/contact-us.aspx` · Design: `WorkWithUs` in the offline copy and on the canvas.
+| Where | Web part | Settings | JSON |
+|---|---|---|---|
+| Title | Title area | 1. Edit the page, select the title area, choose layout Plain, alignment Left. 2. Turn on Show text block above title and type: Contact us. 3. Turn off Show published date and remove the author. |  |
+| Section 1, column 1 | Text web part | 1. Add a Text web part. 2. Headings use the Heading 2 and Heading 3 styles; body copy is Normal text. Type the copy as shown. |  |
+| Section 1, column 2 | Button web part and Text web part | 1. Add a Button web part. Label: Raise an incident. Alignment: Left. 2. Link: the ServiceNow incident form, with the assignment group IA-Automation-Support filled in. 3. Add a Text web part under it at size 15. The urgent route sits beside the title so nobody has to look for it. |  |
+| Section 2 | Quick links web part | 1. Add a Quick links web part. Layout: Button. Show descriptions: on. Show icons: on, icon on the left. Button appearance: Outline. 2. Clear the web part title. 3. Add four links, one per route. For each: the title, the description as shown, and an icon picked from the built-in icon list. 4. Quick links takes the site theme colours by itself and reflows to the column width, so there is no JSON and nothing to line up. 5. Each link opens the matching form of the Requests list on the CCS site: open that list, choose New, pick the request type, and copy the address. 6. Four cards sit four across in a one-column section and wrap two by two on narrower screens. It is one web part, so SharePoint does the spacing. |  |
+| Section 3, column 1 | Text web part | 1. Add a Text web part. 2. Headings use the Heading 2 and Heading 3 styles; body copy is Normal text. Type the copy as shown. 3. Heading 2, then Normal text. |  |
+| Section 3, column 1 | Button web part · SharePoint agent | 1. On this site select Copilot in the top right, open the agent menu and choose Create an agent. 2. Sources: this site (Site Pages, Capabilities, Platforms, Documents) and the Solutions list on the CCS site. 3. Paste the name, description, instructions and starter prompts below, then save. SharePoint stores it as Ask Automated Services.agent in Site Assets, Copilots. 4. As site owner, set it as the approved agent for this site, so it is what visitors get from the Copilot button. 5. Link the button to the .agent file: opening that file opens the agent. 6. A SharePoint agent answers and links; it cannot create a request. The person raises the request from the link it gives them. 7. Visitors need a Microsoft 365 Copilot licence, or your organisation needs pay-as-you-go agents switched on by an admin. Check before you publish this section. | `Agent set-up text` |
+| Section 3, column 2 | Text web part | 1. Add a Text web part. 2. Headings use the Heading 2 and Heading 3 styles; body copy is Normal text. Type the copy as shown. 3. First line in capitals, size 12, bold. Then three lines of Normal text, one question each. |  |
+| Section 4, column 1 | Text web part | 1. Add a Text web part. 2. Headings use the Heading 2 and Heading 3 styles; body copy is Normal text. Type the copy as shown. 3. First line typed in capitals: size 12, bold, theme colour. Then Heading 3 and Normal text. |  |
+| Section 4, column 2 | Text web part | 1. Add a Text web part. 2. Headings use the Heading 2 and Heading 3 styles; body copy is Normal text. Type the copy as shown. 3. First line typed in capitals: size 12, bold, theme colour. Then Heading 3 and Normal text. |  |
+| Section 4, column 3 | Text web part | 1. Add a Text web part. 2. Headings use the Heading 2 and Heading 3 styles; body copy is Normal text. Type the copy as shown. 3. First line typed in capitals: size 12, bold, theme colour. Then Heading 3 and Normal text. |  |
+| Section 5, column 1 | Text web part | 1. Add a Text web part. 2. Headings use the Heading 2 and Heading 3 styles; body copy is Normal text. Type the copy as shown. 3. Heading 3, then a numbered list. |  |
+| Section 5, column 2 | Text web part | 1. Add a Text web part. 2. Headings use the Heading 2 and Heading 3 styles; body copy is Normal text. Type the copy as shown. 3. Heading 3, then Normal text. |  |
+| Section 5, column 2 | Button web part | 1. Add a Button web part. Label: See your requests. Alignment: Left. 2. Link: the My requests view of the Requests list on the CCS site (filter Created By is equal to [Me]). 3. The Requests list lives on the CCS site, so one front door serves every team. A List web part cannot show a list from another site, which is why this is a link and not a table on the page. |  |
+| Section 6 | People web part | 1. Add a People web part, layout Descriptive. Title: Talk to a person. 2. Add each person by name; photo, name and job title come from their profile. 3. Type the one-line description under each person. The circle shows their photo, or their initials in a colour SharePoint picks. |  |
+| Sections 7 to 10 | Collapsible sections | 1. Each question is its own one-column section. In the section settings turn on Make this section collapsible. 2. Section display name: the question. Heading level 3. Turn on the divider line. Default display: collapsed, except the first. 3. Inside each section add a Text web part with the answer. |  |
 
-| # | Background | Layout | Web part and settings | Content |
-|---|---|---|---|---|
-| Title | Plain | Full width | Title area · Plain layout · topic header on | Contact us How can we help? |
-| 1 | None | One column | Text web part · lead paragraph | Four ways in, whatever the automation, app, agent or service. Each one opens a short form, and you can follow every request you raise in "Your requests" below. |
-| 2 | Soft | One column | Section background: Soft (theme) · Text web part and Button web part | Is a live automation stopping customers or colleagues right now? Raise an incident in ServiceNow to IA-Automation-Support. That reaches our on-call engineer straight away. Raise an incident |
-| 3 | None | One column | Quick links web part · Button layout, descriptions on · links open each Requests form | Ask a question About any automation, app, agent or this site. Reply in 2 working days. Report a problem Something isn't working as it should. Triage in 1 working day. Change something What it does, when it runs, or a sys |
-| 4 | Neutral | One-third left | One-third left section · Image web part (mark, 64 px) / Text web part and Button web part linking to the CCS agent | Not sure which route? Ask the CCS agent. Describe your process in a sentence or two. It checks what we already run, sizes it roughly and starts the right request for you. A person still decides. Ask the CCS agent |
-| 5 | Neutral | One column | Embed web part · Requests list, view My requests (read own items only) on CCS, view URL with ?env=WebViewList (the List web part only shows lists on its own site) | Your requests |
-| 6 | None | Two columns | Text web part | What happens next |
-|  |  |  | People web part · compact layout | PO [Name] Lead Product Owner · new work EL [Name] Engineering Lead · cost and delivery SL [Name] Service Team lead · anything live |
+## Business site · Solution page (one per live solution, from a template)
 
-## Solution page (template)
+Address: `/sites/ccs-journeys-automated-services/SitePages/claims-triage.aspx (one page per live solution, saved as a page template)` · Design: `design/offline/pages/Solution.html`
 
-Address: `SitePages/solutions/{solution}.aspx, one per live solution` · Design: `Solution` in the offline copy and on the canvas.
+| Where | Web part | Settings | JSON |
+|---|---|---|---|
+| Title | Title area | 1. Edit the page, select the title area, choose layout Plain, alignment Left. 2. Turn on Show text block above title and type: Solution · Insurance. 3. Turn off Show published date and remove the author. |  |
+| Section 1, column 1 | Text web part | 1. Add a Text web part. 2. Headings use the Heading 2 and Heading 3 styles; body copy is Normal text. Type the copy as shown. |  |
+| Section 1, column 2 | Button web part and Text web part | 1. Add a Button web part. Label: Report a problem or ask for a change. Alignment: Left. 2. Link: the Contact us page. 3. Add a Text web part under it with one line at size 15. |  |
+| Section 2, column 1 | Page properties web part | 1. In the Site Pages library add these columns: Solution type (choice), Business area (choice), Hero journey (choice), Squad, Owner (single line of text), Live since, Status (choice), Last reviewed (date). 2. On the page add a Page properties web part. Title: About this solution. Add each property in the order shown. 3. It always draws as label above value in one column. It cannot draw a status pill or a two-column table, so the design shows it as it will look. 4. Fill the values in Page details. Save the finished page as a page template; each new solution page starts from it. There is no automatic page creation: a person adds the page when a solution goes live. |  |
+| Section 2, column 2 | Text web part | 1. Add a Text web part. 2. Headings use the Heading 2 and Heading 3 styles; body copy is Normal text. Type the copy as shown. 3. Two Heading 3 blocks: a bulleted list, then Normal text. |  |
+| Section 3 | Text web part | 1. Add a Text web part. 2. Headings use the Heading 2 and Heading 3 styles; body copy is Normal text. Type the copy as shown. 3. Heading 2. |  |
+| Section 4, column 1 | Text web part | 1. Add a Text web part. 2. Headings use the Heading 2 and Heading 3 styles; body copy is Normal text. Type the copy as shown. 3. First line in capitals: size 12, bold, theme colour. Second line: size 28, bold. Then Normal text. 4. Every solution page states these three, so what it costs sits next to what it delivers. Update them quarterly from the estate report. |  |
+| Section 4, column 2 | Text web part | 1. Add a Text web part. 2. Headings use the Heading 2 and Heading 3 styles; body copy is Normal text. Type the copy as shown. 3. First line in capitals: size 12, bold, theme colour. Second line: size 28, bold. Then Normal text. 4. Every solution page states these three, so what it costs sits next to what it delivers. Update them quarterly from the estate report. |  |
+| Section 4, column 3 | Text web part | 1. Add a Text web part. 2. Headings use the Heading 2 and Heading 3 styles; body copy is Normal text. Type the copy as shown. 3. First line in capitals: size 12, bold, theme colour. Second line: size 28, bold. Then Normal text. 4. Every solution page states these three, so what it costs sits next to what it delivers. Update them quarterly from the estate report. |  |
+| Section 5 | Text web part | 1. Add a Text web part. 2. Headings use the Heading 2 and Heading 3 styles; body copy is Normal text. Type the copy as shown. 3. Heading 2. |  |
+| Section 5 | Image web part, then Power BI web part | 1. Until the report is published: Image web part with a placeholder PNG from the Brand library, alt text "Placeholder: {visual name}". 2. When the report is live: delete the image and add the Power BI web part with the report page link. Turn off the navigation pane, filter pane and action bar. 3. One Power BI web part holds the whole visual, so nothing inside it has to be lined up by hand in SharePoint. 4. Report page: Solution KPIs, 1280 by 220, filtered to this solution with a URL filter on the solution code. |  |
+| Section 6, column 1 | Image web part, then Power BI web part | 1. Until the report is published: Image web part with a placeholder PNG from the Brand library, alt text "Placeholder: {visual name}". 2. When the report is live: delete the image and add the Power BI web part with the report page link. Turn off the navigation pane, filter pane and action bar. 3. One Power BI web part holds the whole visual, so nothing inside it has to be lined up by hand in SharePoint. 4. Report page: Volume by month, 16:9, filtered to this solution. |  |
+| Section 6, column 2 | Image web part, then Power BI web part | 1. Until the report is published: Image web part with a placeholder PNG from the Brand library, alt text "Placeholder: {visual name}". 2. When the report is live: delete the image and add the Power BI web part with the report page link. Turn off the navigation pane, filter pane and action bar. 3. One Power BI web part holds the whole visual, so nothing inside it has to be lined up by hand in SharePoint. 4. Report page: Exceptions by reason, 16:9, filtered to this solution. |  |
+| Section 7, column 1 | Document library web part | 1. Add a Document library web part: library Documents, folder solutions, then this solution. 2. View: All documents with only Name and Modified shown. Size Autosize. Turn off the command bar. Title: Controls and evidence. 3. A document library web part keeps a white background, so place it on a white section. |  |
+| Section 7, column 2 | Text web part | 1. Add a Text web part. 2. Headings use the Heading 2 and Heading 3 styles; body copy is Normal text. Type the copy as shown. 3. Heading 3, then Normal text. |  |
+| Section 7, column 2 | Button web part | 1. Add a Button web part. Label: See requests for this solution. Alignment: Left. 2. Link: the Requests list on the CCS site, with the view filtered to this solution (add ?FilterField1=Solution&FilterValue1=DW-Claims-01 to the view address). 3. The Requests list lives on the CCS site and a List web part cannot show a list from another site, so this is a link. |  |
 
-| # | Background | Layout | Web part and settings | Content |
-|---|---|---|---|---|
-| Title | Plain | Full width | Title area · Plain layout · topic header on | Solution · Insurance Claims triage |
-| 1 | None | One column | Text web part · lead paragraph | A digital worker reads every new claim notification, checks the policy, and routes the claim to the right handler queue with the facts already attached. |
-| 2 | None | One column | Page properties web part | About this solution Type Digital worker Business area Insurance Hero journey Make a claim Squad Squad 2 Owner [Name], Claims Operations Live since March 2024 Status Live Last reviewed 12 September 2026 |
-|  |  |  | Text web part | What it does |
-| 3 | Neutral | One column | Embed web part · Power BI secure embed, filtered to this solution, height 220 | Cases this year 186,400 ▲ 7% vs last year Time to route a claim 2 min By hand: 14 min Value this year £731k £0.18 per case Availability 99.6% Target 99.5% |
-| 4 | None | Two columns | Power BI web part · 16:9 report page | Claims handled by month Last 12 months, thousands · peak 16.9k in October Nov Dec Jan Feb Mar Apr May Jun Jul Aug Sep Oct Claims |
-|  |  |  | Power BI web part · 16:9 report page | Exceptions this quarter Claims routed to a person, by reason Missing policy number 412 Policy not found 246 Cover unclear 171 Duplicate notification 77 |
-| 5 | None | One column | Document library web part | Controls and evidence |
-| 6 | Neutral | One column | Embed web part · Requests list, view filtered to this solution on CCS, view URL with ?env=WebViewList (the List web part only shows lists on its own site) | Changes and requests All requests |
+## Business site · Value statement for one area (Power BI, row-level security)
 
-## Value statement (one per business area)
+Address: `/sites/ccs-journeys-automated-services/SitePages/value-statement.aspx` · Design: `design/offline/pages/Statement.html`
 
-Address: `SitePages/value/{area}.aspx` · Design: `Statement` in the offline copy and on the canvas.
+| Where | Web part | Settings | JSON |
+|---|---|---|---|
+| Title | Title area | 1. Edit the page, select the title area, choose layout Plain, alignment Left. 2. Turn on Show text block above title and type: Value statement · Insurance. 3. Turn off Show published date and remove the author. |  |
+| Section 1, column 1 | Text web part | 1. Add a Text web part. 2. Headings use the Heading 2 and Heading 3 styles; body copy is Normal text. Type the copy as shown. |  |
+| Section 1, column 2 | Button web part and Text web part | 1. Add a Button web part. Label: How we count value. Alignment: Left. 2. Link: the How we count value page on the CCS site. 3. Add a Text web part under it with one line at size 15. |  |
+| Section 2 | Image web part, then Power BI web part | 1. Until the report is published: Image web part with a placeholder PNG from the Brand library, alt text "Placeholder: {visual name}". 2. When the report is live: delete the image and add the Power BI web part with the report page link. Turn off the navigation pane, filter pane and action bar. 3. One Power BI web part holds the whole visual, so nothing inside it has to be lined up by hand in SharePoint. 4. Every visual on this page comes from one Power BI report with row-level security by business area, so each visitor sees their own area’s figures. Row-level security is set in the Power BI dataset, not in SharePoint. 5. The same report is sent quarterly as a PDF subscription to each area’s leadership. 6. Report page: Statement KPIs, 1280 by 220. |  |
+| Section 3, column 1 | Image web part, then Power BI web part | 1. Until the report is published: Image web part with a placeholder PNG from the Brand library, alt text "Placeholder: {visual name}". 2. When the report is live: delete the image and add the Power BI web part with the report page link. Turn off the navigation pane, filter pane and action bar. 3. One Power BI web part holds the whole visual, so nothing inside it has to be lined up by hand in SharePoint. 4. Every visual on this page comes from one Power BI report with row-level security by business area, so each visitor sees their own area’s figures. Row-level security is set in the Power BI dataset, not in SharePoint. 5. The same report is sent quarterly as a PDF subscription to each area’s leadership. |  |
+| Section 3, column 2 | Image web part, then Power BI web part | 1. Until the report is published: Image web part with a placeholder PNG from the Brand library, alt text "Placeholder: {visual name}". 2. When the report is live: delete the image and add the Power BI web part with the report page link. Turn off the navigation pane, filter pane and action bar. 3. One Power BI web part holds the whole visual, so nothing inside it has to be lined up by hand in SharePoint. 4. Every visual on this page comes from one Power BI report with row-level security by business area, so each visitor sees their own area’s figures. Row-level security is set in the Power BI dataset, not in SharePoint. 5. The same report is sent quarterly as a PDF subscription to each area’s leadership. |  |
+| Section 4 | Text web part | 1. Add a Text web part. 2. Headings use the Heading 2 and Heading 3 styles; body copy is Normal text. Type the copy as shown. 3. Heading 2. |  |
+| Section 4 | Image web part, then Power BI web part | 1. Until the report is published: Image web part with a placeholder PNG from the Brand library, alt text "Placeholder: {visual name}". 2. When the report is live: delete the image and add the Power BI web part with the report page link. Turn off the navigation pane, filter pane and action bar. 3. One Power BI web part holds the whole visual, so nothing inside it has to be lined up by hand in SharePoint. 4. Every visual on this page comes from one Power BI report with row-level security by business area, so each visitor sees their own area’s figures. Row-level security is set in the Power BI dataset, not in SharePoint. 5. The same report is sent quarterly as a PDF subscription to each area’s leadership. 6. Report page: a table visual, each solution name linking to its solution page. |  |
+| Section 4 | Text web part | 1. Add a Text web part. 2. Headings use the Heading 2 and Heading 3 styles; body copy is Normal text. Type the copy as shown. 3. One line at size 15. |  |
 
-| # | Background | Layout | Web part and settings | Content |
-|---|---|---|---|---|
-| Title | Plain | Full width | Title area · Plain layout · topic header on | Value statement · Insurance What automation cost Insurance, and what it returned. |
-| 1 | None | One column | Text web part · lead paragraph | Year to date, to 30 September 2026. Every figure comes from the same dataset as the rest of this site, and is counted the way Finance agreed. |
-| 2 | None | One column | Embed web part · Power BI secure embed, height 220 | Value this year £3.5m ▲ 14% vs last year Cost to run £1.13m Your share of the run cost Return 3.1x Value for every £1 spent Capacity returned 78 FTE Time back to your teams |
-| 3 | Neutral | Two columns | Power BI web part · 16:9 report page | Value against run cost Insurance, by quarter, £k Q1 25 Q2 25 Q3 25 Q4 25 Q1 26 Q2 26 Value Run cost |
-|  |  |  | Power BI web part · 16:9 report page | Your pipeline Insurance requests by stage Qualified 6 Being built 3 In test 2 Releasing 1 Expected value when live: £0.9m a year |
-| 4 | None | One column | Power BI web part · table visual, links to each solution page | Solution Type Cases this year Value this year Availability Claims triage Digital worker 186,400 £731k 99.6% Policy amendments Digital worker 98,300 £332k 99.4% Commercial claims intake Digital worker 41,200 £208k 99.1% T |
+## News post (template: every news post on every site)
 
-## News post (template for every site)
+Address: `/sites/ccs-journeys-automated-services/SitePages/how-claims-triage-gave-handlers-back-310-hours-a-week.aspx (a news post)` · Design: `design/offline/pages/NewsArticle.html`
 
-Address: `News posts in SitePages` · Design: `NewsArticle` in the offline copy and on the canvas.
-
-| # | Background | Layout | Web part and settings | Content |
-|---|---|---|---|---|
-| Title | Image `title-area-hero-navy_2560x1440.png` | Full width | Title area · Image layout · topic header on | News · Automated Services How claims triage gave handlers back 310 hours a week |
-| 1 | None | One column | Text web part · body, Normal style, 15 px | Every claim notification used to wait in a shared mailbox until someone could read it, find the policy and pass it to the right queue. Since March, a digital worker does that within minutes, around the clock. |
-| 2 | None | One column | Three-column section · a Text web part in each: number in Heading 1, caption in Normal | 310 hrs a week back to handlers 2 min to route a claim, down from 14 £731k value this year |
-| 3 | None | One column | Text web part · Pull quote style | My handlers start the day on decisions, not on sorting. We got back the equivalent of eight people without hiring anyone. [Name], Claims team leader, Insurance |
-| 4 | Neutral | One column | Quick links web part · Compact layout · related pages | Related |
-| 5 | None | One column | Comments, on for news posts | Comments |
-
-## Contact us with the agent open
-
-Address: `Not a page: the Copilot pane opened from the header` · Design: `AgentContact` in the offline copy and on the canvas.
-
-| # | Background | Layout | Web part and settings | Content |
-|---|---|---|---|---|
-| Title | Plain | Full width | Title area · Plain layout · topic header on | Contact us How can we help? |
-| 1 | None | One column | Text web part · lead paragraph | Four ways in, whatever the automation, app, agent or service. Each one opens a short form, and you can follow every request you raise in "Your requests" below. |
-| 2 | Soft | One column | Section background: Soft (theme) · Text web part and Button web part | Is a live automation stopping customers or colleagues right now? Raise an incident in ServiceNow to IA-Automation-Support. That reaches our on-call engineer straight away. Raise an incident |
-| 3 | None | One column | Quick links web part · Button layout, descriptions on · links open each Requests form | Ask a question About any automation, app, agent or this site. Reply in 2 working days. Report a problem Something isn't working as it should. Triage in 1 working day. Change something What it does, when it runs, or a sys |
-| 4 | Neutral | One-third left | One-third left section · Image web part (mark, 64 px) / Text web part and Button web part linking to the CCS agent | Not sure which route? Ask the CCS agent. Describe your process in a sentence or two. It checks what we already run, sizes it roughly and starts the right request for you. A person still decides. Ask the CCS agent |
-| 5 | Neutral | One column | Embed web part · Requests list, view My requests (read own items only) on CCS, view URL with ?env=WebViewList (the List web part only shows lists on its own site) | Your requests |
-| 6 | None | One column | Text web part | What happens next |
-|  |  |  | People web part · compact layout | PO [Name] Lead Product Owner · new work EL [Name] Engineering Lead · cost and delivery SL [Name] Service Team lead · anything live |
-
-## Home on a phone
-
-Address: `Not a page: how Home reflows in the SharePoint mobile app` · Design: `MobileHome` in the offline copy and on the canvas.
-
-| # | Background | Layout | Web part and settings | Content |
-|---|---|---|---|---|
-| 1 | None | One column | Text web part | Ask a question About any automation, app, agent or this site. Report a problem Something isn't working as it should. Change something What it does, when it runs, or a system it uses is changing. Bring us something new A |
-
-## Request status card in Teams
-
-Address: `Not a page: posted by the Request update card flow` · Design: `TeamsUpdate` in the offline copy and on the canvas.
-
-| # | Background | Layout | Web part and settings | Content |
-|---|---|---|---|---|
+| Where | Web part | Settings | JSON |
+|---|---|---|---|
+| Title | Title area of a news post | 1. On the site home page choose New, News post, and start from the saved News post template. 2. Title area layout Image and title, with the dark site thumbnail or a photo of the team. Turn on the text block above the title: News · Automated Services. 3. Leave Show published date on and keep the author: a news post shows who wrote it and when. SharePoint draws that line itself. 4. Write the headline as the outcome, with the number in it. |  |
+| Section 1, column 1 | Text web part | 1. Add a Text web part. 2. Headings use the Heading 2 and Heading 3 styles; body copy is Normal text. Type the copy as shown. 3. Normal text, then Heading 3 and Normal text. The two-thirds column keeps the lines to a comfortable reading length. |  |
+| Section 1, column 2 | Quick links web part | 1. Add a Quick links web part. Layout: List. Show descriptions: on. Title: Related. 2. Three links at most: the solution page, the value statement and how value is counted. |  |
+| Section 2, column 1 | Text web part | 1. Add a Text web part. 2. Headings use the Heading 2 and Heading 3 styles; body copy is Normal text. Type the copy as shown. 3. Line 1: size 32, bold. Then Normal text. |  |
+| Section 2, column 2 | Text web part | 1. Add a Text web part. 2. Headings use the Heading 2 and Heading 3 styles; body copy is Normal text. Type the copy as shown. 3. Line 1: size 32, bold. Then Normal text. |  |
+| Section 2, column 3 | Text web part | 1. Add a Text web part. 2. Headings use the Heading 2 and Heading 3 styles; body copy is Normal text. Type the copy as shown. 3. Line 1: size 32, bold. Then Normal text. 4. A result is always shown with what it cost. |  |
+| Section 3, column 1 | Text web part | 1. Add a Text web part. 2. Headings use the Heading 2 and Heading 3 styles; body copy is Normal text. Type the copy as shown. 3. The quotation uses the Pull quote style in the Text web part toolbar, with the name on the next line at size 15. 4. Then Heading 3 and Normal text. |  |
+| Section 3, column 2 | Image web part | 1. Add an Image web part with a real photo or screenshot, and a caption. 2. Until there is one, use the light site thumbnail. A news post with a real picture is read far more than one without. |  |

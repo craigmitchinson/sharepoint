@@ -151,6 +151,16 @@
    "Title": "Power BI and Fabric",
    "Description": "The estate data behind every number on this site.",
    "Status": "Live"
+  },
+  {
+   "Title": "Copilot Studio",
+   "Description": "Conversational agents that answer colleagues and hand the hard cases to people.",
+   "Status": "Pilot"
+  },
+  {
+   "Title": "Document intelligence",
+   "Description": "Reads forms and letters so the data arrives in the case, not in someone's inbox.",
+   "Status": "Next"
   }
  ],
  "Solutions": [
@@ -442,138 +452,171 @@
  ],
  "Labs": [
   {
-   "Title": "24x7 Services",
-   "Description": "Keeps colleague and customer services running around the clock: monitoring, incidents, resilience.",
-   "LabMark": "/sites/ccs/BrandAssets/logos/lab-mark-24x7-services_300x300.png",
-   "LabSite": "/sites/ccs-247",
+   "Title": "24/7 Customer Support",
+   "Description": "Keeps every CCS service running around the clock: monitoring, incident response, resilience and safe releases.",
+   "LabMark": "/sites/ccs/BrandAssets/logos/site-logo-ember_300x300.png",
+   "LabSite": "/sites/ccs-support",
    "TeamsCount": 4,
    "People": 61,
    "SortOrder": 1
   },
   {
-   "Title": "Automated Operations",
-   "Description": "Digital workers, apps and agents that take routine work off colleagues.",
-   "LabMark": "/sites/ccs/BrandAssets/logos/lab-mark-automated-operations_300x300.png",
-   "LabSite": "/sites/ccs-autoops",
+   "Title": "Colleague Experience",
+   "Description": "The tools colleagues use every day: case and claims workspaces, knowledge, and the desktop that joins them up.",
+   "LabMark": "/sites/ccs/BrandAssets/logos/site-logo-seafoam_300x300.png",
+   "LabSite": "/sites/ccs-experience",
    "TeamsCount": 3,
-   "People": 56,
+   "People": 44,
    "SortOrder": 2
   },
   {
-   "Title": "Colleague Tooling",
-   "Description": "The tools colleagues use every day: desktops, case tools, knowledge.",
-   "LabMark": "/sites/ccs/BrandAssets/logos/lab-mark-colleague-tooling_300x300.png",
-   "LabSite": "/sites/ccs-tooling",
+   "Title": "Customer Journey Transformation",
+   "Description": "Digital workers, apps and agents that take routine work off colleagues, so time goes on decisions and customers.",
+   "LabMark": "/sites/ccs/BrandAssets/logos/site-logo-crimson_300x300.png",
+   "LabSite": "/sites/ccs-journeys",
    "TeamsCount": 3,
-   "People": 44,
+   "People": 56,
    "SortOrder": 3
   },
   {
-   "Title": "Data & Insights",
-   "Description": "One trusted set of numbers behind every decision on the platform.",
-   "LabMark": "/sites/ccs/BrandAssets/logos/lab-mark-data-and-insights_300x300.png",
-   "LabSite": "/sites/ccs-insights",
+   "Title": "Data",
+   "Description": "One trusted set of numbers behind every decision on the platform, from the estate model to every dashboard.",
+   "LabMark": "/sites/ccs/BrandAssets/logos/site-logo-magenta_300x300.png",
+   "LabSite": "/sites/ccs-data",
    "TeamsCount": 2,
    "People": 29,
    "SortOrder": 4
+  },
+  {
+   "Title": "Payments",
+   "Description": "The payment journeys behind every customer and colleague transaction: run, reconciled and controlled.",
+   "LabMark": "/sites/ccs/BrandAssets/logos/site-logo-sapphire_300x300.png",
+   "LabSite": "/sites/ccs-payments",
+   "TeamsCount": 3,
+   "People": 37,
+   "SortOrder": 5
   }
  ],
  "Teams": [
   {
    "Title": "Monitoring",
-   "Lab": "24x7 Services",
+   "Lab": "24/7 Customer Support",
    "Description": "Watches every service and automation, and raises the alarm.",
-   "TeamMark": "/sites/ccs/BrandAssets/marks/full/ccs-mark--24x7-services--for-light_64x64.png",
-   "TeamSite": "/sites/ccs-247-monitoring",
+   "TeamMark": "/sites/ccs/BrandAssets/logos/site-logo-ember_300x300.png",
+   "TeamSite": "/sites/ccs-support-monitoring",
    "SortOrder": 1
   },
   {
    "Title": "Incident Response",
-   "Lab": "24x7 Services",
+   "Lab": "24/7 Customer Support",
    "Description": "On call around the clock for anything stopping work.",
-   "TeamMark": "/sites/ccs/BrandAssets/marks/full/ccs-mark--24x7-services--for-light_64x64.png",
-   "TeamSite": "/sites/ccs-247-incidents",
+   "TeamMark": "/sites/ccs/BrandAssets/logos/site-logo-ember_300x300.png",
+   "TeamSite": "/sites/ccs-support-incidents",
    "SortOrder": 2
   },
   {
    "Title": "Resilience",
-   "Lab": "24x7 Services",
+   "Lab": "24/7 Customer Support",
    "Description": "Recovery plans and testing for critical services.",
-   "TeamMark": "/sites/ccs/BrandAssets/marks/full/ccs-mark--24x7-services--for-light_64x64.png",
-   "TeamSite": "/sites/ccs-247-resilience",
+   "TeamMark": "/sites/ccs/BrandAssets/logos/site-logo-ember_300x300.png",
+   "TeamSite": "/sites/ccs-support-resilience",
    "SortOrder": 3
   },
   {
    "Title": "Release Management",
-   "Lab": "24x7 Services",
+   "Lab": "24/7 Customer Support",
    "Description": "Safe changes into production.",
-   "TeamMark": "/sites/ccs/BrandAssets/marks/full/ccs-mark--24x7-services--for-light_64x64.png",
-   "TeamSite": "/sites/ccs-247-releases",
+   "TeamMark": "/sites/ccs/BrandAssets/logos/site-logo-ember_300x300.png",
+   "TeamSite": "/sites/ccs-support-releases",
    "SortOrder": 4
   },
   {
-   "Title": "Automated Services",
-   "Lab": "Automated Operations",
-   "Description": "Digital workers and Power Platform; next, services on Google Cloud.",
-   "TeamMark": "/sites/ccs/BrandAssets/marks/full/ccs-mark--automated-operations--for-light_64x64.png",
-   "TeamSite": "/sites/ccs-autoops-services",
-   "SortOrder": 1
-  },
-  {
-   "Title": "Agent Engineering",
-   "Lab": "Automated Operations",
-   "Description": "Builds and shadow-tests the Lab's agents.",
-   "TeamMark": "/sites/ccs/BrandAssets/marks/full/ccs-mark--automated-operations--for-light_64x64.png",
-   "TeamSite": "/sites/ccs-autoops-agents",
-   "SortOrder": 2
-  },
-  {
-   "Title": "Process Intelligence",
-   "Lab": "Automated Operations",
-   "Description": "Finds the next work worth automating.",
-   "TeamMark": "/sites/ccs/BrandAssets/marks/full/ccs-mark--automated-operations--for-light_64x64.png",
-   "TeamSite": "/sites/ccs-autoops-intelligence",
-   "SortOrder": 3
-  },
-  {
    "Title": "Case Tools",
-   "Lab": "Colleague Tooling",
+   "Lab": "Colleague Experience",
    "Description": "The case and claims workspaces colleagues work in.",
-   "TeamMark": "/sites/ccs/BrandAssets/marks/full/ccs-mark--colleague-tooling--for-light_64x64.png",
-   "TeamSite": "/sites/ccs-tooling-case",
-   "SortOrder": 1
+   "TeamMark": "/sites/ccs/BrandAssets/logos/site-logo-seafoam_300x300.png",
+   "TeamSite": "/sites/ccs-experience-case",
+   "SortOrder": 5
   },
   {
    "Title": "Knowledge",
-   "Lab": "Colleague Tooling",
+   "Lab": "Colleague Experience",
    "Description": "Answers and guidance at the point of need.",
-   "TeamMark": "/sites/ccs/BrandAssets/marks/full/ccs-mark--colleague-tooling--for-light_64x64.png",
-   "TeamSite": "/sites/ccs-tooling-knowledge",
-   "SortOrder": 2
+   "TeamMark": "/sites/ccs/BrandAssets/logos/site-logo-seafoam_300x300.png",
+   "TeamSite": "/sites/ccs-experience-knowledge",
+   "SortOrder": 6
   },
   {
    "Title": "Desktop",
-   "Lab": "Colleague Tooling",
+   "Lab": "Colleague Experience",
    "Description": "The colleague desktop and its integrations.",
-   "TeamMark": "/sites/ccs/BrandAssets/marks/full/ccs-mark--colleague-tooling--for-light_64x64.png",
-   "TeamSite": "/sites/ccs-tooling-desktop",
-   "SortOrder": 3
+   "TeamMark": "/sites/ccs/BrandAssets/logos/site-logo-seafoam_300x300.png",
+   "TeamSite": "/sites/ccs-experience-desktop",
+   "SortOrder": 7
+  },
+  {
+   "Title": "Automated Services",
+   "Lab": "Customer Journey Transformation",
+   "Description": "Digital workers and Power Platform; next, services on Google Cloud.",
+   "TeamMark": "/sites/ccs/BrandAssets/logos/site-logo-crimson_300x300.png",
+   "TeamSite": "/sites/ccs-journeys-services",
+   "SortOrder": 8
+  },
+  {
+   "Title": "Agent Engineering",
+   "Lab": "Customer Journey Transformation",
+   "Description": "Builds and shadow-tests the Lab's agents.",
+   "TeamMark": "/sites/ccs/BrandAssets/logos/site-logo-crimson_300x300.png",
+   "TeamSite": "/sites/ccs-journeys-agents",
+   "SortOrder": 9
+  },
+  {
+   "Title": "Process Intelligence",
+   "Lab": "Customer Journey Transformation",
+   "Description": "Finds the next work worth automating.",
+   "TeamMark": "/sites/ccs/BrandAssets/logos/site-logo-crimson_300x300.png",
+   "TeamSite": "/sites/ccs-journeys-intelligence",
+   "SortOrder": 10
   },
   {
    "Title": "Reporting",
-   "Lab": "Data & Insights",
+   "Lab": "Data",
    "Description": "The CCS estate model and every dashboard.",
-   "TeamMark": "/sites/ccs/BrandAssets/marks/full/ccs-mark--data-and-insights--for-light_64x64.png",
-   "TeamSite": "/sites/ccs-insights-reporting",
-   "SortOrder": 1
+   "TeamMark": "/sites/ccs/BrandAssets/logos/site-logo-magenta_300x300.png",
+   "TeamSite": "/sites/ccs-data-reporting",
+   "SortOrder": 11
   },
   {
    "Title": "Data Engineering",
-   "Lab": "Data & Insights",
+   "Lab": "Data",
    "Description": "The pipelines that feed it.",
-   "TeamMark": "/sites/ccs/BrandAssets/marks/full/ccs-mark--data-and-insights--for-light_64x64.png",
-   "TeamSite": "/sites/ccs-insights-engineering",
-   "SortOrder": 2
+   "TeamMark": "/sites/ccs/BrandAssets/logos/site-logo-magenta_300x300.png",
+   "TeamSite": "/sites/ccs-data-engineering",
+   "SortOrder": 12
+  },
+  {
+   "Title": "Payment Operations",
+   "Lab": "Payments",
+   "Description": "Runs the daily payment files for pensions, claims and investments, in and out.",
+   "TeamMark": "/sites/ccs/BrandAssets/logos/site-logo-sapphire_300x300.png",
+   "TeamSite": "/sites/ccs-payments-operations",
+   "SortOrder": 13
+  },
+  {
+   "Title": "Reconciliation",
+   "Lab": "Payments",
+   "Description": "Matches every payment to its record each day, and owns each break until it is cleared.",
+   "TeamMark": "/sites/ccs/BrandAssets/logos/site-logo-sapphire_300x300.png",
+   "TeamSite": "/sites/ccs-payments-reconciliation",
+   "SortOrder": 14
+  },
+  {
+   "Title": "Payment Controls",
+   "Lab": "Payments",
+   "Description": "The checks that stop a wrong or duplicate payment before it leaves.",
+   "TeamMark": "/sites/ccs/BrandAssets/logos/site-logo-sapphire_300x300.png",
+   "TeamSite": "/sites/ccs-payments-controls",
+   "SortOrder": 15
   }
  ],
  "Tools": [
@@ -582,7 +625,7 @@
    "Vendor": "SS&C Blue Prism",
    "Purpose": "Digital workers for high-volume, rule-based steps",
    "UsedBy": [
-    "Automated Operations"
+    "Customer Journey Transformation"
    ],
    "ToolStatus": "Live",
    "LicenceOwner": "Technology Platform Lead"
@@ -592,7 +635,7 @@
    "Vendor": "SS&C Blue Prism",
    "Purpose": "The next generation of Blue Prism",
    "UsedBy": [
-    "Automated Operations"
+    "Customer Journey Transformation"
    ],
    "ToolStatus": "Next",
    "LicenceOwner": "Technology Platform Lead"
@@ -602,18 +645,19 @@
    "Vendor": "SS&C Blue Prism",
    "Purpose": "Task and process mining",
    "UsedBy": [
-    "Automated Operations"
+    "Customer Journey Transformation"
    ],
    "ToolStatus": "Live",
-   "LicenceOwner": "Lab Engineering Lead, Automated Operations"
+   "LicenceOwner": "Lab Engineering Lead, Customer Journey Transformation"
   },
   {
    "Title": "Power Platform",
    "Vendor": "Microsoft",
    "Purpose": "Apps, workflows and Copilot Studio",
    "UsedBy": [
-    "Automated Operations",
-    "Colleague Tooling"
+    "Colleague Experience",
+    "Customer Journey Transformation",
+    "Payments"
    ],
    "ToolStatus": "Live",
    "LicenceOwner": "Technology Platform Lead"
@@ -623,7 +667,7 @@
    "Vendor": "Microsoft",
    "Purpose": "The CCS agent and Lab agents",
    "UsedBy": [
-    "Automated Operations"
+    "Customer Journey Transformation"
    ],
    "ToolStatus": "Pilot",
    "LicenceOwner": "Business Platform Lead"
@@ -633,8 +677,8 @@
    "Vendor": "Google",
    "Purpose": "Agents, workflows and reusable services",
    "UsedBy": [
-    "Automated Operations",
-    "Data & Insights"
+    "Customer Journey Transformation",
+    "Data"
    ],
    "ToolStatus": "Pilot",
    "LicenceOwner": "Technology Platform Lead"
@@ -644,52 +688,53 @@
    "Vendor": "Pegasystems",
    "Purpose": "Case and claims workspaces",
    "UsedBy": [
-    "Colleague Tooling"
+    "Colleague Experience"
    ],
    "ToolStatus": "Live",
-   "LicenceOwner": "Lab Engineering Lead, Colleague Tooling"
+   "LicenceOwner": "Lab Engineering Lead, Colleague Experience"
   },
   {
    "Title": "ServiceNow",
    "Vendor": "ServiceNow",
    "Purpose": "Incidents, knowledge and service requests",
    "UsedBy": [
-    "24x7 Services",
-    "Colleague Tooling"
+    "24/7 Customer Support",
+    "Colleague Experience"
    ],
    "ToolStatus": "Live",
-   "LicenceOwner": "Lab Engineering Lead, 24x7 Services"
+   "LicenceOwner": "Lab Engineering Lead, 24/7 Customer Support"
   },
   {
    "Title": "Dynatrace",
    "Vendor": "Dynatrace",
    "Purpose": "Monitoring and telemetry",
    "UsedBy": [
-    "24x7 Services",
-    "Automated Operations"
+    "24/7 Customer Support",
+    "Customer Journey Transformation"
    ],
    "ToolStatus": "Live",
-   "LicenceOwner": "Lab Engineering Lead, 24x7 Services"
+   "LicenceOwner": "Lab Engineering Lead, 24/7 Customer Support"
   },
   {
    "Title": "Splunk",
    "Vendor": "Cisco",
    "Purpose": "Log search and alerting",
    "UsedBy": [
-    "24x7 Services"
+    "24/7 Customer Support"
    ],
    "ToolStatus": "Live",
-   "LicenceOwner": "Lab Engineering Lead, 24x7 Services"
+   "LicenceOwner": "Lab Engineering Lead, 24/7 Customer Support"
   },
   {
    "Title": "Azure DevOps",
    "Vendor": "Microsoft",
    "Purpose": "Code, pipelines and releases",
    "UsedBy": [
-    "24x7 Services",
-    "Automated Operations",
-    "Colleague Tooling",
-    "Data & Insights"
+    "24/7 Customer Support",
+    "Colleague Experience",
+    "Customer Journey Transformation",
+    "Data",
+    "Payments"
    ],
    "ToolStatus": "Live",
    "LicenceOwner": "Technology Platform Lead"
@@ -699,30 +744,31 @@
    "Vendor": "Microsoft",
    "Purpose": "The CCS estate model and every dashboard",
    "UsedBy": [
-    "Data & Insights"
+    "Data"
    ],
    "ToolStatus": "Live",
-   "LicenceOwner": "Lab Engineering Lead, Data & Insights"
+   "LicenceOwner": "Lab Engineering Lead, Data"
   },
   {
    "Title": "Deneb",
    "Vendor": "Open source, certified visual",
    "Purpose": "The charts in every CCS report",
    "UsedBy": [
-    "Data & Insights"
+    "Data"
    ],
    "ToolStatus": "Live",
-   "LicenceOwner": "Lab Engineering Lead, Data & Insights"
+   "LicenceOwner": "Lab Engineering Lead, Data"
   },
   {
    "Title": "Microsoft 365",
    "Vendor": "Microsoft",
    "Purpose": "SharePoint, Teams and these sites",
    "UsedBy": [
-    "24x7 Services",
-    "Automated Operations",
-    "Colleague Tooling",
-    "Data & Insights"
+    "24/7 Customer Support",
+    "Colleague Experience",
+    "Customer Journey Transformation",
+    "Data",
+    "Payments"
    ],
    "ToolStatus": "Live",
    "LicenceOwner": "Business Platform Lead"
@@ -847,14 +893,14 @@
    "Title": "One sign-in for every tool",
    "Stage": "Decide",
    "Technology": "Identity",
-   "SponsorArea": "Colleague Tooling",
+   "SponsorArea": "Colleague Experience",
    "Outcome": "Faster"
   },
   {
    "Title": "Complaint preparation agent",
    "Stage": "Handed over",
    "Technology": "Agent",
-   "HandedTo": "Automated Operations",
+   "HandedTo": "Customer Journey Transformation",
    "Outcome": "Lower risk",
    "Result": "Handlers start every complaint with the facts gathered and checked.",
    "NowStatus": "In shadow testing"
@@ -863,7 +909,7 @@
    "Title": "Knowledge search that answers",
    "Stage": "Handed over",
    "Technology": "Search, Language model",
-   "HandedTo": "Colleague Tooling",
+   "HandedTo": "Colleague Experience",
    "Outcome": "Faster",
    "Result": "Answers in 38 seconds on average, down from 59.",
    "NowStatus": "Live"
@@ -1005,70 +1051,90 @@
    "Description": "Records how work is really done on colleague desktops, with screenshots switched off.",
    "Team": "Process Intelligence",
    "State": "Working",
-   "Stage": "Sense"
+   "Stage": "1 Sense",
+   "Shape": "Incremental",
+   "Size": "M"
   },
   {
    "Title": "Process map drafting",
    "Description": "Drafts a process map from the conversation that designs a new process.",
    "Team": "Process Intelligence",
    "State": "Building",
-   "Stage": "Sense"
+   "Stage": "1 Sense",
+   "Shape": "Demoable",
+   "Size": "S"
   },
   {
    "Title": "Opportunity scoring",
    "Description": "Ranks candidate processes by volume, effort and risk.",
    "Team": "Process Intelligence",
    "State": "Assessing",
-   "Stage": "Sense"
+   "Stage": "1 Sense",
+   "Shape": "Long-build",
+   "Size": "L"
   },
   {
    "Title": "Journey telemetry",
    "Description": "Measures how the hero journeys our automations support perform, and where they slow down.",
    "Team": "Automated Services",
    "State": "Building",
-   "Stage": "Understand"
+   "Stage": "2 Understand",
+   "Shape": "Incremental",
+   "Size": "M"
   },
   {
    "Title": "Value and cost dashboard",
    "Description": "Every automation's performance and cost on one page, from the estate's own logs.",
    "Team": "Automated Services",
    "State": "Building",
-   "Stage": "Understand"
+   "Stage": "2 Understand",
+   "Shape": "Demoable",
+   "Size": "S"
   },
   {
    "Title": "Reusable services",
    "Description": "Business rules built once as services on Google Cloud, used by every platform.",
    "Team": "Automated Services",
    "State": "Building",
-   "Stage": "Act"
+   "Stage": "3 Act",
+   "Shape": "Long-build",
+   "Size": "M"
   },
   {
    "Title": "Complaint preparation agent",
    "Description": "Gathers and checks the facts so a complaint handler decides with everything in front of them.",
    "Team": "Agent Engineering",
    "State": "Working",
-   "Stage": "Act"
+   "Stage": "3 Act",
+   "Shape": "Incremental",
+   "Size": "S"
   },
   {
    "Title": "Letter drafting agent",
    "Description": "Drafts customer letters for a colleague to check and send.",
    "Team": "Agent Engineering",
    "State": "Assessing",
-   "Stage": "Act"
+   "Stage": "3 Act",
+   "Shape": "Demoable",
+   "Size": "L"
   },
   {
    "Title": "Agent shadow testing",
    "Description": "New agents run unseen on real cases and are compared with what happened.",
    "Team": "Agent Engineering",
    "State": "Working",
-   "Stage": "Prove"
+   "Stage": "4 Prove",
+   "Shape": "Long-build",
+   "Size": "M"
   },
   {
    "Title": "Decision records",
    "Description": "Every agent action kept: inputs, output and the colleague's decision.",
    "Team": "Agent Engineering",
    "State": "Building",
-   "Stage": "Prove"
+   "Stage": "4 Prove",
+   "Shape": "Incremental",
+   "Size": "S"
   }
  ]
 }

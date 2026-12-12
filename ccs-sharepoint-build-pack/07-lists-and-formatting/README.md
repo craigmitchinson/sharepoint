@@ -8,12 +8,12 @@
 |---|---|
 | CCS (`/sites/ccs`), once for the whole platform | Solutions, Requests, Contacts, Stories, Quotes, Labs, Teams, Tools |
 | Each Lab hub | Programme |
-| Automated Operations Lab hub | LabInvestigations (shown on the team's Our Lab work page) |
+| Customer Journey Transformation Lab hub | LabInvestigations (shown on the team's Our Lab work page) |
 | Frontier (`/sites/ccs-frontier`) | Ideas, Experiments, Radar, and the Methods toolkit library |
 | Each team business site | Capabilities, Skills, Platforms, and the Evidence library |
 | Each team private site | Portfolio, ToilLedger, Learning, CapabilityGaps |
 
-Platform lists carry `Lab` (and `Team` where it matters) so every other site can show only its own rows. Lab hubs and team sites show them through the Embed web part with the view address plus `?env=WebViewList`, because the List web part only shows lists on its own site. There is one Solutions catalogue, one Requests list, one Teams list and one Tools list; nobody keeps a copy.
+A List web part only shows lists on its own site, so each list is created on every site whose pages show it: `lists.json` gives the site for each. Teams and Tools exist on the CCS site (all Labs) and on each Lab site (that Lab only); keep both current. Pages link to lists on other sites and never embed them, which avoids fixed-height frames and scroll bars. Home pages use views with an item limit and a See all link.
 
 ## Formatting files
 

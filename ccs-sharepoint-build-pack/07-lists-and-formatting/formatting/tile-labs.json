@@ -1,7 +1,7 @@
 {
   "$schema": "https://developer.microsoft.com/json-schemas/sp/v2/tile-formatting.schema.json",
-  "height": 190,
-  "width": 290,
+  "height": 212,
+  "width": 230,
   "hideSelection": true,
   "fillHorizontally": true,
   "formatter": {
@@ -63,7 +63,7 @@
       },
       {
         "elmType": "div",
-        "txtContent": "=[$TeamsCount] + ' teams · ' + [$People] + ' people'",
+        "txtContent": "=[$TeamsCount] + ' teams \u00b7 ' + [$People] + ' people'",
         "style": {
           "font-size": "12px",
           "color": "#605E5C",

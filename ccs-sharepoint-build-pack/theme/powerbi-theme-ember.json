@@ -1,0 +1,133 @@
+{
+  "name": "CCS 24/7 Customer Support",
+  "dataColors": [
+    "#C8401A",
+    "#7C89A6",
+    "#243B6B",
+    "#E4734C",
+    "#DFB866",
+    "#F4B9A3",
+    "#ACB5C7",
+    "#8A2A0E"
+  ],
+  "background": "#FFFFFF",
+  "foreground": "#252423",
+  "tableAccent": "#C8401A",
+  "good": "#39682E",
+  "neutral": "#7C89A6",
+  "bad": "#8A2A0E",
+  "maximum": "#C8401A",
+  "center": "#F4B9A3",
+  "minimum": "#FFFFFF",
+  "null": "#EDEBE9",
+  "textClasses": {
+    "callout": {
+      "fontSize": 30,
+      "fontFace": "Segoe UI Bold",
+      "color": "#15223E"
+    },
+    "title": {
+      "fontSize": 15,
+      "fontFace": "Segoe UI Bold",
+      "color": "#15223E"
+    },
+    "header": {
+      "fontSize": 12,
+      "fontFace": "Segoe UI Semibold",
+      "color": "#3B3A39"
+    },
+    "label": {
+      "fontSize": 11,
+      "fontFace": "Segoe UI",
+      "color": "#605E5C"
+    }
+  },
+  "visualStyles": {
+    "*": {
+      "*": {
+        "background": [
+          {
+            "show": true,
+            "color": {
+              "solid": {
+                "color": "#FFFFFF"
+              }
+            },
+            "transparency": 0
+          }
+        ],
+        "border": [
+          {
+            "show": true,
+            "color": {
+              "solid": {
+                "color": "#EDEBE9"
+              }
+            },
+            "radius": 6
+          }
+        ],
+        "padding": [
+          {
+            "top": 14,
+            "bottom": 12,
+            "left": 16,
+            "right": 16
+          }
+        ],
+        "title": [
+          {
+            "show": true,
+            "fontSize": 15,
+            "fontFamily": "Segoe UI Bold",
+            "fontColor": {
+              "solid": {
+                "color": "#15223E"
+              }
+            },
+            "alignment": "left"
+          }
+        ],
+        "subTitle": [
+          {
+            "show": true,
+            "fontSize": 12,
+            "fontColor": {
+              "solid": {
+                "color": "#605E5C"
+              }
+            }
+          }
+        ],
+        "dropShadow": [
+          {
+            "show": false
+          }
+        ]
+      }
+    },
+    "page": {
+      "*": {
+        "background": [
+          {
+            "color": {
+              "solid": {
+                "color": "#FFFFFF"
+              }
+            },
+            "transparency": 0
+          }
+        ],
+        "outspace": [
+          {
+            "color": {
+              "solid": {
+                "color": "#FFFFFF"
+              }
+            }
+          }
+        ]
+      }
+    }
+  }
+}

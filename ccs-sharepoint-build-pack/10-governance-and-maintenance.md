@@ -10,7 +10,7 @@ The estate stays current because facts live in lists, Power BI and Entra profile
 | Technology Platform Lead | Provisioning scripts and templates, Trust and controls, the Tools list, the agent's environment, flows and knowledge sources, access groups |
 | Lab Product Owner (each Lab) | The Lab hub pages, the Programme list, the Lab rules, the Lab's rows in the Teams list, the Lab's KPI strip |
 | Lab Engineering Lead (each Lab) | The Lab's tools and skills page, the Lab's rows in the Tools list, the Lab's licences |
-| Lab Product Owner, Data & Insights | The semantic model, every report and the Deneb specs |
+| Lab Product Owner, Data | The semantic model, every report and the Deneb specs |
 | Frontier Product Owner and Engineering Lead | Frontier pages, the Ideas, Experiments and Radar lists, the methods toolkit, handovers to Labs |
 | Team Product Owner | The team's rows in shared lists, its business-site pages, its private site, its Evidence library |
 | Every page | One named owner and a Review by date in page details |

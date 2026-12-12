@@ -67,24 +67,9 @@
     },
     {
       "name": "Stories",
-      "site": "Platform",
+      "site": "Team business",
       "gallery": "tile-stories.json",
       "fields": [
-        {
-          "name": "Lab",
-          "type": "Choice",
-          "choices": [
-            "24x7 Services",
-            "Automated Operations",
-            "Colleague Tooling",
-            "Data & Insights"
-          ]
-        },
-        {
-          "name": "Team",
-          "type": "Text",
-          "note": "Team name as it appears in the hub navigation, e.g. Automated Services"
-        },
         {
           "name": "BusinessArea",
           "type": "Choice",
@@ -108,29 +93,15 @@
           "type": "Note"
         }
       ],
-      "views": []
+      "views": [],
+      "note": "On the team's business site, because a List web part only shows lists on its own site."
     },
     {
       "name": "Quotes",
-      "site": "Platform",
+      "site": "Team business",
       "titleLabel": "Name",
       "gallery": "tile-quotes.json",
       "fields": [
-        {
-          "name": "Lab",
-          "type": "Choice",
-          "choices": [
-            "24x7 Services",
-            "Automated Operations",
-            "Colleague Tooling",
-            "Data & Insights"
-          ]
-        },
-        {
-          "name": "Team",
-          "type": "Text",
-          "note": "Team name as it appears in the hub navigation, e.g. Automated Services"
-        },
         {
           "name": "Role",
           "type": "Text"
@@ -140,7 +111,8 @@
           "type": "Note"
         }
       ],
-      "views": []
+      "views": [],
+      "note": "On the team's business site, because a List web part only shows lists on its own site."
     },
     {
       "name": "Platforms",
@@ -168,7 +140,6 @@
     {
       "name": "Programme",
       "site": "Lab",
-      "gallery": "tile-labitems.json",
       "fields": [
         {
           "name": "Description",
@@ -178,10 +149,10 @@
           "name": "Stage",
           "type": "Choice",
           "choices": [
-            "Sense",
-            "Understand",
-            "Act",
-            "Prove"
+            "1 Sense",
+            "2 Understand",
+            "3 Act",
+            "4 Prove"
           ]
         },
         {
@@ -200,31 +171,66 @@
           "note": "The team in this Lab doing the work"
         },
         {
+          "name": "Shape",
+          "type": "Choice",
+          "choices": [
+            "Demoable",
+            "Incremental",
+            "Long-build"
+          ]
+        },
+        {
+          "name": "Size",
+          "type": "Choice",
+          "choices": [
+            "XS",
+            "S",
+            "M",
+            "L",
+            "XL"
+          ]
+        },
+        {
           "name": "SortOrder",
           "type": "Number"
         }
       ],
       "views": [
         {
+          "title": "Latest",
+          "fields": [
+            "Title",
+            "Stage",
+            "Team",
+            "State"
+          ],
+          "query": "<OrderBy><FieldRef Name='Modified' Ascending='FALSE'/></OrderBy>",
+          "rowLimit": 6,
+          "note": "Item limit 6, Limit the total number of items returned. State formatted with col-labstate.json. Shown on the Lab home page."
+        },
+        {
+          "title": "By stage",
+          "fields": [
+            "Title",
+            "Description",
+            "Team",
+            "Shape",
+            "Size",
+            "State"
+          ],
+          "query": "<GroupBy Collapse='FALSE'><FieldRef Name='Stage'/></GroupBy><OrderBy><FieldRef Name='SortOrder'/></OrderBy>",
+          "note": "Grouped by Stage. Shape, Size and State formatted with col-shape.json, col-size.json and col-labstate.json. Shown on the Lab Programme page."
+        },
+        {
           "title": "Board",
-          "layout": "Board, grouped by Stage (bucket order Sense, Understand, Act, Prove)",
+          "layout": "Board",
           "fields": [
             "Title",
             "Description",
             "Team",
             "State"
           ],
-          "note": "Create in the browser: + Add view, Board, group by Stage. Then Format current view, Advanced mode, paste tile-programme-board.json"
-        },
-        {
-          "title": "Cards",
-          "layout": "Gallery",
-          "fields": [
-            "Title",
-            "Description",
-            "State"
-          ],
-          "note": "Dark cards used on the team business site's Our Lab work page (tile-labitems.json)"
+          "note": "Board view grouped by Stage, card format tile-programme-board.json. Opened from the Programme page button."
         }
       ],
       "note": "One per Lab hub (/sites/ccs-{lab}/Lists/Programme). State 'Working' takes the site theme colour.",
@@ -238,10 +244,11 @@
           "name": "Lab",
           "type": "Choice",
           "choices": [
-            "24x7 Services",
-            "Automated Operations",
-            "Colleague Tooling",
-            "Data & Insights"
+            "24/7 Customer Support",
+            "Colleague Experience",
+            "Customer Journey Transformation",
+            "Data",
+            "Payments"
           ]
         },
         {
@@ -385,10 +392,11 @@
           "name": "Lab",
           "type": "Choice",
           "choices": [
-            "24x7 Services",
-            "Automated Operations",
-            "Colleague Tooling",
-            "Data & Insights"
+            "24/7 Customer Support",
+            "Colleague Experience",
+            "Customer Journey Transformation",
+            "Data",
+            "Payments"
           ]
         },
         {
@@ -667,7 +675,7 @@
     },
     {
       "name": "LabInvestigations",
-      "site": "Lab",
+      "site": "Team private",
       "fields": [
         {
           "name": "Stage",
@@ -812,11 +820,12 @@
           "name": "Lab",
           "type": "Choice",
           "choices": [
+            "24/7 Customer Support",
+            "Colleague Experience",
+            "Customer Journey Transformation",
+            "Data",
+            "Payments",
             "Platform",
-            "24x7 Services",
-            "Automated Operations",
-            "Colleague Tooling",
-            "Data & Insights",
             "Frontier"
           ]
         },
@@ -937,10 +946,11 @@
           "name": "Lab",
           "type": "Choice",
           "choices": [
-            "24x7 Services",
-            "Automated Operations",
-            "Colleague Tooling",
-            "Data & Insights"
+            "24/7 Customer Support",
+            "Colleague Experience",
+            "Customer Journey Transformation",
+            "Data",
+            "Payments"
           ]
         },
         {
@@ -969,103 +979,67 @@
       ],
       "views": [
         {
-          "title": "24x7 Services cards",
+          "title": "24/7 Customer Support",
           "layout": "Gallery",
           "fields": [
             "Title",
             "Description",
             "TeamMark",
-            "TeamSite",
-            "People"
+            "TeamSite"
           ],
-          "query": "<Where><Eq><FieldRef Name='Lab'/><Value Type='Choice'>24x7 Services</Value></Eq></Where><OrderBy><FieldRef Name='SortOrder'/></OrderBy>",
-          "note": "Full cards (tile-teams.json) on the Lab's Teams page"
+          "query": "<Where><Eq><FieldRef Name='Lab'/><Value Type='Choice'>24/7 Customer Support</Value></Eq></Where><OrderBy><FieldRef Name='SortOrder'/></OrderBy>",
+          "note": "Gallery view formatted with tile-teams-compact.json. Shown on the CCS Labs page under its Lab."
         },
         {
-          "title": "Automated Operations cards",
+          "title": "Colleague Experience",
           "layout": "Gallery",
           "fields": [
             "Title",
             "Description",
             "TeamMark",
-            "TeamSite",
-            "People"
+            "TeamSite"
           ],
-          "query": "<Where><Eq><FieldRef Name='Lab'/><Value Type='Choice'>Automated Operations</Value></Eq></Where><OrderBy><FieldRef Name='SortOrder'/></OrderBy>",
-          "note": "Full cards (tile-teams.json) on the Lab's Teams page"
+          "query": "<Where><Eq><FieldRef Name='Lab'/><Value Type='Choice'>Colleague Experience</Value></Eq></Where><OrderBy><FieldRef Name='SortOrder'/></OrderBy>",
+          "note": "Gallery view formatted with tile-teams-compact.json. Shown on the CCS Labs page under its Lab."
         },
         {
-          "title": "Colleague Tooling cards",
+          "title": "Customer Journey Transformation",
           "layout": "Gallery",
           "fields": [
             "Title",
             "Description",
             "TeamMark",
-            "TeamSite",
-            "People"
+            "TeamSite"
           ],
-          "query": "<Where><Eq><FieldRef Name='Lab'/><Value Type='Choice'>Colleague Tooling</Value></Eq></Where><OrderBy><FieldRef Name='SortOrder'/></OrderBy>",
-          "note": "Full cards (tile-teams.json) on the Lab's Teams page"
+          "query": "<Where><Eq><FieldRef Name='Lab'/><Value Type='Choice'>Customer Journey Transformation</Value></Eq></Where><OrderBy><FieldRef Name='SortOrder'/></OrderBy>",
+          "note": "Gallery view formatted with tile-teams-compact.json. Shown on the CCS Labs page under its Lab."
         },
         {
-          "title": "Data & Insights cards",
+          "title": "Data",
           "layout": "Gallery",
           "fields": [
             "Title",
             "Description",
             "TeamMark",
-            "TeamSite",
-            "People"
+            "TeamSite"
           ],
-          "query": "<Where><Eq><FieldRef Name='Lab'/><Value Type='Choice'>Data & Insights</Value></Eq></Where><OrderBy><FieldRef Name='SortOrder'/></OrderBy>",
-          "note": "Full cards (tile-teams.json) on the Lab's Teams page"
+          "query": "<Where><Eq><FieldRef Name='Lab'/><Value Type='Choice'>Data</Value></Eq></Where><OrderBy><FieldRef Name='SortOrder'/></OrderBy>",
+          "note": "Gallery view formatted with tile-teams-compact.json. Shown on the CCS Labs page under its Lab."
         },
         {
-          "title": "24x7 Services compact",
+          "title": "Payments",
           "layout": "Gallery",
           "fields": [
             "Title",
             "Description",
-            "TeamMark"
+            "TeamMark",
+            "TeamSite"
           ],
-          "query": "<Where><Eq><FieldRef Name='Lab'/><Value Type='Choice'>24x7 Services</Value></Eq></Where><OrderBy><FieldRef Name='SortOrder'/></OrderBy>",
-          "note": "Compact cards (tile-teams-compact.json) on CCS Labs and each Lab home"
-        },
-        {
-          "title": "Automated Operations compact",
-          "layout": "Gallery",
-          "fields": [
-            "Title",
-            "Description",
-            "TeamMark"
-          ],
-          "query": "<Where><Eq><FieldRef Name='Lab'/><Value Type='Choice'>Automated Operations</Value></Eq></Where><OrderBy><FieldRef Name='SortOrder'/></OrderBy>",
-          "note": "Compact cards (tile-teams-compact.json) on CCS Labs and each Lab home"
-        },
-        {
-          "title": "Colleague Tooling compact",
-          "layout": "Gallery",
-          "fields": [
-            "Title",
-            "Description",
-            "TeamMark"
-          ],
-          "query": "<Where><Eq><FieldRef Name='Lab'/><Value Type='Choice'>Colleague Tooling</Value></Eq></Where><OrderBy><FieldRef Name='SortOrder'/></OrderBy>",
-          "note": "Compact cards (tile-teams-compact.json) on CCS Labs and each Lab home"
-        },
-        {
-          "title": "Data & Insights compact",
-          "layout": "Gallery",
-          "fields": [
-            "Title",
-            "Description",
-            "TeamMark"
-          ],
-          "query": "<Where><Eq><FieldRef Name='Lab'/><Value Type='Choice'>Data & Insights</Value></Eq></Where><OrderBy><FieldRef Name='SortOrder'/></OrderBy>",
-          "note": "Compact cards (tile-teams-compact.json) on CCS Labs and each Lab home"
+          "query": "<Where><Eq><FieldRef Name='Lab'/><Value Type='Choice'>Payments</Value></Eq></Where><OrderBy><FieldRef Name='SortOrder'/></OrderBy>",
+          "note": "Gallery view formatted with tile-teams-compact.json. Shown on the CCS Labs page under its Lab."
         }
       ],
-      "note": "One row per team. Lab hubs show their own view through the Embed web part (view URL with ?env=WebViewList), because the List web part only shows lists on its own site."
+      "note": "One row per team across CCS, shown on the CCS Labs page with one view per Lab. Each Lab site keeps its own Teams list for its own pages, because a List web part only shows lists on its own site. Update both when a team changes."
     },
     {
       "name": "Tools",
@@ -1085,10 +1059,11 @@
           "display": "Used by",
           "type": "MultiChoice",
           "choices": [
-            "24x7 Services",
-            "Automated Operations",
-            "Colleague Tooling",
-            "Data & Insights"
+            "24/7 Customer Support",
+            "Colleague Experience",
+            "Customer Journey Transformation",
+            "Data",
+            "Payments"
           ],
           "format": "col-usedby.json"
         },
@@ -1123,53 +1098,114 @@
             "LicenceOwner"
           ],
           "query": "<OrderBy><FieldRef Name='Title'/></OrderBy>"
-        },
-        {
-          "title": "Used by 24x7 Services",
-          "fields": [
-            "Title",
-            "Vendor",
-            "Purpose",
-            "ToolStatus",
-            "LicenceOwner"
-          ],
-          "query": "<Where><Eq><FieldRef Name='UsedBy'/><Value Type='MultiChoice'>24x7 Services</Value></Eq></Where><OrderBy><FieldRef Name='Title'/></OrderBy>"
-        },
-        {
-          "title": "Used by Automated Operations",
-          "fields": [
-            "Title",
-            "Vendor",
-            "Purpose",
-            "ToolStatus",
-            "LicenceOwner"
-          ],
-          "query": "<Where><Eq><FieldRef Name='UsedBy'/><Value Type='MultiChoice'>Automated Operations</Value></Eq></Where><OrderBy><FieldRef Name='Title'/></OrderBy>"
-        },
-        {
-          "title": "Used by Colleague Tooling",
-          "fields": [
-            "Title",
-            "Vendor",
-            "Purpose",
-            "ToolStatus",
-            "LicenceOwner"
-          ],
-          "query": "<Where><Eq><FieldRef Name='UsedBy'/><Value Type='MultiChoice'>Colleague Tooling</Value></Eq></Where><OrderBy><FieldRef Name='Title'/></OrderBy>"
-        },
-        {
-          "title": "Used by Data & Insights",
-          "fields": [
-            "Title",
-            "Vendor",
-            "Purpose",
-            "ToolStatus",
-            "LicenceOwner"
-          ],
-          "query": "<Where><Eq><FieldRef Name='UsedBy'/><Value Type='MultiChoice'>Data & Insights</Value></Eq></Where><OrderBy><FieldRef Name='Title'/></OrderBy>"
         }
       ],
-      "note": "One list of every tool and partner for CCS. Each Lab's Tools and skills page embeds its own view."
+      "note": "One list of every tool and partner for CCS, shown on the CCS Tools and partners page. UsedBy is formatted with col-usedby.json. Each Lab site keeps its own Tools list."
+    },
+    {
+      "name": "Teams",
+      "site": "Lab",
+      "gallery": "tile-teams.json",
+      "fields": [
+        {
+          "name": "Description",
+          "type": "Note"
+        },
+        {
+          "name": "TeamMark",
+          "display": "Team mark",
+          "type": "URL",
+          "note": "The Lab mark at 64 px; every team in a Lab shows its Lab's mark"
+        },
+        {
+          "name": "TeamSite",
+          "display": "Team site",
+          "type": "URL"
+        },
+        {
+          "name": "People",
+          "type": "Number"
+        },
+        {
+          "name": "SortOrder",
+          "type": "Number"
+        }
+      ],
+      "views": [
+        {
+          "title": "Cards",
+          "layout": "Gallery",
+          "fields": [
+            "Title",
+            "Description",
+            "TeamMark",
+            "TeamSite",
+            "People"
+          ],
+          "query": "<OrderBy><FieldRef Name='SortOrder'/></OrderBy>",
+          "note": "Gallery view formatted with tile-teams.json. Shown on the Lab Teams page."
+        },
+        {
+          "title": "Compact",
+          "layout": "Gallery",
+          "fields": [
+            "Title",
+            "Description",
+            "TeamMark",
+            "TeamSite"
+          ],
+          "query": "<OrderBy><FieldRef Name='SortOrder'/></OrderBy>",
+          "note": "Gallery view formatted with tile-teams-compact.json. Shown on the Lab home page."
+        }
+      ],
+      "note": "One on each Lab site, holding that Lab's teams only."
+    },
+    {
+      "name": "Tools",
+      "site": "Lab",
+      "fields": [
+        {
+          "name": "Vendor",
+          "type": "Text"
+        },
+        {
+          "name": "Purpose",
+          "display": "What we use it for",
+          "type": "Text"
+        },
+        {
+          "name": "ToolStatus",
+          "display": "Status",
+          "type": "Choice",
+          "choices": [
+            "Live",
+            "Pilot",
+            "Next",
+            "Retiring"
+          ],
+          "format": "col-toolstatus.json"
+        },
+        {
+          "name": "LicenceOwner",
+          "display": "Licence owner",
+          "type": "Text",
+          "note": "A role, not a person: Technology Platform Lead, Business Platform Lead or Lab Engineering Lead, {Lab}"
+        }
+      ],
+      "views": [
+        {
+          "title": "All tools",
+          "fields": [
+            "Title",
+            "Vendor",
+            "Purpose",
+            "ToolStatus",
+            "LicenceOwner"
+          ],
+          "query": "<OrderBy><FieldRef Name='Title'/></OrderBy>"
+        }
+      ],
+      "note": "One on each Lab site, holding the tools that Lab uses. ToolStatus is formatted with col-toolstatus.json. A tool used by several Labs has a row on each Lab site and one on the CCS site."
     },
     {
       "name": "Ideas",
@@ -1293,10 +1329,11 @@
           "display": "Handed to",
           "type": "Choice",
           "choices": [
-            "24x7 Services",
-            "Automated Operations",
-            "Colleague Tooling",
-            "Data & Insights"
+            "24/7 Customer Support",
+            "Colleague Experience",
+            "Customer Journey Transformation",
+            "Data",
+            "Payments"
           ]
         },
         {
@@ -1387,5 +1424,5 @@
       "note": "Source for the technology radar (Deneb technology-radar spec). Reviewed quarterly."
     }
   ],
-  "note": "site: Platform lists live once on /sites/ccs; Lab lists on each Lab hub; Frontier lists on /sites/ccs-frontier; Team lists on each team site. Lab hubs and team sites show platform lists through the Embed web part with the list view URL plus ?env=WebViewList, because the List web part only shows lists on its own site."
+  "note": "site: Platform lists live on /sites/ccs; Lab lists on each Lab site; Frontier lists on /sites/ccs-frontier; Team lists on each team site. A List web part only shows lists on its own site, so a list is created on every site whose pages show it. Pages link to lists on other sites; they do not embed them."
 }

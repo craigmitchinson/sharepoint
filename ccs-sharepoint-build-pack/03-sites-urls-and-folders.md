@@ -2,28 +2,24 @@
 
 ## How the estate fits together
 
-CCS is the hub at the top. Its hub navigation is the main navigation on every CCS page, and its site navigation is off. The four Lab hubs are hubs in their own right, joined to CCS, so a Lab page shows the Lab's navigation and inherits CCS search and news roll-up. Team sites join their Lab hub. Every site people come to read is a communication site; each team's private working space, and Frontier's, is a Teams-connected team site. Frontier is an ordinary site associated with the CCS hub, so it shows the CCS navigation with Frontier added as a link, and keeps its own purple theme and site navigation.
+CCS is an ordinary communication site at the top. No site is registered as a hub, because that needs a SharePoint admin: every other site starts its navigation with a CCS menu that links back to the CCS site, and news is pulled from named sites. Every site people come to read is a communication site; each team's private working space, and Frontier's, is a Teams-connected team site. Each Lab has its own site and theme, and its team sites use the Lab's theme.
 
-| Level | Site | Address | Joined to | Theme |
+| Level | Site | Address | Links back to | Theme |
 |---|---|---|---|---|
-| Platform | Colleague & Customer Service | `/sites/ccs` | Hub (top) | CCS platform-navy |
-| Lab | 24x7 Services Lab | `/sites/ccs-247` | CCS hub | CCS 24x7-services (burnt orange) |
-| Lab | Automated Operations Lab | `/sites/ccs-autoops` | CCS hub | CCS automated-operations (crimson) |
-| Lab | Colleague Tooling Lab | `/sites/ccs-tooling` | CCS hub | CCS colleague-tooling (blue) |
-| Lab | Data & Insights Lab | `/sites/ccs-insights` | CCS hub | CCS data-and-insights (teal) |
-| Forum | Frontier (communication site) | `/sites/ccs-frontier` | Associated with CCS | CCS frontier (purple) |
-| Forum | Frontier Team (team site, connected to Teams) | `/sites/ccs-frontier-team` | Associated with CCS | CCS frontier (purple) |
-| Team | Automated Services (business site) | `/sites/ccs-autoops-services` | Automated Operations Lab | Inherits the Lab's |
-| Team | Automated Services Team (private site) | `/sites/ccs-autoops-services-team` | Automated Operations Lab | Inherits the Lab's |
+| Platform | Colleague & Customer Service | `/sites/ccs` | (top) | CCS platform (navy) |
+| Lab | 24/7 Customer Support Lab | `/sites/ccs-support` | CCS, from its CCS menu | ember |
+| Lab | Colleague Experience Lab | `/sites/ccs-experience` | CCS, from its CCS menu | seafoam |
+| Lab | Customer Journey Transformation Lab | `/sites/ccs-journeys` | CCS, from its CCS menu | crimson |
+| Lab | Data Lab | `/sites/ccs-data` | CCS, from its CCS menu | magenta |
+| Lab | Payments Lab | `/sites/ccs-payments` | CCS, from its CCS menu | sapphire |
+| Forum | Frontier (communication site) | `/sites/ccs-frontier` | CCS, from its CCS menu | purple |
+| Forum | Frontier Team (team site, connected to Teams) | `/sites/ccs-frontier-team` | Frontier | purple |
+| Team | Automated Services (business site) | `/sites/ccs-journeys-services` | CCS and its Lab | crimson, its Lab's theme |
+| Team | Automated Services Team (private site) | `/sites/ccs-journeys-services-team` | Its business site | crimson, its Lab's theme |
 
 Address pattern: `ccs` for the platform, `ccs-{lab}` for a Lab, `ccs-{lab}-{team}` for a team's business site and `ccs-{lab}-{team}-team` for its private site. Codes are lower case, one word where possible, 12 characters at most.
 
-| Lab | Teams (business site addresses) |
-|---|---|
-| 24x7 Services | Monitoring `ccs-247-monitoring`, Incident Response `ccs-247-incidents`, Resilience `ccs-247-resilience`, Release Management `ccs-247-releases` |
-| Automated Operations | Automated Services `ccs-autoops-services`, Agent Engineering `ccs-autoops-agents`, Process Intelligence `ccs-autoops-intelligence` |
-| Colleague Tooling | Case Tools `ccs-tooling-case`, Knowledge `ccs-tooling-knowledge`, Desktop `ccs-tooling-desktop` |
-| Data & Insights | Reporting `ccs-insights-reporting`, Data Engineering `ccs-insights-engineering` |
+Team addresses for every Lab are in `00-site-register.md`. The addresses are suggestions: a site address is fixed when the site is created, so if a site already exists keep its address.
 
 If an existing Teams site has an old address, a SharePoint admin can change it (Active sites, Edit address, or `Start-SPOSiteRename` with `-ValidationOnly` first). The old address keeps redirecting.
 
@@ -34,9 +30,9 @@ Every site at a level has the same page set with the same file names. Nothing is
 | Site | Pages (file names in SitePages) |
 |---|---|
 | CCS | Home, `labs.aspx`, `find-a-solution.aspx`, `tools-and-partners.aspx`, `front-door.aspx`, `trust-and-controls.aspx`, `how-we-count-value.aspx`, `news.aspx`, news posts |
-| Each Lab hub | Home, `teams.aspx`, `programme.aspx`, `tools-and-skills.aspx`, `rules.aspx`, `news.aspx`, news posts |
+| Each Lab site | Home, `teams.aspx`, `programme.aspx`, `tools-and-skills.aspx`, `rules.aspx`, `news.aspx`, news posts |
 | Frontier | Home, `ideas.aspx`, `experiments.aspx`, `experiments/{experiment}.aspx` (one per experiment, from the template), `showcase.aspx`, `methods.aspx`, `get-involved.aspx`, news posts |
-| Team business site | Home, `what-we-deliver.aspx`, `our-people.aspx`, `what-we-can-do.aspx`, `our-lab-work.aspx`, `contact-us.aspx`, `solutions/{solution}.aspx` (one per live solution, created by flow), `value/{area}.aspx` (insurance, pensions, investments), news posts |
+| Team business site | Home, `what-we-deliver.aspx`, `our-people.aspx`, `what-we-can-do.aspx`, `contact-us.aspx`, `solutions/{solution}.aspx` (one per live solution, created by flow), `value/{area}.aspx` (insurance, pensions, investments), news posts |
 | Team private site | Home, `delivery.aspx`, `service.aspx`, `cost-and-value.aspx`, `capability.aspx`, `ways-of-working.aspx` |
 
 Front door, Trust and controls, How we count value and Find a solution exist only on CCS. Every "Ask a question", "Report a problem", "Change something" and "Bring us something new" link on every site opens the CCS Requests forms, and every "Ask the CCS agent" button opens the one CCS agent.
@@ -111,14 +107,14 @@ Documents/
 | Thing | Pattern | Example |
 |---|---|---|
 | Site title | Plain name | Automated Services |
-| Lab hub title | Lab name + "Lab" | Automated Operations Lab |
+| Lab hub title | Lab name + "Lab" | Customer Journey Transformation Lab |
 | Private site title | Plain name + "Team" | Automated Services Team |
 | Page file name | lower case, hyphens | `what-we-deliver.aspx` |
 | List | Singular or plural noun, no spaces | `Solutions`, `Requests`, `Programme` |
 | Column internal name | PascalCase, no spaces, set at creation | `BusinessArea`, `HeroJourney` |
 | Entra group | `CCS-{lab}-{team}-{role}` | `CCS-AutoOps-Services-Editors` |
 | Power BI workspace | `CCS Estate`, `CCS Estate (Dev)`, `(Test)` | |
-| Power BI report | `CCS · {site}` | `CCS · 24x7 Services Lab` |
+| Power BI report | `CCS · {site}` | `CCS · 24/7 Customer Support Lab` |
 | Power BI report page | `{Level} · {Page} · {size}` | `Team · What we deliver · 16:9` |
 | Flow | `CCS · {what it does}` | `CCS · Request update card` |
 | Agent | `CCS agent` | |

@@ -1,5 +1,7 @@
 # Build guide
 
+> **December 2026.** The estate is being built by a site owner with no admin help, so `01a-build-without-admin.md` and `05-page-build-sheets/` are the working instructions and take precedence over this file. There are no hubs, no tenant themes and no provisioning scripts in that route. Labs are now 24/7 Customer Support (ember), Colleague Experience (seafoam), Customer Journey Transformation (crimson), Data (magenta) and Payments (sapphire). Ember, seafoam, magenta and sapphire are provisional colours until the final Lab marks arrive.
+
 Work through the steps in order. Each step names who does it and what must be true before moving on. Sizes and settings are in `04-design-spec.md` and the page build sheets; this guide is the sequence.
 
 ## Step 0. Decisions and admin requests (before any build)
@@ -7,7 +9,7 @@ Work through the steps in order. Each step names who does it and what must be tr
 | Decision or request | Who | Done when |
 |---|---|---|
 | Site names and addresses (see `03-sites-urls-and-folders.md`) | Business Platform Lead | Signed off |
-| Site colours: navy CCS, crimson Automated Operations, burnt orange 24x7 Services, blue Colleague Tooling, teal Data & Insights, purple Frontier | Business Platform Lead | Agreed with brand |
+| Site colours: navy CCS, crimson Customer Journey Transformation, ember 24/7 Customer Support, blue Colleague Experience, teal Data, purple Frontier | Business Platform Lead | Agreed with brand |
 | Front door: one CCS intake with four routes, routed to every Lab and team | Business Platform Lead with each Lab Product Owner | Agreed in writing |
 | Definition of value | Finance business partner | "How we count value" signed off |
 | Admin requests raised (wording in `02-access-and-permissions.md`) | Technology Platform Lead | All approved |
@@ -16,9 +18,9 @@ Microsoft 365 E7 covers the licences: every colleague has Power BI Pro, so they 
 
 ## Step 1. Sites and hubs
 
-1. Run `08-provisioning/Provision-Sites.ps1` as a SharePoint admin. It adds the six themes, creates CCS, the four Lab hubs and Frontier, registers the hubs, joins each Lab hub to CCS, associates Frontier with CCS, and creates and joins the Automated Services business site.
+1. Run `08-provisioning/Provision-Sites.ps1` as a SharePoint admin. It adds the six themes, creates CCS, the five Lab hubs and Frontier, registers the hubs, joins each Lab hub to CCS, associates Frontier with CCS, and creates and joins the Automated Services business site.
 2. Create the Automated Services Team private site from Teams (so it has a team and channels), then run the script with `-AssociatePrivateSite`.
-3. CCS hub navigation (Site settings, Navigation on the hub): Home, Labs (with the four Labs beneath), Find a solution, Tools and partners, Front door, Trust and controls, How we count value, Frontier, News. Turn CCS's own site navigation off.
+3. CCS hub navigation (Site settings, Navigation on the hub): Home, Labs (with the five Labs beneath), Find a solution, Tools and partners, Front door, Trust and controls, How we count value, Frontier, News. Turn CCS's own site navigation off.
 4. Each Lab hub's navigation: its team sites and its pages, as in its page build sheet. Frontier's site navigation: Home, Ideas, Experiments, Showcase, Methods, Get involved.
 5. Check: a team site shows its Lab's navigation; a Lab hub lists CCS as its parent hub in Site information; Frontier shows the CCS navigation and its own purple header.
 
@@ -47,7 +49,7 @@ Microsoft 365 E7 covers the licences: every colleague has Power BI Pro, so they 
 
 ## Step 5. Pages
 
-Build every page from `05-page-build-sheets/`: CCS first, then the four Lab hubs, then Frontier, then the team sites. Keep the offline copy (`design/offline/index.html`) open beside SharePoint and turn on Web part labels. Publish nothing until every page on a site is built.
+Build every page from `05-page-build-sheets/`: CCS first, then the five Lab hubs, then Frontier, then the team sites. Keep the offline copy (`design/offline/index.html`) open beside SharePoint and turn on Web part labels. Publish nothing until every page on a site is built.
 
 ## Step 6. Flows
 

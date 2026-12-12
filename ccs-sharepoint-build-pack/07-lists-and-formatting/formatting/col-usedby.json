@@ -17,8 +17,8 @@
         "padding": "2px 8px",
         "border-radius": "2px",
         "margin": "0 4px 4px 0",
-        "background-color": "=if([$lab] == '24x7 Services', '#FBE3D5', if([$lab] == 'Automated Operations', '#D8DCE4', if([$lab] == 'Colleague Tooling', '#D5E0ED', if([$lab] == 'Data & Insights', '#D1E9EB', '#EDEBE9'))))",
-        "color": "=if([$lab] == '24x7 Services', '#5C260A', if([$lab] == 'Automated Operations', '#1C2E53', if([$lab] == 'Colleague Tooling', '#133F7A', if([$lab] == 'Data & Insights', '#006670', '#323130'))))"
+        "background-color": "=if([$lab] == '24/7 Customer Support', '#FCEBE4', if([$lab] == 'Colleague Experience', '#E0F4EF', if([$lab] == 'Customer Journey Transformation', '#FBE7EB', if([$lab] == 'Data', '#F8E4F4', if([$lab] == 'Payments', '#E3EAFB', '#EDEBE9')))))",
+        "color": "=if([$lab] == '24/7 Customer Support', '#8A2A0E', if([$lab] == 'Colleague Experience', '#085C4F', if([$lab] == 'Customer Journey Transformation', '#A11030', if([$lab] == 'Data', '#7D106B', if([$lab] == 'Payments', '#143B94', '#323130')))))"
       }
     }
   ]

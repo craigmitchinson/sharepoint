@@ -74,7 +74,7 @@ Every Power BI visual on the designs, with the report it lives in and the Deneb 
 
 Where a chart sits in a Two columns section on its page build sheet, build its page at 640 × 360 rather than 1280 × 720 (see Page sizes below). Frontier's own specs, already in purple, and placeholder images for every Frontier visual are in the separate Frontier build pack.
 
-Reports: `CCS · Platform`, one per Lab (`CCS · 24x7 Services Lab` and so on), `CCS · Frontier`, `CCS · Automated Services` and `CCS · Automated Services Team`. Each uses the Power BI theme for its site from `theme/` (`powerbi-theme-{site}.json`).
+Reports: `CCS · Platform`, one per Lab (`CCS · 24/7 Customer Support Lab` and so on), `CCS · Frontier`, `CCS · Automated Services` and `CCS · Automated Services Team`. Each uses the Power BI theme for its site from `theme/` (`powerbi-theme-{site}.json`).
 
 KPI strips sit on a custom-size page and are embedded with the Embed web part at a fixed height, because the Power BI web part only offers 16:9 and 4:3. Everything else uses the Power BI web part at 16:9.
 
@@ -85,9 +85,9 @@ Page sizes: a chart that sits in a half-width column (two-column section) is bui
 1. Add Deneb from AppSource (certified). Your Power BI admin must allow it (see `02-access-and-permissions.md`).
 2. Add a Deneb visual, add the fields named in the spec's `description`, open the editor, choose Vega-Lite, and paste the spec from `deneb/specs/`.
 3. In the Config tab, paste the config for the report's site: `deneb/ccs-config-{site}.json` (platform-navy, automated-operations, 24x7-services, colleague-tooling, data-and-insights, frontier). It holds every colour, font and style.
-4. The specs are drawn in Automated Operations crimson. For another site, replace the five accent values in the spec before pasting:
+4. The specs are drawn in Customer Journey Transformation crimson. For another site, replace the five accent values in the spec before pasting:
 
-| Crimson in the spec | Platform navy | 24x7 Services | Colleague Tooling | Data & Insights | Frontier |
+| Crimson in the spec | Platform navy | 24/7 Customer Support | Colleague Experience | Data | Frontier |
 |---|---|---|---|---|---|
 | #CE143D | #243B6B | #B84C14 | #18519D | #00838F | #4F2391 |
 | #A11030 | #1C2E53 | #8F3A0E | #133F7A | #006670 | #2E1458 |

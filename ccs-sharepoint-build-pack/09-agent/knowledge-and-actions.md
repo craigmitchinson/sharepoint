@@ -10,7 +10,7 @@
 | Tools | SharePoint list | `/sites/ccs/Lists/Tools` | Which tools CCS runs and who owns them |
 | Platform pages | SharePoint site | `/sites/ccs` (Front door, Trust and controls, How we count value, Find a solution, Labs, Tools and partners) | Routes, time promises, controls, value rules |
 | Frontier | SharePoint site | `/sites/ccs-frontier` (pages, Ideas, Experiments) | Whether an idea is already being tested, and how to raise one |
-| Lab programmes | SharePoint sites | `/sites/ccs-autoops`, `/sites/ccs-247`, `/sites/ccs-tooling`, `/sites/ccs-insights` | What each Lab is working on |
+| Lab programmes | SharePoint sites | `/sites/ccs-journeys`, `/sites/ccs-support`, `/sites/ccs-experience`, `/sites/ccs-data` | What each Lab is working on |
 | Team business sites | SharePoint sites | `/sites/ccs-*-*` (business sites only, never `-team` private sites) | Capabilities, platforms, solution pages, stories |
 
 Never add the Requests list as knowledge: requests are private to the person who raised them. The agent reads requests only through the "My requests" action, which runs as the person asking.
@@ -32,7 +32,7 @@ Each flow runs in the `CCS Agents` environment with connection references, owned
 The colleague never chooses a Lab or team. The agent works it out in this order, and a person always confirms:
 
 1. A matching solution in the Solutions catalogue: its Lab and Team take the request (a problem with Claims triage goes to Automated Services).
-2. No solution, but a team whose description in the Teams list fits: the agent suggests that team (a slow Pega screen goes to Case Tools in Colleague Tooling).
+2. No solution, but a team whose description in the Teams list fits: the agent suggests that team (a slow Pega screen goes to Case Tools in Colleague Experience).
 3. Neither: the request is created with Lab and Team set to "Routing", and the Request routing flow tells the Lab Product Owners, who assign it within one working day.
 
 The Request routing flow notifies the team's Product Owner, who can pass it to another team in one step. Every change of team is kept in the item's history, so the routing improves from real cases, and the evaluation set grows from them.

@@ -1,94 +1,118 @@
-# Team private site: Automated Services Team (`/sites/ccs-autoops-services-team`)
+# Automated Services Team private site: page build sheets
 
-Theme: CCS automated-operations (crimson (inherited from the Lab hub)). Header: Compact layout.
-Hub navigation: Automated Operations Lab hub (associated with the CCS platform hub). Links: About the Lab, Automated Services, Agent Engineering, Process Intelligence, Front door, CCS platform.
-Site navigation: Home, Delivery, Service, Cost and value, Capability, Ways of working, Documents, Conversations, Recycle bin, Edit.
-Footer: none.
+Built as a site owner in SharePoint Online: standard sections (one, two or three columns, one-third left or right), standard web parts, list and view formatting JSON. No hub, no tenant theme, no custom web part.
+Section backgrounds come from the site theme: None (white), Soft, Strong and Dark. List and document library web parts always keep a white background, so they sit on white sections.
+A List web part shows only lists on its own site, grows with its list and never shows a scroll bar. Home pages use views with an item limit and a See all link.
+The same notes, with the JSON to copy, are on every page of the design: open the page on the Claude canvas, or from `design/offline/index.html`, and use the purple markers.
+This is a Teams-connected team site: navigation runs down the left, the page is narrower, and there is no footer.
 
-Each table lists the page top to bottom. "Web part and settings" is exactly what to add; "Content" is the opening of the copy as designed (open the page in the offline copy for every word). Background: None is white, Neutral is the grey section background, Soft and Strong are the theme section backgrounds.
+## Team site · Home
 
-## Home
+Address: `/sites/ccs-journeys-services-team (home page)` · Design: `design/offline/pages/TeamHome.html`
 
-Address: `/sites/ccs-autoops-services-team` · Design: `TeamHome` in the offline copy and on the canvas.
+| Where | Web part | Settings | JSON |
+|---|---|---|---|
+| Title | Title area | 1. Edit the page, select the title area, choose layout Plain, alignment Left. 2. Turn on Show text block above title and type: Team site. 3. Turn off Show published date and remove the author. |  |
+| Section 1, column 1 | Text web part | 1. Add a Text web part. 2. Headings use the Heading 2 and Heading 3 styles; body copy is Normal text. Type the copy as shown. 3. One paragraph of Normal text. The two-thirds column keeps the lines to a comfortable reading length. |  |
+| Section 1, column 2 | Button web part and Text web part | 1. Add a Button web part. Label: Open the delivery board. Alignment: Left. 2. Link: the Portfolio list, Board view. 3. Add a Text web part under it with one line at size 15. |  |
+| Section 2 | Text web part | 1. Add a Text web part. 2. Headings use the Heading 2 and Heading 3 styles; body copy is Normal text. Type the copy as shown. 3. Heading 2. |  |
+| Section 2 | Power BI web part | 1. Report page: Team home, estate strip, page size 1040 by 190, so it fills the column without scaling the text. 2. Until the report is published: Image web part with a placeholder PNG from the Brand library, alt text "Placeholder: {visual name}". 3. When the report is live: delete the image and add the Power BI web part with the report page link. Turn off the navigation pane, filter pane and action bar. 4. One Power BI web part holds the whole visual, so nothing inside it has to be lined up by hand in SharePoint. |  |
+| Section 3 | Text web part | 1. Add a Text web part. 2. Headings use the Heading 2 and Heading 3 styles; body copy is Normal text. Type the copy as shown. 3. Heading 2, then one line at size 15. |  |
+| Section 3 | Power BI web part | 1. Report page: Team home, front door strip, page size 1040 by 190, so it fills the column without scaling the text. 2. Until the report is published: Image web part with a placeholder PNG from the Brand library, alt text "Placeholder: {visual name}". 3. When the report is live: delete the image and add the Power BI web part with the report page link. Turn off the navigation pane, filter pane and action bar. 4. One Power BI web part holds the whole visual, so nothing inside it has to be lined up by hand in SharePoint. 5. Power BI sits cleanly on a Soft section; lists do not. |  |
+| Section 4, column 1 | News web part | 1. Add a News web part. Source: This site. Layout: List. Number of posts: 3. 2. Title: Team news. 3. Turn off Show author and Show views, keep Show date. 4. Each post uses the dark or the light site thumbnail from backgrounds until it has a photo or screenshot of its own. Alternate them. |  |
+| Section 4, column 2 | Events web part | 1. Add an Events web part. Source: Events list on this site. Layout: Compact. Show up to 4 items. 2. Title: Coming up. 3. Source: the calendar of the Microsoft 365 group behind this team site, so Teams meetings appear without retyping. |  |
+| Section 5 | Quick links web part | 1. Add a Quick links web part. Layout: Button. Show descriptions: on. Show icons: on, icon on the left. Button appearance: Outline. 2. Title: Tools. 3. Add the eight tools the team opens every day. For each: the title, the description as shown, and an icon picked from the built-in icon list. 4. Quick links takes the site theme colours by itself and reflows to the column width, so there is no JSON and nothing to line up. 5. Eight is the limit here: past that, move the rest to a Tools page and link to it. |  |
+| Section 6 | Document library web part | 1. Add a Document library web part: library Documents. 2. View: All documents with only Name and Modified shown. Size Autosize. Turn off the command bar. Title: Recent documents. 3. A document library web part keeps a white background, so place it on a white section. 4. Sort the view by Modified, newest first, and set its Item limit to 5 so the page stays short. |  |
 
-| # | Background | Layout | Web part and settings | Content |
-|---|---|---|---|---|
-| Title | Plain | Full width | Title area · Plain layout | Automated Services Team |
-| 1 | None | One column | Text web part | Everything the team needs day to day: what is live, what is moving, and where things are. |
-| 2 | None | One column | Embed web part · Power BI secure embed, iframe height 220 | Availability, last 7 days 99.2% Target 99.5% Failed cases today 37 ▼ 12 vs yesterday Open incidents 2 0 priority 1 Requests waiting 14 Oldest 9 days |
-| 3 | Neutral | One column | Embed web part · Power BI, site and front door measures, height 220 | Requests through the front door 84% ▲ from 41% by email Median time to qualify 6 days Target 10 days Solution pages read by Risk and Audit 212 This quarter Agent answers needing no person 41% Shadow testing, 312 question |
-| 4 | None | Two columns | News web part · list layout | WorkHQ migration: what changes for build and run Platform team · 3 Oct New standard: Python services and versioning Engineering Lead · 26 Sep Lab update: first agent enters shadow replay Lab · 19 Sep |
-|  |  |  | Events web part · compact layout | OCT 14 Showcase: Wealth & Insurance takeover 14:00 · Auditorium and Teams |
-| 5 | Neutral | One column | Quick links web part · tiles layout, custom images | Intake triage Delivery board Flightdeck Liftoff Controls Centre Estate dashboard Dynatrace Blue Prism Control Room |
-| 6 | None | One column | Document library web part | Recent documents |
+## Team site · Delivery
 
-## Delivery
+Address: `/sites/ccs-journeys-services-team/SitePages/delivery.aspx` · Design: `design/offline/pages/TeamDelivery.html`
 
-Address: `SitePages/delivery.aspx` · Design: `TeamDelivery` in the offline copy and on the canvas.
+| Where | Web part | Settings | JSON |
+|---|---|---|---|
+| Title | Title area | 1. Edit the page, select the title area, choose layout Plain, alignment Left. 2. Turn on Show text block above title and type: Delivery. 3. Turn off Show published date and remove the author. |  |
+| Section 1, column 1 | Text web part | 1. Add a Text web part. 2. Headings use the Heading 2 and Heading 3 styles; body copy is Normal text. Type the copy as shown. 3. One paragraph of Normal text. The two-thirds column keeps the lines to a comfortable reading length. |  |
+| Section 1, column 2 | Button web part and Text web part | 1. Add a Button web part. Label: Open the full board. Alignment: Left. 2. Link: the Portfolio list, Board view (grouped by Gate). 3. Add a Text web part under it with one line at size 15. 4. The Board view shows all six gates. A page cannot: a section stops at three columns, so this page uses one Power BI strip and one list instead. |  |
+| Section 2 | Text web part | 1. Add a Text web part. 2. Headings use the Heading 2 and Heading 3 styles; body copy is Normal text. Type the copy as shown. 3. Heading 2. |  |
+| Section 2 | Power BI web part | 1. Report page: Delivery, pipeline strip, page size 1040 by 190, so it fills the column without scaling the text. 2. Until the report is published: Image web part with a placeholder PNG from the Brand library, alt text "Placeholder: {visual name}". 3. When the report is live: delete the image and add the Power BI web part with the report page link. Turn off the navigation pane, filter pane and action bar. 4. One Power BI web part holds the whole visual, so nothing inside it has to be lined up by hand in SharePoint. 5. Six gates are six cards inside one visual. Six separate web parts would not fit a row. |  |
+| Section 3, column 1 | Power BI web part | 1. Report page: Delivery, by squad, page size 500 by 260, so it fills the column without scaling the text. 2. Until the report is published: Image web part with a placeholder PNG from the Brand library, alt text "Placeholder: {visual name}". 3. When the report is live: delete the image and add the Power BI web part with the report page link. Turn off the navigation pane, filter pane and action bar. 4. One Power BI web part holds the whole visual, so nothing inside it has to be lined up by hand in SharePoint. |  |
+| Section 3, column 2 | Power BI web part | 1. Report page: Delivery, time at gate, page size 500 by 260, so it fills the column without scaling the text. 2. Until the report is published: Image web part with a placeholder PNG from the Brand library, alt text "Placeholder: {visual name}". 3. When the report is live: delete the image and add the Power BI web part with the report page link. Turn off the navigation pane, filter pane and action bar. 4. One Power BI web part holds the whole visual, so nothing inside it has to be lined up by hand in SharePoint. |  |
+| Section 4, column 1 | Text web part | 1. Add a Text web part. 2. Headings use the Heading 2 and Heading 3 styles; body copy is Normal text. Type the copy as shown. 3. First line typed in capitals: size 12, bold, theme colour. Then Heading 3 and Normal text. |  |
+| Section 4, column 2 | Text web part | 1. Add a Text web part. 2. Headings use the Heading 2 and Heading 3 styles; body copy is Normal text. Type the copy as shown. 3. First line typed in capitals: size 12, bold, theme colour. Then Heading 3 and Normal text. |  |
+| Section 4, column 3 | Text web part | 1. Add a Text web part. 2. Headings use the Heading 2 and Heading 3 styles; body copy is Normal text. Type the copy as shown. 3. First line typed in capitals: size 12, bold, theme colour. Then Heading 3 and Normal text. |  |
+| Section 5 | Text web part | 1. Add a Text web part. 2. Headings use the Heading 2 and Heading 3 styles; body copy is Normal text. Type the copy as shown. 3. Heading 2, then one line at size 15. |  |
+| Section 6 | List web part · Portfolio, view In flight | 1. In the Portfolio list on this team site, create a view named In flight: layout List, showing Outcome (the Title column), Area, Squad, Shape, Size, Gate and Owner; filter Gate is not equal to Sustained. 2. Format the columns, not the view: on each column heading choose Column settings, Format this column, Advanced mode, and paste its file. Gate uses col-gate.json; Shape uses col-shape.json; Size uses col-size.json. The first file is below; the others are in the same GitHub folder. 3. On the page add a List web part: list Portfolio, view In flight, size Autosize. Turn off the command bar; leave See all on, and clear the web part title. 4. A list web part grows with its list and never shows a scroll bar of its own. It keeps a white background, so it sits on a white section. 5. With many items in flight the list simply gets longer. Past about 25 rows, set an Item limit of 25 on this view and leave See all on. | `col-gate.json` |
+| Section 7 | Text web part | 1. Add a Text web part. 2. Headings use the Heading 2 and Heading 3 styles; body copy is Normal text. Type the copy as shown. 3. Heading 2, then one line at size 15. |  |
+| Section 8 | List web part · LabInvestigations, view By stage | 1. In the LabInvestigations list, create a view named By stage: layout List, showing Title and State, grouped by Stage with groups expanded. 2. On the State column choose Column settings, Format this column, Advanced mode, and paste the JSON below. Working takes the site theme colour by itself. 3. On the page add a List web part: list LabInvestigations, view By stage, size Autosize. Turn off the command bar and clear the title. 4. A List web part can only show a list on the same site as the page. Keep LabInvestigations on this team site; if the Lab holds it on its own site, replace this web part with a Button linking to the Lab view. Do not use the Embed web part: it gives a fixed-height frame with its own scroll bar. | `col-labstate.json` |
 
-| # | Background | Layout | Web part and settings | Content |
-|---|---|---|---|---|
-| Title | Plain | Full width | Title area · Plain layout | Delivery |
-| 1 | None | One column | Text web part | Every piece of work, the gate it is at, and who has it. The delivery board is the source; this page is the view. |
-| 2 | None | One column | Embed web part · Power BI secure embed, iframe height 180 | Gate 1 Qualified 18 Gate 2 Viable 11 Gate 3 Ready to build 7 Gate 4 Ready to test 5 Gate 5 Ready to release 3 Gate 6 Sustained 142 |
-| 3 | None | Two columns | Power BI web part · 16:9 report page | Work in flight by squad Items at any gate before Sustained Squad 1 6 Squad 2 5 Squad 3 7 Squad 4 4 |
-|  |  |  | Power BI web part · 16:9 report page | Time at current gate Over 20 days highlighted Viable 12 days Ready to build 31 days Ready to test 9 days Ready to release 6 days |
-| 4 | Neutral | One column | List web part · Portfolio (shape, size and gate columns formatted) | Portfolio |
-| 5 | None | One column | List web part · LabInvestigations · grouped by Stage, State formatted | Lab investigations |
+## Team site · Service
 
-## Service
+Address: `/sites/ccs-journeys-services-team/SitePages/service.aspx` · Design: `design/offline/pages/TeamService.html`
 
-Address: `SitePages/service.aspx` · Design: `TeamService` in the offline copy and on the canvas.
+| Where | Web part | Settings | JSON |
+|---|---|---|---|
+| Title | Title area | 1. Edit the page, select the title area, choose layout Plain, alignment Left. 2. Turn on Show text block above title and type: Service. 3. Turn off Show published date and remove the author. |  |
+| Section 1, column 1 | Text web part | 1. Add a Text web part. 2. Headings use the Heading 2 and Heading 3 styles; body copy is Normal text. Type the copy as shown. 3. One paragraph of Normal text. The two-thirds column keeps the lines to a comfortable reading length. |  |
+| Section 1, column 2 | Button web part and Text web part | 1. Add a Button web part. Label: Open request triage. Alignment: Left. 2. Link: the Requests list on the business site, Triage view. 3. Add a Text web part under it with one line at size 15. |  |
+| Section 2 | Power BI web part | 1. Report page: Service, headline strip, page size 1040 by 190, so it fills the column without scaling the text. 2. Until the report is published: Image web part with a placeholder PNG from the Brand library, alt text "Placeholder: {visual name}". 3. When the report is live: delete the image and add the Power BI web part with the report page link. Turn off the navigation pane, filter pane and action bar. 4. One Power BI web part holds the whole visual, so nothing inside it has to be lined up by hand in SharePoint. |  |
+| Section 3, column 1 | Power BI web part | 1. Report page: Service, incidents by worker, page size 500 by 260, so it fills the column without scaling the text. 2. Until the report is published: Image web part with a placeholder PNG from the Brand library, alt text "Placeholder: {visual name}". 3. When the report is live: delete the image and add the Power BI web part with the report page link. Turn off the navigation pane, filter pane and action bar. 4. One Power BI web part holds the whole visual, so nothing inside it has to be lined up by hand in SharePoint. |  |
+| Section 3, column 2 | Power BI web part | 1. Report page: Service, failure cause, page size 500 by 260, so it fills the column without scaling the text. 2. Until the report is published: Image web part with a placeholder PNG from the Brand library, alt text "Placeholder: {visual name}". 3. When the report is live: delete the image and add the Power BI web part with the report page link. Turn off the navigation pane, filter pane and action bar. 4. One Power BI web part holds the whole visual, so nothing inside it has to be lined up by hand in SharePoint. |  |
+| Section 4, column 1 | Text web part | 1. Add a Text web part. 2. Headings use the Heading 2 and Heading 3 styles; body copy is Normal text. Type the copy as shown. 3. Line 1: size 32, bold. Then Normal text. 4. Update monthly from the ToilLedger list. |  |
+| Section 4, column 2 | Text web part | 1. Add a Text web part. 2. Headings use the Heading 2 and Heading 3 styles; body copy is Normal text. Type the copy as shown. 3. Line 1: size 32, bold. Then Normal text. 4. Update monthly from the ToilLedger list. |  |
+| Section 4, column 3 | Text web part | 1. Add a Text web part. 2. Headings use the Heading 2 and Heading 3 styles; body copy is Normal text. Type the copy as shown. 3. Line 1: size 32, bold. Then Normal text. 4. Update monthly from the ToilLedger list. |  |
+| Section 5 | Text web part | 1. Add a Text web part. 2. Headings use the Heading 2 and Heading 3 styles; body copy is Normal text. Type the copy as shown. 3. Heading 2, then one line at size 15. |  |
+| Section 6 | List web part · ToilLedger, view Ranked | 1. In the ToilLedger list on this team site, create a view named Ranked: layout List, showing Rank, Toil item (the Title column), Hours a month, Effort and Status, sorted by Rank. 2. Format the columns, not the view: on each column heading choose Column settings, Format this column, Advanced mode, and paste its file. Status uses col-toilstatus.json; Effort uses col-size.json. The first file is below; the others are in the same GitHub folder. 3. On the page add a List web part: list ToilLedger, view Ranked, size Autosize. Turn off the command bar; leave See all on, and clear the web part title. 4. A list web part grows with its list and never shows a scroll bar of its own. It keeps a white background, so it sits on a white section. 5. Leave See all on: it opens the list so anyone can add an item. | `col-toilstatus.json` |
+| Section 7 | Text web part | 1. Add a Text web part. 2. Headings use the Heading 2 and Heading 3 styles; body copy is Normal text. Type the copy as shown. 3. Heading 2, then one line at size 15. |  |
+| Section 8 | Power BI web part | 1. Report page: Service, requests waiting, page size 1040 by 260, so it fills the column without scaling the text. 2. Until the report is published: Image web part with a placeholder PNG from the Brand library, alt text "Placeholder: {visual name}". 3. When the report is live: delete the image and add the Power BI web part with the report page link. Turn off the navigation pane, filter pane and action bar. 4. One Power BI web part holds the whole visual, so nothing inside it has to be lined up by hand in SharePoint. 5. This is Power BI, not a List web part, because the Requests list lives on another site and a List web part can only show a list from its own site. Do not use the Embed web part for it either: that gives a fixed-height frame with its own scroll bar. 6. Until the report is live, use a Button web part linking to the Requests list, Triage view. |  |
 
-| # | Background | Layout | Web part and settings | Content |
-|---|---|---|---|---|
-| Title | Plain | Full width | Title area · Plain layout | Service |
-| 1 | None | One column | Text web part | Keeping the estate live, and turning the work that drains us into automation of its own. |
-| 2 | None | One column | Embed web part · Power BI secure embed, iframe height 220 | Availability, this month 99.2% Target 99.5% Cases failed and reworked 3.6% ▼ 0.8 pts Mean time to fix 3.4 hrs ▼ 1.1 hrs Toil, hours a month 101 ▼ 46 since baseline |
-| 3 | None | Two columns | Power BI web part · 16:9 report page | Incidents by digital worker Last 30 days, top four DW-Claims-01 23 DW-KYC-03 15 DW-Transfers-02 11 DW-Policy-05 7 |
-|  |  |  | Power BI web part · 16:9 report page | Failure cause Last 30 days Target system change 46% Bad input data 31% Infrastructure 14% Our defect or other 9% |
-| 4 | Neutral | One column | List web part · ToilLedger (Effort and Status formatted, sorted by Rank) | Toil ledger |
-| 5 | None | One column | Power BI web part · table visual on the Requests list | Request Type Solution Squad Waiting Claims bot skipped cases with a missing policy number Problem DW-Claims-01 Service 2 days Run the KYC refresh overnight instead of 9am Change DW-KYC-03 Service 5 days Death claim notif |
+## Team site · Cost and value
 
-## Cost and value
+Address: `/sites/ccs-journeys-services-team/SitePages/cost-and-value.aspx` · Design: `design/offline/pages/Costs.html`
 
-Address: `SitePages/cost-and-value.aspx` · Design: `Costs` in the offline copy and on the canvas.
+| Where | Web part | Settings | JSON |
+|---|---|---|---|
+| Title | Title area | 1. Edit the page, select the title area, choose layout Plain, alignment Left. 2. Turn on Show text block above title and type: Cost and value. 3. Turn off Show published date and remove the author. |  |
+| Section 1, column 1 | Text web part | 1. Add a Text web part. 2. Headings use the Heading 2 and Heading 3 styles; body copy is Normal text. Type the copy as shown. 3. One paragraph of Normal text. The two-thirds column keeps the lines to a comfortable reading length. |  |
+| Section 1, column 2 | Button web part and Text web part | 1. Add a Button web part. Label: Open the full report. Alignment: Left. 2. Link: the Cost and value report in Power BI. 3. Add a Text web part under it with one line at size 15. |  |
+| Section 2 | Power BI web part | 1. Report page: Cost and value, headline strip, page size 1040 by 190, so it fills the column without scaling the text. 2. Until the report is published: Image web part with a placeholder PNG from the Brand library, alt text "Placeholder: {visual name}". 3. When the report is live: delete the image and add the Power BI web part with the report page link. Turn off the navigation pane, filter pane and action bar. 4. One Power BI web part holds the whole visual, so nothing inside it has to be lined up by hand in SharePoint. |  |
+| Section 3, column 1 | Power BI web part | 1. Report page: Cost and value, run cost split, page size 500 by 260, so it fills the column without scaling the text. 2. Until the report is published: Image web part with a placeholder PNG from the Brand library, alt text "Placeholder: {visual name}". 3. When the report is live: delete the image and add the Power BI web part with the report page link. Turn off the navigation pane, filter pane and action bar. 4. One Power BI web part holds the whole visual, so nothing inside it has to be lined up by hand in SharePoint. |  |
+| Section 3, column 2 | Power BI web part | 1. Report page: Cost and value, licence use, page size 500 by 260, so it fills the column without scaling the text. 2. Until the report is published: Image web part with a placeholder PNG from the Brand library, alt text "Placeholder: {visual name}". 3. When the report is live: delete the image and add the Power BI web part with the report page link. Turn off the navigation pane, filter pane and action bar. 4. One Power BI web part holds the whole visual, so nothing inside it has to be lined up by hand in SharePoint. |  |
+| Section 4 | Text web part | 1. Add a Text web part. 2. Headings use the Heading 2 and Heading 3 styles; body copy is Normal text. Type the copy as shown. 3. Heading 2, then one line at size 15. |  |
+| Section 5 | Power BI web part | 1. Report page: Cost and value, cost per case table, page size 1040 by 320, so it fills the column without scaling the text. 2. Until the report is published: Image web part with a placeholder PNG from the Brand library, alt text "Placeholder: {visual name}". 3. When the report is live: delete the image and add the Power BI web part with the report page link. Turn off the navigation pane, filter pane and action bar. 4. One Power BI web part holds the whole visual, so nothing inside it has to be lined up by hand in SharePoint. 5. A table visual, so sorting and export stay in Power BI and the figures cannot be retyped wrongly. |  |
+| Section 6, column 1 | Power BI web part | 1. Report page: Cost and value, headcount and output, page size 500 by 300, so it fills the column without scaling the text. 2. Until the report is published: Image web part with a placeholder PNG from the Brand library, alt text "Placeholder: {visual name}". 3. When the report is live: delete the image and add the Power BI web part with the report page link. Turn off the navigation pane, filter pane and action bar. 4. One Power BI web part holds the whole visual, so nothing inside it has to be lined up by hand in SharePoint. |  |
+| Section 6, column 2 | Text web part | 1. Add a Text web part. 2. Headings use the Heading 2 and Heading 3 styles; body copy is Normal text. Type the copy as shown. 3. Heading 3, a bulleted list, then one line at size 15 with a link. |  |
 
-| # | Background | Layout | Web part and settings | Content |
-|---|---|---|---|---|
-| Title | Plain | Full width | Title area · Plain layout | Cost and value |
-| 1 | None | One column | Text web part | The full commercial picture. The business site shows the return; the breakdown stays here. |
-| 2 | None | One column | Embed web part · Power BI secure embed, iframe height 220 | Run cost, this year £2.9m 96% of budget Value, this year £8.4m ▲ 12% vs last year Return on run cost 2.9x Value ÷ run cost Cost per case £0.31 By hand: £4.80 |
-| 3 | None | Two columns | Power BI web part · 16:9 report page | Where the money goes Share of run cost, this year People · 58% Onshore and offshore Licences · 22% Blue Prism, Power Platform, Google Cloud Infrastructure · 12% Runtime machines, cloud, monitoring Hub recharge · 8% Stand |
-|  |  |  | Power BI web part · 16:9 report page | Licence use Capacity used against capacity paid for Blue Prism runtimes 52 of 72 Power Automate 24 of 50 Google Cloud spend £61k of £100k Copilot Studio 23k of 100k |
-| 4 | Neutral | One column | Power BI web part · table visual | Process Cases this year Our cost per case By hand Saving per case Value this year Claims triage 186,400 £0.18 £4.10 £3.92 £731k Investment KYC refresh 121,600 £0.27 £6.30 £6.03 £733k Pension transfers 42,900 £0.42 £9.80 |
-| 5 | None | Two columns | Power BI web part · 16:9 report page | Headcount and output Indexed to 2023 = 100 ━ Headcount (flat) ━ Cases completed |
-|  |  |  | Text web part | Rules for these numbers |
+## Team site · Capability
 
-## Capability
+Address: `/sites/ccs-journeys-services-team/SitePages/capability.aspx` · Design: `design/offline/pages/TeamCapability.html`
 
-Address: `SitePages/capability.aspx` · Design: `TeamCapability` in the offline copy and on the canvas.
+| Where | Web part | Settings | JSON |
+|---|---|---|---|
+| Title | Title area | 1. Edit the page, select the title area, choose layout Plain, alignment Left. 2. Turn on Show text block above title and type: Capability. 3. Turn off Show published date and remove the author. |  |
+| Section 1, column 1 | Text web part | 1. Add a Text web part. 2. Headings use the Heading 2 and Heading 3 styles; body copy is Normal text. Type the copy as shown. 3. One paragraph of Normal text. The two-thirds column keeps the lines to a comfortable reading length. |  |
+| Section 1, column 2 | Button web part and Text web part | 1. Add a Button web part. Label: Update your self-assessment. Alignment: Left. 2. Link: your Liftoff self-assessment. 3. Add a Text web part under it with one line at size 15. |  |
+| Section 2 | Power BI web part | 1. Report page: Capability, matrix, page size 1040 by 360, so it fills the column without scaling the text. 2. Until the report is published: Image web part with a placeholder PNG from the Brand library, alt text "Placeholder: {visual name}". 3. When the report is live: delete the image and add the Power BI web part with the report page link. Turn off the navigation pane, filter pane and action bar. 4. One Power BI web part holds the whole visual, so nothing inside it has to be lined up by hand in SharePoint. 5. A matrix visual with conditional formatting on the cell background. |  |
+| Section 3, column 1 | Text web part | 1. Add a Text web part. 2. Headings use the Heading 2 and Heading 3 styles; body copy is Normal text. Type the copy as shown. 3. First line typed in capitals: size 12, bold, theme colour. Then Heading 3 and Normal text. |  |
+| Section 3, column 2 | Text web part | 1. Add a Text web part. 2. Headings use the Heading 2 and Heading 3 styles; body copy is Normal text. Type the copy as shown. 3. First line typed in capitals: size 12, bold, theme colour. Then Heading 3 and Normal text. |  |
+| Section 3, column 3 | Text web part | 1. Add a Text web part. 2. Headings use the Heading 2 and Heading 3 styles; body copy is Normal text. Type the copy as shown. 3. First line typed in capitals: size 12, bold, theme colour. Then Heading 3 and Normal text. |  |
+| Section 4, column 1 | Power BI web part | 1. Report page: Capability, skillsets by squad, page size 500 by 300, so it fills the column without scaling the text. 2. Until the report is published: Image web part with a placeholder PNG from the Brand library, alt text "Placeholder: {visual name}". 3. When the report is live: delete the image and add the Power BI web part with the report page link. Turn off the navigation pane, filter pane and action bar. 4. One Power BI web part holds the whole visual, so nothing inside it has to be lined up by hand in SharePoint. |  |
+| Section 4, column 2 | Power BI web part | 1. Report page: Capability, certifications, page size 500 by 300, so it fills the column without scaling the text. 2. Until the report is published: Image web part with a placeholder PNG from the Brand library, alt text "Placeholder: {visual name}". 3. When the report is live: delete the image and add the Power BI web part with the report page link. Turn off the navigation pane, filter pane and action bar. 4. One Power BI web part holds the whole visual, so nothing inside it has to be lined up by hand in SharePoint. |  |
+| Section 5, column 1 | List web part · Learning, view Open | 1. In the Learning list, create a view named Open: layout List. Show these columns, because formatting can only read columns the view includes: Learning (the Title column), Who and Towards; filter Status is not equal to Done. 2. In Edit view set Item limit to 8 and choose Limit the total number of items returned, so the page stays the same length as the list grows. 3. On the page add a List web part: list Learning, view Open, size Autosize. Turn off the command bar and See all, and clear the web part title. 4. A list web part grows with its list and never shows a scroll bar of its own. It always keeps a white background, so it sits on a white section. 5. The Learning list lives on this team site, which is why a List web part can show it. 6. Keep the web part title: Learning in flight. People add their own row; the squad lead closes it. |  |
+| Section 5, column 2 | List web part · CapabilityGaps, view All | 1. In the CapabilityGaps list, create a view named All: layout List. Show these columns, because formatting can only read columns the view includes: Domain (the Title column), Below Competent and Plan, sorted by Below Competent, largest first. 2. On the page add a List web part: list CapabilityGaps, view All, size Autosize. Turn off the command bar; leave See all on, and clear the web part title. 3. A list web part grows with its list and never shows a scroll bar of its own. It always keeps a white background, so it sits on a white section. 4. The CapabilityGaps list lives on this team site. 5. Keep the web part title: Gaps to close. Two list web parts side by side are fine in a two-column section; three across would be too narrow to read. |  |
 
-| # | Background | Layout | Web part and settings | Content |
-|---|---|---|---|---|
-| Title | Plain | Full width | Title area · Plain layout | Capability |
-| 1 | None | One column | Text web part | Where our skills sit on the Dreyfus scale, and what each of us is working on next. Competent is the baseline for anything you work in regularly. |
-| 2 | None | One column | Power BI web part · matrix with conditional formatting | Team capability by domain People at each level, from Liftoff self-assessments Domain Novice Adv. beginner Competent Proficient Expert Blue Prism 1 3 8 12 5 Power Platform 3 5 8 3 1 Agents and workflows 5 8 5 3 1 Python s |
-| 3 | None | Two columns | Power BI web part · 16:9 report page | Primary skillsets by squad Lead included Service 6 4 Squad 1 3 2 Squad 2 2 3 Squad 3 1 4 Squad 4 3 2 ■ Digital Worker ■ AI engineering ■ Power Platform |
-|  |  |  | List web part · Learning (filtered to open items) | Learning in flight Update in Liftoff |
-| 4 | Neutral | Two columns | List web part · CapabilityGaps | Gaps to close |
-|  |  |  | Power BI web part · 16:9 report page | Certifications held Current, by certification Blue Prism Developer 21 Power Platform PL-400 9 Google Cloud Associate 4 Dynatrace Associate 3 |
+## Team site · Ways of working
 
-## Ways of working
+Address: `/sites/ccs-journeys-services-team/SitePages/ways-of-working.aspx` · Design: `design/offline/pages/TeamWays.html`
 
-Address: `SitePages/ways-of-working.aspx` · Design: `TeamWays` in the offline copy and on the canvas.
-
-| # | Background | Layout | Web part and settings | Content |
-|---|---|---|---|---|
-| Title | Plain | Full width | Title area · Plain layout | Ways of working |
-| 1 | None | One column | Text web part | The standards we hold each other to. If it is not here, ask before you invent it. |
-| 2 | None | One column | Text web part · table | Gates and the evidence each one needs |
-| 3 | Neutral | Two columns | Text web part · table | Sizing |
-|  |  |  | Text web part | Delivery shapes |
-| 4 | None | Two columns | Text web part | AI and decisions |
-|  |  |  | Document library web part | Standards library |
+| Where | Web part | Settings | JSON |
+|---|---|---|---|
+| Title | Title area | 1. Edit the page, select the title area, choose layout Plain, alignment Left. 2. Turn on Show text block above title and type: Ways of working. 3. Turn off Show published date and remove the author. |  |
+| Section 1, column 1 | Text web part | 1. Add a Text web part. 2. Headings use the Heading 2 and Heading 3 styles; body copy is Normal text. Type the copy as shown. 3. One paragraph of Normal text. The two-thirds column keeps the lines to a comfortable reading length. |  |
+| Section 1, column 2 | Button web part and Text web part | 1. Add a Button web part. Label: Open the standards library. Alignment: Left. 2. Link: the Standards document library. 3. Add a Text web part under it with one line at size 15. |  |
+| Section 2 | Text web part | 1. Add a Text web part. 2. Headings use the Heading 2 and Heading 3 styles; body copy is Normal text. Type the copy as shown. 3. Heading 2, then one line at size 15. |  |
+| Section 3 | Text web part | 1. Add a Text web part. 2. Headings use the Heading 2 and Heading 3 styles; body copy is Normal text. Type the copy as shown. 3. Insert table: four columns, six rows, table style Subtle header. Gate names in bold. 4. A typed table, because this changes rarely and should read the same everywhere. |  |
+| Section 4, column 1 | Text web part | 1. Add a Text web part. 2. Headings use the Heading 2 and Heading 3 styles; body copy is Normal text. Type the copy as shown. 3. Heading 3, then Insert table: two columns, five rows, Subtle header. One line at size 15 under it. |  |
+| Section 4, column 2 | Text web part | 1. Add a Text web part. 2. Headings use the Heading 2 and Heading 3 styles; body copy is Normal text. Type the copy as shown. 3. Heading 3, a bulleted list with the shape name in bold, then one line at size 15. |  |
+| Section 5, column 1 | Text web part | 1. Add a Text web part. 2. Headings use the Heading 2 and Heading 3 styles; body copy is Normal text. Type the copy as shown. 3. Heading 3, then a bulleted list. |  |
+| Section 5, column 2 | Document library web part | 1. Add a Document library web part: library Standards. 2. View: All documents with only Name and Modified shown. Size Autosize. Turn off the command bar. Title: Standards library. 3. A document library web part keeps a white background, so place it on a white section. |  |
+| Section 6 | People web part | 1. Add a People web part, layout Descriptive. Title: Who to ask. 2. Add each person by name; photo, name and job title come from their profile. 3. Type the one-line description under each person. The circle shows their photo, or their initials in a colour SharePoint picks. |  |

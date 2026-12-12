@@ -23,20 +23,21 @@ Site owners can create their own theme on each site: Settings, Site branding, Th
 
 In the theme designer, add the colours below with + Add color (custom colour, type the hex), then add the four combinations with + New combination. Name the theme as shown, save, and pick it in Change the look, Theme.
 
-| Theme name | Colours to add | Combinations (background / accent) |
-|---|---|---|
-| CCS platform | #243B6B, #15223E, #D8DCE4, #ACB5C7 | #FFFFFF / #243B6B · #D8DCE4 / #243B6B · #243B6B / #FFFFFF · #15223E / #ACB5C7 |
-| CCS Automated Operations | #CE143D, #470C1E, #F6D5DC, #ECA6B5 | #FFFFFF / #CE143D · #F6D5DC / #A11030 · #CE143D / #FFFFFF · #470C1E / #ECA6B5 |
-| CCS 24x7 Services | #B84C14, #5C260A, #FBE3D5, #F2BC9C | #FFFFFF / #B84C14 · #FBE3D5 / #8F3A0E · #B84C14 / #FFFFFF · #5C260A / #F2BC9C |
-| CCS Colleague Tooling | #18519D, #0E2F5B, #D5E0ED, #A7BDDA | #FFFFFF / #18519D · #D5E0ED / #133F7A · #18519D / #FFFFFF · #0E2F5B / #A7BDDA |
-| CCS Data & Insights | #00838F, #004C53, #D1E9EB, #9ED0D4 | #FFFFFF / #00838F · #D1E9EB / #006670 · #00838F / #FFFFFF · #004C53 / #9ED0D4 |
-| CCS Frontier | #4F2391, #1E0D3D, #EDE6F7, #D3C3EE | #FFFFFF / #4F2391 · #EDE6F7 / #4F2391 · #4F2391 / #FFFFFF · #1E0D3D / #BBA3EA |
+| Theme name | Used on | Colours to add (primary, dark, soft, light) | Combinations (background / accent) |
+|---|---|---|---|
+| CCS platform | CCS | #243B6B, #15223E, #E8EBF2, #ACB5C7 | #FFFFFF / #243B6B · #E8EBF2 / #1C2E53 · #243B6B / #FFFFFF · #15223E / #ACB5C7 |
+| CCS 24/7 Customer Support | 24/7 Customer Support Lab and its teams | #C8401A, #24100C, #FCEBE4, #F4B9A3 | #FFFFFF / #C8401A · #FCEBE4 / #8A2A0E · #C8401A / #FFFFFF · #24100C / #F4B9A3 |
+| CCS Colleague Experience | Colleague Experience Lab and its teams | #0B7A69, #06382F, #E0F4EF, #9FDCCE | #FFFFFF / #0B7A69 · #E0F4EF / #085C4F · #0B7A69 / #FFFFFF · #06382F / #9FDCCE |
+| CCS Customer Journey Transformation | Customer Journey Transformation Lab, Automated Services and its team site | #CE143D, #4A0816, #FBE7EB, #ECA6B5 | #FFFFFF / #CE143D · #FBE7EB / #A11030 · #CE143D / #FFFFFF · #4A0816 / #ECA6B5 |
+| CCS Data | Data Lab and its teams | #A6168F, #3F0836, #F8E4F4, #E3A6D8 | #FFFFFF / #A6168F · #F8E4F4 / #7D106B · #A6168F / #FFFFFF · #3F0836 / #E3A6D8 |
+| CCS Payments | Payments Lab and its teams | #1B4FC4, #0A1F52, #E3EAFB, #A9BEF1 | #FFFFFF / #1B4FC4 · #E3EAFB / #143B94 · #1B4FC4 / #FFFFFF · #0A1F52 / #A9BEF1 |
+| CCS Frontier | Frontier and the Frontier team site | #4F2391, #1E0D3D, #EDE6F7, #D3C3EE | #FFFFFF / #4F2391 · #EDE6F7 / #2E1458 · #4F2391 / #FFFFFF · #1E0D3D / #D3C3EE |
 
-The first colour is the primary (buttons, links, active navigation). The combinations become the section backgrounds you pick when editing a page: white, Soft (light tint), Strong (primary) and Dark (the title-image ground). Where the page build sheets say Neutral, use the grey section background if the theme still offers it, or white.
+The first colour is the primary (buttons, links, active navigation). The combinations become the section backgrounds you pick when editing a page: None (white), Soft (light tint), Strong (primary) and Dark (the title-image ground). The designs use only those four. Ember, seafoam, magenta and sapphire are provisional until the final Lab marks arrive; when they do, only these values and the images in `assets/` change.
 
 If the designer won't take a value as typed, use the nearest it offers for that slot; the card, pill and chart colours come from the formatting JSON and Deneb config, so they stay exact regardless.
 
-Fallback with no site branding: the closest Microsoft themes are Cobalt (CCS), Red, Orange, Blue, Teal and Purple. Avoid Dark Blue and Dark Teal, which give the whole site a dark background.
+Fallback with no site branding: the closest Microsoft themes are Cobalt (CCS), Orange (24/7 Customer Support), Teal (Colleague Experience), Red (Customer Journey Transformation), Dark Yellow is not close to anything so use Purple for Frontier, Periwinkle or Blue for Payments, and none is close to magenta for Data. Avoid Dark Blue and Dark Teal, which give the whole site a dark background.
 
 Then, on every site: Change the look, Header: Compact, site title on, logo and thumbnail from `assets/logos` (Lab sites use their Lab mark, Frontier its own logo, CCS the platform logo). Footer: on, logo `footer-logo-ccs-platform-dark_300x300.png`. Navigation: Horizontal, Mega menu on.
 
@@ -44,9 +45,9 @@ Then, on every site: Change the look, Header: Compact, site title on, logo and t
 
 Without hubs there is no shared bar, so every site carries the CCS structure in its own navigation. Build it once on CCS, then copy it on each site (Edit, under the navigation).
 
-CCS (top level): Home, Labs (sub-links: the four Lab sites), Find a solution, Tools and partners, Front door, Trust and controls, How we count value, Frontier, News.
+CCS (top level): Home, Labs (sub-links: the five Lab sites), Find a solution, Tools and partners, Front door, Trust and controls, How we count value, Frontier, News.
 
-Each Lab site: first link "CCS" with sub-links Home, Labs, Front door, Trust and controls, How we count value, Frontier; then the Lab's own pages (Home, Teams, Programme, Tools and skills, Rules, News) and a "Teams" heading with its team sites.
+Each Lab site: first link "CCS" with sub-links Home, Labs, Find a solution, Front door, Trust and controls, How we count value, Frontier; then the Lab's own pages (Home, Teams, Programme, Tools and skills, Rules, News) and a "Teams" heading with its team sites.
 
 Frontier: "CCS" menu as above, then Home, Ideas, Experiments, Showcase, Methods, Get involved.
 
@@ -73,7 +74,9 @@ Power BI web part: works with no admin change, for anyone who has access to the 
 
 Deneb: try adding it from AppSource in Power BI Desktop. Most tenants allow certified visuals; if yours blocks it, use the native visuals with the Power BI theme and keep the PNG placeholders until it's allowed.
 
-KPI strips and lists from another site use the Embed web part. On each site that has them: Settings, Site information, View all site settings, HTML Field Security, and allow `app.powerbi.com` (you can do this as the site's owner). SharePoint list views (`?env=WebViewList`) need no change.
+A List web part shows only lists on its own site, so every list a page shows lives on that page's site (the build notes say which). The designs do not show a list from another site: they link to it with a Button or Quick links instead, because embedding a list view gives a fixed-height frame with its own scroll bar. News from other sites uses the News web part with Source: Select sites.
+
+If you do use the Embed web part for a Power BI report or a prototype: Settings, Site information, View all site settings, HTML Field Security, and allow the domain (for example `app.powerbi.com`). You can do this as the site's owner.
 
 ## 7. Flows
 
@@ -82,3 +85,23 @@ Create them in Power Automate under your own account to start with. Before launc
 ## What you lose, and why it's acceptable
 
 The hub bar and automatic news roll-up are the visible losses. A consistent mega menu on every site gives visitors the same way around, and named-site news gives the same roll-up. Search across the estate still works because it's one tenant. If admin help arrives later, registering the hubs and adding the themes changes nothing you've built.
+
+## 8. What a page can and cannot do
+
+These rules are why the designs look the way they do. Every page on the canvas follows them.
+
+| Rule | Why |
+|---|---|
+| Sections are one, two or three columns, or one-third left or right | Those are the standard section layouts. Four or five things side by side do not fit, so boards are three columns, with a Button to the list's own Board view for the rest |
+| Backgrounds are None, Soft, Strong and Dark | They come from the four combinations in the site theme |
+| List and document library web parts sit on white sections | They keep a white background whatever the section colour |
+| A list web part shows only lists on its own site | Content owned by another site is linked, not embedded |
+| No scroll bars inside web parts | A list web part set to Autosize grows with its list. Home pages use views with an item limit (Edit view, Item limit, Limit the total number of items returned) and a See all link |
+| One web part per chart or group of figures | A Power BI or Image web part holds the whole visual, so nothing is lined up by hand |
+| Home pages have no title area unless the sheet gives one | A site home page is created without one. Inner pages use the Plain or Image and title layout |
+| Body copy is Normal text | Headings are Heading 2 and Heading 3. Nobody resizes text block by block |
+| Animated images stop by themselves | SharePoint cannot pause a GIF, so the Frontier mark plays twice and holds still |
+
+## 9. Build mode on the canvas
+
+Every page of the design carries its own instructions. Open the page on the Claude canvas with Build mode on (it is on by default; turn it off under Tweaks to present). Each section has a tag naming its layout and background. Each web part has a purple marker: hover it for the web part name, select it for the numbered settings. Markers showing braces also hold the JSON, with a Copy button. `05-page-build-sheets/` holds the same notes as tables.

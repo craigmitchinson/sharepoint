@@ -1,5 +1,7 @@
 # Access and permissions
 
+> **December 2026.** The estate is being built by a site owner with no admin help, so `01a-build-without-admin.md` and `05-page-build-sheets/` are the working instructions and take precedence over this file. There are no hubs, no tenant themes and no provisioning scripts in that route. Labs are now 24/7 Customer Support (ember), Colleague Experience (seafoam), Customer Journey Transformation (crimson), Data (magenta) and Payments (sapphire). Ember, seafoam, magenta and sapphire are provisional colours until the final Lab marks arrive.
+
 Access goes wrong when people are added one by one. Everything here is granted to groups, and every group has a named owner. Use Entra security groups for read access and Microsoft 365 groups only where a site is connected to Teams.
 
 ## Groups
@@ -10,7 +12,7 @@ Access goes wrong when people are added one by one. Everything here is granted t
 | `CCS-Platform-Owners` | Security | Business Platform Lead, Technology Platform Lead and one deputy | Business Platform Lead |
 | `CCS-Platform-Editors` | Security | People who edit CCS pages and the shared lists | Business Platform Lead |
 | `CCS-ProductOwners` | Security | Every Lab Product Owner and team Product Owner who triages requests | Business Platform Lead |
-| `CCS-{lab}-Owners` (`CCS-247-Owners`, `CCS-AutoOps-Owners`, `CCS-Tooling-Owners`, `CCS-Insights-Owners`) | Security | The Lab Product Owner and Lab Engineering Lead | Lab Product Owner |
+| `CCS-{lab}-Owners` (`CCS-Support-Owners`, `CCS-Experience-Owners`, `CCS-Journeys-Owners`, `CCS-Data-Owners`, `CCS-Payments-Owners`) | Security | The Lab Product Owner and Lab Engineering Lead | Lab Product Owner |
 | `CCS-{lab}-Editors` | Security | Lab page editors | Lab Product Owner |
 | `CCS-Frontier-Owners` | Security | Frontier Product Owner and Frontier Engineering Lead | Frontier Product Owner |
 | `CCS-Frontier-Editors` | Security | Frontier champions who edit pages and experiments | Frontier Product Owner |
@@ -18,7 +20,7 @@ Access goes wrong when people are added one by one. Everything here is granted t
 | `CCS-AutoOps-Services-Editors` | Security | Team members who edit the business site | Team Product Owner |
 | `Automated Services Team` | Microsoft 365 group (Teams-connected) | Everyone in the team | Team Product Owner |
 | `CCS-Area-Insurance`, `-Pensions`, `-Investments`, `-SharedServices` | Security, dynamic by department | Colleagues in each business area, for Power BI row-level security and audience targeting | Business Platform Lead |
-| `CCS-PowerBI-Builders` | Security | People who build reports and the semantic model (mostly Data & Insights) | Lab Product Owner, Data & Insights |
+| `CCS-PowerBI-Builders` | Security | People who build reports and the semantic model (mostly Data) | Lab Product Owner, Data |
 | `CCS-Agent-Makers` | Security | People who edit the agent in Copilot Studio | Technology Platform Lead |
 
 Every other team copies the pattern: `CCS-{lab}-{team}-Owners`, `CCS-{lab}-{team}-Editors`, and one Microsoft 365 group per private team site.
@@ -28,10 +30,10 @@ Every other team copies the pattern: `CCS-{lab}-{team}-Owners`, `CCS-{lab}-{team
 | Site | Owners | Members (edit) | Visitors (read) |
 |---|---|---|---|
 | `/sites/ccs` | `CCS-Platform-Owners` | `CCS-Platform-Editors` | `CCS-AllColleagues` |
-| `/sites/ccs-{lab}` (each of the four Lab hubs) | `CCS-{lab}-Owners` | `CCS-{lab}-Editors` | `CCS-AllColleagues` |
+| `/sites/ccs-{lab}` (each of the five Lab hubs) | `CCS-{lab}-Owners` | `CCS-{lab}-Editors` | `CCS-AllColleagues` |
 | `/sites/ccs-frontier` | `CCS-Frontier-Owners` | `CCS-Frontier-Editors` | `CCS-AllColleagues` (plus Contribute on the Ideas list only) |
-| `/sites/ccs-autoops-services` | `CCS-AutoOps-Services-Owners` | `CCS-AutoOps-Services-Editors` | `CCS-AllColleagues` |
-| `/sites/ccs-autoops-services-team` | Team Product Owner and Engineering Lead | `Automated Services Team` | Nobody else |
+| `/sites/ccs-journeys-services` | `CCS-AutoOps-Services-Owners` | `CCS-AutoOps-Services-Editors` | `CCS-AllColleagues` |
+| `/sites/ccs-journeys-services-team` | Team Product Owner and Engineering Lead | `Automated Services Team` | Nobody else |
 
 Every site has at least two owners, so access requests never wait for one person.
 
@@ -41,7 +43,7 @@ Every site has at least two owners, so access requests never wait for one person
 |---|---|---|
 | Solutions catalogue | `/sites/ccs/Lists/Solutions` | Readable by `CCS-AllColleagues` (the agent and the team sites depend on it). Editable by `CCS-ProductOwners` and Lab editors. |
 | Requests | `/sites/ccs/Lists/Requests` | Item-level permissions: read and edit own items only. `CCS-ProductOwners` get Edit on the list and see everything. Set with the provisioning script; check in List settings, Advanced settings. |
-| Teams, Tools, Labs | `/sites/ccs/Lists/...` | Readable by `CCS-AllColleagues` (every Lab hub embeds them). Editable by `CCS-Platform-Editors`; each Lab Product Owner keeps their Lab's rows current. |
+| Teams, Tools, Labs | `/sites/ccs/Lists/...` | Readable by `CCS-AllColleagues` (every colleague reads them on the CCS site). Editable by `CCS-Platform-Editors`; each Lab Product Owner keeps their Lab's rows current. |
 | Ideas | `/sites/ccs-frontier/Lists/Ideas` | Break inheritance on this list only: `CCS-AllColleagues` Contribute, so anyone can raise an idea and like others. Frontier editors manage Status. |
 | Experiments, Radar | `/sites/ccs-frontier/Lists/...` | Readable by all; editable by `CCS-Frontier-Editors`. |
 | Controls evidence | each team business site, `Evidence` library | Readable by all colleagues; editable by team editors. Retention label applied (see `10-governance-and-maintenance.md`). |
@@ -72,7 +74,7 @@ Microsoft 365 E7 includes Power BI Pro for everyone, so viewing works without ca
 Copy these requests into your service desk tool. Each names exactly what is needed so it isn't bounced back.
 
 **SharePoint admin**
-> Please register /sites/ccs (Colleague & Customer Service) as a hub site, and register /sites/ccs-247, /sites/ccs-autoops, /sites/ccs-tooling and /sites/ccs-insights as hub sites joined to it. Please associate /sites/ccs-frontier with the CCS hub. Please register /sites/ccs/BrandAssets as an organisation assets library (image type) and add the six tenant themes in the attached JSON files, named as the files are ("CCS platform-navy" and so on). Please add app.powerbi.com to HTML Field Security on these sites so the Embed web part can show Power BI. Owners as in the attached table.
+> Please register /sites/ccs (Colleague & Customer Service) as a hub site, and register /sites/ccs-support, /sites/ccs-journeys, /sites/ccs-experience and /sites/ccs-data as hub sites joined to it. Please associate /sites/ccs-frontier with the CCS hub. Please register /sites/ccs/BrandAssets as an organisation assets library (image type) and add the six tenant themes in the attached JSON files, named as the files are ("CCS platform-navy" and so on). Please add app.powerbi.com to HTML Field Security on these sites so the Embed web part can show Power BI. Owners as in the attached table.
 
 > Please run the oversharing report for the CCS sites and enable Restricted Content Discovery on any site that should not appear in Copilot answers, before we publish our agent.
 
@@ -98,7 +100,6 @@ Copy these requests into your service desk tool. Each names exactly what is need
 | Power BI web part shows "You don't have access" | Viewer is not in the app audience | Add the group to the app audience, then republish the app |
 | Power BI web part shows the wrong area's figures | RLS role mapping or group membership | Check the person's `CCS-Area-*` membership and the role mapping in the semantic model |
 | Power BI web part is blank for everyone | Report moved or the embed link points at Dev | Re-pick the report from the production workspace in the web part |
-| An Embed web part showing a CCS list is empty or asks to sign in | The viewer can't read the CCS list, or the address lacks `env=WebViewList` | Check `CCS-AllColleagues` has Read on the list; re-copy the view address and add `?env=WebViewList` |
 | An Embed web part showing Power BI says the content can't be shown | `app.powerbi.com` isn't allowed on that site | Site settings, HTML Field Security, add `app.powerbi.com` |
 | Someone sees other people's requests | Item-level permission was reset | List settings, Advanced settings: Read access "Read items that were created by the user" |
 | The agent says it has no information | The source isn't readable by that person, or isn't indexed yet | Check permissions; allow up to 24 hours after adding new content |
