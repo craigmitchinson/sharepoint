@@ -2,7 +2,13 @@
 
 Everything for the Colleague & Customer Service (CCS) SharePoint estate and Frontier Studio.
 
-**To download:** select Code, then Download ZIP. Unzip it, then open the files named below in Edge or Chrome. If a Mac says "Error 94 - Bad message", the download was cut short: delete it and download again.
+**To download:** use these ready-made ZIP files, then open the files named below in Edge or Chrome.
+
+- [frontier-studio.zip](https://github.com/craigmitchinson/sharepoint/raw/downloads/frontier-studio.zip) (0.2 MB)
+- [ccs-frontier-build-pack.zip](https://github.com/craigmitchinson/sharepoint/raw/downloads/ccs-frontier-build-pack.zip) (8.3 MB)
+- [ccs-sharepoint-build-pack.zip](https://github.com/craigmitchinson/sharepoint/raw/downloads/ccs-sharepoint-build-pack.zip) (21.4 MB)
+
+Avoid Code, Download ZIP. GitHub sends that file without stating its size, so a download that is cut short looks complete but will not open.
 
 | Folder | What it is | Open first |
 |---|---|---|
