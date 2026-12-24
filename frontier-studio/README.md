@@ -1,44 +1,51 @@
 # Frontier Studio
 
-A place where colleagues suggest ideas, vote on them, and see what happened next: who suggested it, who delivered it, which Lab and team owns it, what problem it solves and what it returned.
+Where colleagues suggest ideas, back them, and see who suggested and delivered each one. React and TypeScript in the browser, Python on the server. All ideas, people and figures in it are samples.
 
 ## Open it
 
-Download the repository, open `frontier-studio/index.html` in Edge or Chrome. No server, no install, nothing loaded from the internet.
+**To look round:** double-click `studio/index.html`. It is one file and needs nothing installed. Votes and ideas stay in your browser.
 
-## How it works
+**To share votes and ideas through the server:** in Terminal, go to this folder and run `python3 start.py`. It needs Python 3.10 or later. The first run installs FastAPI and Uvicorn, then the studio opens at http://127.0.0.1:8000. Only your own computer can reach it.
 
-| View | What people do there |
+## The rooms
+
+| Room | What people do there |
 |---|---|
-| The floor | Every idea is a circle. Colour is the problem, size is votes, the ring is how far it has got. Four buttons rearrange the floor: by problem, stage, owner, or worth against effort. Selecting a circle opens the idea beside the floor and draws lines to ideas like it. A list view shows the same thing as rows. |
-| Suggest an idea | One sentence with gaps to fill. As people write, their idea takes shape, its yearly return is worked out, and the closest existing ideas appear, so they can vote for one instead of repeating it. Drafts are kept. |
-| Head to head | Two ideas, one question: which would you test first? It gives the panel a preference between ideas, which votes alone do not. |
-| Delivered | Each live idea as a relay: suggested by, delivered by, lives with, then expected return against measured. Stopped ideas are shown with what was learned. |
-| Frontier desk | For the panel. Shows which ideas are waiting for a reply and how late, and which give most return for the effort. Moving an idea needs a reason the suggester can read. Delivered needs an owning team and a measured figure. |
+| Wall | Every idea is a print. It starts as a pencil outline and gains colour at each stage, until it is framed when delivered. Bigger prints have more votes. Drag, zoom, or rehang the wall by stage, problem, owner or worth. The timeline winds the wall back, or plays the year |
+| Suggest | Finish a sentence. The print develops as you type, the return is estimated, and similar ideas appear |
+| Compare | Two ideas, one choice: which would you test first? |
+| Mix | Faders for votes, return, ease, preference and waiting time. The running order changes live. The panel decides here and replies to each person |
+| Showreel | Delivered ideas with credits and measured hours, then the ideas that stopped and what was learned. Made for a big screen |
 
-**Votes.** Five each, at most three on one idea. They come back when an idea is delivered or stopped, so people keep choosing. The limit is what makes the count mean something.
+Open any print for its problem, credits, expected and measured return, help wanted, log and notes. ⌘K or Ctrl K finds ideas and people. Lights switches between dark and light.
 
-**Return.** Times a month × minutes saved × 12, at £19.60 an hour: the same definition as How we count value on the CCS site. Shown as an estimate until measured.
+## Change it
 
-## Apply your own design system
-
-Change `css/tokens.css` only. Every colour, font and corner radius comes from there. Text inside tints needs 4.5:1 contrast with `--ink`; text inside solids needs it with `--bg`.
-
-## Files
-
-| File | Purpose |
+| To change | Edit |
 |---|---|
-| `index.html` | The frame: header, floor, drawer |
-| `css/tokens.css` | Design tokens. Yours to replace |
-| `css/studio.css` | Layout and behaviour |
-| `js/data.js` | Stages, problem types, Labs and teams, vote limits, sample ideas |
-| `js/store.js` | Where things are saved. Replace this to share it |
-| `js/studio.js` | How the studio works |
-| `docs/data-contract.md` | The shape of an idea, and how it maps to SharePoint or Dataverse |
+| Colours, fonts, corners, motion | `web/src/tokens.ts`. Your design system goes here first |
+| Layout and component styling | `web/src/styles.ts` |
+| The logo | `web/src/mark.ts` |
+| The drawings | `web/src/art.tsx` |
+| Labs, teams, stages, sample ideas | `shared/seed.json`. The browser and the server both read it |
+| Rules, such as five votes each | `shared/seed.json` for the numbers, `api/rules.py` and `web/src/api.ts` for the logic |
 
-## Before it goes live
+To build after a change you need Node 20.19 or later:
 
-1. **It is a prototype.** Votes and ideas are saved in one person's browser. Nobody else sees them until `store.js` is replaced.
-2. **It needs a home.** SharePoint Online downloads an HTML file rather than running it. The options are a Power Apps code app, a small web app on Google Cloud behind your sign-in, or an SPFx web part. Each needs approval; none is something a site owner can do alone.
-3. **Names and roles come from sign-in.** Today people type their name, and anyone can open the desk. In live use take the name from the signed-in user and enforce the panel role on the server.
-4. **Replace the sample ideas** in `js/data.js`. People, ideas and figures are invented.
+```
+cd web
+npm install
+npm run build     # checks the types, then writes ../studio/index.html
+npm run dev       # live changes while you work; run start.py as well for the server
+```
+
+To test the server: `pip install -r api/requirements-dev.txt`, then `python3 -m pytest api`.
+
+## Before other people use it
+
+1. **Sign-in.** The server believes whatever name the browser sends. This is for development only. Replace `who()` in `api/main.py` with your own sign-in.
+2. **The panel.** Everyone can decide until you set `STUDIO_PANEL` to a list of names, or read a group in `who()`.
+3. **A home.** It needs an approved place to run. SharePoint pages cannot host it as a file.
+4. **The data.** Votes and ideas are in `studio.db` in this folder, a SQLite file. For wider use, replace the `Store` class in `api/store.py`. Fields are in `docs/data-contract.md`.
+5. **Sample ideas.** Clear the `ideas` list in `shared/seed.json`, delete `studio.db` and build again.
