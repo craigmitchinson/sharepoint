@@ -12,6 +12,7 @@ One file per site, generated from the designs so every web part on every page is
 | `lab-payments.md` | Payments Lab, `/sites/ccs-payments` | 6 |
 | `team-business.md` | Automated Services, `/sites/ccs-journeys-services` | 9 |
 | `team-private.md` | Automated Services Team, `/sites/ccs-journeys-services-team` | 6 |
+| `teams.md` | The other 14 teams, one home page each | 14 |
 | `frontier.md` | Frontier, `/sites/ccs-frontier` | 7 |
 
 ## How to read a sheet

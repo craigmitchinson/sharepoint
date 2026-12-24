@@ -6,9 +6,9 @@ The estate stays current because facts live in lists, Power BI and Entra profile
 
 | Owner | Owns |
 |---|---|
-| Business Platform Lead | The CCS hub pages, the front door and its routes, How we count value, the Labs list, brand and themes, the CCS agent's instructions |
+| Business Platform Lead | The CCS site pages, the front door and its routes, How we count value, the Labs list, brand and themes, the CCS agent's instructions |
 | Technology Platform Lead | Provisioning scripts and templates, Trust and controls, the Tools list, the agent's environment, flows and knowledge sources, access groups |
-| Lab Product Owner (each Lab) | The Lab hub pages, the Programme list, the Lab rules, the Lab's rows in the Teams list, the Lab's KPI strip |
+| Lab Product Owner (each Lab) | The Lab site pages, the Programme list, the Lab rules, the Lab's rows in the Teams list, the Lab's cost and value figures |
 | Lab Engineering Lead (each Lab) | The Lab's tools and skills page, the Lab's rows in the Tools list, the Lab's licences |
 | Lab Product Owner, Data | The semantic model, every report and the Deneb specs |
 | Frontier Product Owner and Engineering Lead | Frontier pages, the Ideas, Experiments and Radar lists, the methods toolkit, handovers to Labs |
@@ -52,4 +52,13 @@ The estate stays current because facts live in lists, Power BI and Entra profile
 2. The Technology Platform Lead runs the provisioning script with the new codes (`ccs-{lab}` or `ccs-{lab}-{team}`); it applies the templates, theme, navigation and groups.
 3. The team adds its row to the Teams list on CCS (it then appears on the Labs page and its Lab's pages), fills its pages and its rows in the shared lists. Nothing else is needed.
 
-A new Lab copies a Lab hub: a code, a colour ramp in `04-design-spec.md`, a theme, a mark, a title image, a row in the Labs list, and its Programme list.
+A new Lab copies a Lab site: a code, a colour ramp in `04-design-spec.md`, a theme, a mark, a title image, a row in the Labs list, and its Programme list.
+
+## Adding a team
+
+1. Create the site at the address in `00-site-register.md`, with its Lab's theme and logo.
+2. Build one page, Home, from `05-page-build-sheets/teams.md`. It tells the whole story in order: what we are for, what we deliver, what changed, what it costs and returns, what we do for you, what is next, how to help.
+3. Add the team to the Teams list on the CCS site and on its Lab site, and to the Lab's news sources.
+4. Add more pages from `team-business.md` only when there is something to put on them. A one-page site that is current beats six that are not.
+
+Check each quarter that the teams' cost and value add up to the Lab's figure, and the Labs' to the figure on the CCS home page.

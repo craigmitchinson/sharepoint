@@ -16,29 +16,29 @@
   },
   {
    "Title": "Prepare the case, so people decide faster",
-   "Description": "Coming next. Agents on Google Cloud will gather the facts and check them against our own data, so your colleague decides with everything in front of them.",
+   "Description": "Agents built on Google Cloud gather the facts and check them against our own data, so your colleague decides with everything in front of them.",
    "Example": "drafting the case summary for a complaint handler.",
    "Featured": true,
    "SortOrder": 3
+  },
+  {
+   "Title": "Join up systems that do not talk",
+   "Description": "Where a system has an interface we connect to it directly. Where it has none, a digital worker works the screen, so nobody rekeys between the two.",
+   "Example": "passing a new address from one policy system to three others.",
+   "Featured": false,
+   "SortOrder": 4
   },
   {
    "Title": "Reusable services",
    "Description": "We are building business rules as services on Google Cloud, so every platform uses the same logic and a change happens in one place.",
    "Example": "eligibility rules shared by a digital worker, an app and an agent.",
    "Featured": false,
-   "SortOrder": 4
-  },
-  {
-   "Title": "Keep what's live running",
-   "Description": "Our Service Team monitors, fixes and changes everything we build for as long as it runs.",
-   "Example": "updating a digital worker when a system screen changes.",
-   "Featured": false,
    "SortOrder": 5
   },
   {
-   "Title": "Telemetry and journey insight",
-   "Description": "Telemetry from our automations shows how the journeys they support are performing, so we can see where work slows down and improve it.",
-   "Example": "measuring how long transfer requests wait between steps.",
+   "Title": "Keep what is live running",
+   "Description": "Our Service Team monitors, fixes and changes everything we build for as long as it runs. That is why last year’s value is still true this year.",
+   "Example": "updating a digital worker when a system screen changes.",
    "Featured": false,
    "SortOrder": 6
   }
@@ -124,23 +124,18 @@
  "Platforms": [
   {
    "Title": "Blue Prism",
-   "Description": "Digital workers. The bulk of our estate, with seven years of operating discipline behind it.",
+   "Description": "Digital workers, with seven years of operating discipline behind them. For new work, used where a system has no other way in.",
    "Status": "Live"
   },
   {
    "Title": "Power Platform",
-   "Description": "Power Apps, Power Automate, Dataverse and Copilot Studio.",
+   "Description": "Power Apps, Power Automate and Dataverse for colleague-facing apps and workflows.",
    "Status": "Live"
   },
   {
    "Title": "Google Cloud",
-   "Description": "Where we will build agents, workflows and reusable services.",
-   "Status": "Next"
-  },
-  {
-   "Title": "WorkHQ",
-   "Description": "The next generation of Blue Prism. Our services are built so the move is a redeploy, not a rebuild.",
-   "Status": "Next"
+   "Description": "Where our agents, workflows and reusable services run. Python first.",
+   "Status": "Live"
   },
   {
    "Title": "Dynatrace",
@@ -154,13 +149,8 @@
   },
   {
    "Title": "Copilot Studio",
-   "Description": "Conversational agents that answer colleagues and hand the hard cases to people.",
+   "Description": "The question-and-answer agents on these sites.",
    "Status": "Pilot"
-  },
-  {
-   "Title": "Document intelligence",
-   "Description": "Reads forms and letters so the data arrives in the case, not in someone's inbox.",
-   "Status": "Next"
   }
  ],
  "Solutions": [
@@ -493,7 +483,7 @@
    "LabMark": "/sites/ccs/BrandAssets/logos/site-logo-sapphire_300x300.png",
    "LabSite": "/sites/ccs-payments",
    "TeamsCount": 3,
-   "People": 37,
+   "People": 44,
    "SortOrder": 5
   }
  ],
@@ -501,98 +491,110 @@
   {
    "Title": "Monitoring",
    "Lab": "24/7 Customer Support",
-   "Description": "Watches every service and automation, and raises the alarm.",
+   "Description": "Watches every service and automation on the platform, and raises the alarm before customers notice.",
    "TeamMark": "/sites/ccs/BrandAssets/logos/site-logo-ember_300x300.png",
    "TeamSite": "/sites/ccs-support-monitoring",
-   "SortOrder": 1
+   "SortOrder": 1,
+   "People": 18
   },
   {
    "Title": "Incident Response",
    "Lab": "24/7 Customer Support",
-   "Description": "On call around the clock for anything stopping work.",
+   "Description": "On call around the clock for anything stopping colleagues or customers.",
    "TeamMark": "/sites/ccs/BrandAssets/logos/site-logo-ember_300x300.png",
    "TeamSite": "/sites/ccs-support-incidents",
-   "SortOrder": 2
+   "SortOrder": 2,
+   "People": 22
   },
   {
    "Title": "Resilience",
    "Lab": "24/7 Customer Support",
-   "Description": "Recovery plans and testing for critical services.",
+   "Description": "Recovery plans and regular recovery testing for every critical service.",
    "TeamMark": "/sites/ccs/BrandAssets/logos/site-logo-ember_300x300.png",
    "TeamSite": "/sites/ccs-support-resilience",
-   "SortOrder": 3
+   "SortOrder": 3,
+   "People": 11
   },
   {
    "Title": "Release Management",
    "Lab": "24/7 Customer Support",
-   "Description": "Safe changes into production.",
+   "Description": "Safe, scheduled changes into production for every Lab.",
    "TeamMark": "/sites/ccs/BrandAssets/logos/site-logo-ember_300x300.png",
    "TeamSite": "/sites/ccs-support-releases",
-   "SortOrder": 4
+   "SortOrder": 4,
+   "People": 10
   },
   {
    "Title": "Case Tools",
    "Lab": "Colleague Experience",
-   "Description": "The case and claims workspaces colleagues work in.",
+   "Description": "The case and claims workspaces colleagues work in all day.",
    "TeamMark": "/sites/ccs/BrandAssets/logos/site-logo-seafoam_300x300.png",
    "TeamSite": "/sites/ccs-experience-case",
-   "SortOrder": 5
+   "SortOrder": 5,
+   "People": 19
   },
   {
    "Title": "Knowledge",
    "Lab": "Colleague Experience",
-   "Description": "Answers and guidance at the point of need.",
+   "Description": "Answers and guidance at the point of need, kept current.",
    "TeamMark": "/sites/ccs/BrandAssets/logos/site-logo-seafoam_300x300.png",
    "TeamSite": "/sites/ccs-experience-knowledge",
-   "SortOrder": 6
+   "SortOrder": 6,
+   "People": 12
   },
   {
    "Title": "Desktop",
    "Lab": "Colleague Experience",
-   "Description": "The colleague desktop and its integrations.",
+   "Description": "The colleague desktop and the integrations between its tools.",
    "TeamMark": "/sites/ccs/BrandAssets/logos/site-logo-seafoam_300x300.png",
    "TeamSite": "/sites/ccs-experience-desktop",
-   "SortOrder": 7
+   "SortOrder": 7,
+   "People": 13
   },
   {
    "Title": "Automated Services",
    "Lab": "Customer Journey Transformation",
-   "Description": "Digital workers and Power Platform; next, services on Google Cloud.",
+   "Description": "Digital workers and Power Platform apps across Insurance, Pensions and Investments, and the Service Team that keeps them running.",
    "TeamMark": "/sites/ccs/BrandAssets/logos/site-logo-crimson_300x300.png",
    "TeamSite": "/sites/ccs-journeys-services",
-   "SortOrder": 8
+   "SortOrder": 8,
+   "People": 37
   },
   {
    "Title": "Agent Engineering",
    "Lab": "Customer Journey Transformation",
-   "Description": "Builds and shadow-tests the Lab's agents.",
+   "Description": "Builds the Lab’s agents on Google Cloud, and runs shadow testing before any agent touches a customer.",
    "TeamMark": "/sites/ccs/BrandAssets/logos/site-logo-crimson_300x300.png",
    "TeamSite": "/sites/ccs-journeys-agents",
-   "SortOrder": 9
+   "SortOrder": 9,
+   "People": 11
   },
   {
    "Title": "Process Intelligence",
    "Lab": "Customer Journey Transformation",
-   "Description": "Finds the next work worth automating.",
+   "Description": "Task and process mining: finds the next work worth automating and maps it before build starts.",
    "TeamMark": "/sites/ccs/BrandAssets/logos/site-logo-crimson_300x300.png",
    "TeamSite": "/sites/ccs-journeys-intelligence",
-   "SortOrder": 10
+   "SortOrder": 10,
+   "People": 8
   },
   {
    "Title": "Reporting",
    "Lab": "Data",
-   "Description": "The CCS estate model and every dashboard.",
+   "Description": "The CCS estate model, every dashboard and the value statements for each business area.",
    "TeamMark": "/sites/ccs/BrandAssets/logos/site-logo-magenta_300x300.png",
    "TeamSite": "/sites/ccs-data-reporting",
-   "SortOrder": 11
+   "SortOrder": 11,
+   "People": 16
   },
   {
    "Title": "Data Engineering",
    "Lab": "Data",
-   "Description": "The pipelines that feed it.",
+   "Description": "The pipelines that bring run logs, Finance and HR data into one model.",
    "TeamMark": "/sites/ccs/BrandAssets/logos/site-logo-magenta_300x300.png",
    "TeamSite": "/sites/ccs-data-engineering",
-   "SortOrder": 12
+   "SortOrder": 12,
+   "People": 13
   },
   {
    "Title": "Payment Operations",
@@ -600,7 +602,8 @@
    "Description": "Runs the daily payment files for pensions, claims and investments, in and out.",
    "TeamMark": "/sites/ccs/BrandAssets/logos/site-logo-sapphire_300x300.png",
    "TeamSite": "/sites/ccs-payments-operations",
-   "SortOrder": 13
+   "SortOrder": 13,
+   "People": 21
   },
   {
    "Title": "Reconciliation",
@@ -608,7 +611,8 @@
    "Description": "Matches every payment to its record each day, and owns each break until it is cleared.",
    "TeamMark": "/sites/ccs/BrandAssets/logos/site-logo-sapphire_300x300.png",
    "TeamSite": "/sites/ccs-payments-reconciliation",
-   "SortOrder": 14
+   "SortOrder": 14,
+   "People": 14
   },
   {
    "Title": "Payment Controls",
@@ -616,7 +620,8 @@
    "Description": "The checks that stop a wrong or duplicate payment before it leaves.",
    "TeamMark": "/sites/ccs/BrandAssets/logos/site-logo-sapphire_300x300.png",
    "TeamSite": "/sites/ccs-payments-controls",
-   "SortOrder": 15
+   "SortOrder": 15,
+   "People": 9
   }
  ],
  "Tools": [
@@ -628,16 +633,6 @@
     "Customer Journey Transformation"
    ],
    "ToolStatus": "Live",
-   "LicenceOwner": "Technology Platform Lead"
-  },
-  {
-   "Title": "WorkHQ",
-   "Vendor": "SS&C Blue Prism",
-   "Purpose": "The next generation of Blue Prism",
-   "UsedBy": [
-    "Customer Journey Transformation"
-   ],
-   "ToolStatus": "Next",
    "LicenceOwner": "Technology Platform Lead"
   },
   {
@@ -665,7 +660,7 @@
   {
    "Title": "Copilot Studio",
    "Vendor": "Microsoft",
-   "Purpose": "The CCS agent and Lab agents",
+   "Purpose": "The CCS agent on these sites",
    "UsedBy": [
     "Customer Journey Transformation"
    ],
@@ -680,7 +675,7 @@
     "Customer Journey Transformation",
     "Data"
    ],
-   "ToolStatus": "Pilot",
+   "ToolStatus": "Live",
    "LicenceOwner": "Technology Platform Lead"
   },
   {
@@ -931,7 +926,7 @@
  ],
  "Radar": [
   {
-   "Title": "Copilot Studio agents",
+   "Title": "Agents on Google Cloud",
    "Number": 1,
    "Quadrant": "Agents and AI",
    "Ring": "Adopt"
@@ -985,7 +980,7 @@
    "Ring": "Trial"
   },
   {
-   "Title": "WorkHQ",
+   "Title": "Event streaming",
    "Number": 10,
    "Quadrant": "Automation",
    "Ring": "Assess"
@@ -1136,5 +1131,329 @@
    "Shape": "Incremental",
    "Size": "S"
   }
- ]
+ ],
+ "TeamCapabilities": {
+  "Monitoring": [
+   {
+    "Title": "Watch a service for you",
+    "Description": "We agree what good looks like, set the thresholds with you and watch it from day one.",
+    "Example": "a new claims service on Google Cloud.",
+    "Featured": true,
+    "SortOrder": 1
+   },
+   {
+    "Title": "Show you how it is doing",
+    "Description": "Every service has a live health page: is it up, how fast, what depends on it.",
+    "Example": "the health map on your team’s screen.",
+    "Featured": true,
+    "SortOrder": 2
+   },
+   {
+    "Title": "Quieten the noise",
+    "Description": "If your team gets alerts nobody acts on, we tune them or switch them off.",
+    "Example": "a mailbox of overnight warnings.",
+    "Featured": true,
+    "SortOrder": 3
+   }
+  ],
+  "Incident Response": [
+   {
+    "Title": "Fix what has stopped",
+    "Description": "Raise it in ServiceNow and an engineer owns it straight away, day or night.",
+    "Example": "a claims screen that will not load.",
+    "Featured": true,
+    "SortOrder": 1
+   },
+   {
+    "Title": "Keep you told",
+    "Description": "One status page per incident, updated every 30 minutes until it is closed.",
+    "Example": "what to tell your team while it is down.",
+    "Featured": true,
+    "SortOrder": 2
+   },
+   {
+    "Title": "Stop it coming back",
+    "Description": "Every priority 1 is reviewed, and each action has an owner and a check.",
+    "Example": "a run book for a queue that sticks.",
+    "Featured": true,
+    "SortOrder": 3
+   }
+  ],
+  "Resilience": [
+   {
+    "Title": "Write the plan with you",
+    "Description": "We work through what fails, what matters first and who does what.",
+    "Example": "a new payments service.",
+    "Featured": true,
+    "SortOrder": 1
+   },
+   {
+    "Title": "Test it for real",
+    "Description": "We restore the service with you, timed, and show Risk the result.",
+    "Example": "a planned test on a quiet Sunday.",
+    "Featured": true,
+    "SortOrder": 2
+   },
+   {
+    "Title": "Close the gaps",
+    "Description": "Each gap a test finds gets an owner and a date to retest.",
+    "Example": "a step only one person knows.",
+    "Featured": true,
+    "SortOrder": 3
+   }
+  ],
+  "Release Management": [
+   {
+    "Title": "Get your change on the calendar",
+    "Description": "Tell us what is changing and we find the safest slot.",
+    "Example": "a digital worker that needs a new screen.",
+    "Featured": true,
+    "SortOrder": 1
+   },
+   {
+    "Title": "Check it before it goes",
+    "Description": "Tests, approvals and a way back, confirmed before anything moves.",
+    "Example": "a release with a rollback already rehearsed.",
+    "Featured": true,
+    "SortOrder": 2
+   },
+   {
+    "Title": "Protect the busy weeks",
+    "Description": "We hold change when your customers need it most.",
+    "Example": "the tax year end freeze.",
+    "Featured": true,
+    "SortOrder": 3
+   }
+  ],
+  "Case Tools": [
+   {
+    "Title": "Change a workspace",
+    "Description": "A field, a step or a screen that gets in the way.",
+    "Example": "removing a question nobody uses the answer to.",
+    "Featured": true,
+    "SortOrder": 1
+   },
+   {
+    "Title": "Build a new one",
+    "Description": "For work that still lives in email and spreadsheets.",
+    "Example": "a referral queue with owners and ages.",
+    "Featured": true,
+    "SortOrder": 2
+   },
+   {
+    "Title": "Join your team for a day",
+    "Description": "We watch real cases being worked before we design anything.",
+    "Example": "half a day beside a complaints handler.",
+    "Featured": true,
+    "SortOrder": 3
+   }
+  ],
+  "Knowledge": [
+   {
+    "Title": "Fix an article",
+    "Description": "Tell us what is wrong and the owner corrects it within 2 working days.",
+    "Example": "a fee that changed in April.",
+    "Featured": true,
+    "SortOrder": 1
+   },
+   {
+    "Title": "Write the missing one",
+    "Description": "If people search and find nothing, we write it with your expert.",
+    "Example": "what to do when a customer has no passport.",
+    "Featured": true,
+    "SortOrder": 2
+   },
+   {
+    "Title": "Put it where you work",
+    "Description": "Answers appear inside the tool, beside the case.",
+    "Example": "guidance next to the complaint form.",
+    "Featured": true,
+    "SortOrder": 3
+   }
+  ],
+  "Desktop": [
+   {
+    "Title": "Connect two tools",
+    "Description": "So a colleague types a detail once.",
+    "Example": "an address that updates in both systems.",
+    "Featured": true,
+    "SortOrder": 1
+   },
+   {
+    "Title": "Add a tool safely",
+    "Description": "We check it, package it and give it to the people who need it.",
+    "Example": "a specialist calculator for pensions.",
+    "Featured": true,
+    "SortOrder": 2
+   },
+   {
+    "Title": "Sort out a slow morning",
+    "Description": "If starting work takes too long, we find out why.",
+    "Example": "a team whose tools load in the wrong order.",
+    "Featured": true,
+    "SortOrder": 3
+   }
+  ],
+  "Agent Engineering": [
+   {
+    "Title": "Prepare a case",
+    "Description": "Gather the facts, check them, and show where each one came from.",
+    "Example": "a complaint with six years of history.",
+    "Featured": true,
+    "SortOrder": 1
+   },
+   {
+    "Title": "Draft for a person to send",
+    "Description": "A first draft in our tone, never sent without a colleague.",
+    "Example": "a letter explaining a claim outcome.",
+    "Featured": true,
+    "SortOrder": 2
+   },
+   {
+    "Title": "Prove it is safe",
+    "Description": "Every agent runs unseen on real cases first, and we publish the disagreements.",
+    "Example": "four weeks of shadow testing.",
+    "Featured": true,
+    "SortOrder": 3
+   }
+  ],
+  "Process Intelligence": [
+   {
+    "Title": "Study a process",
+    "Description": "Two weeks of real data on how the work is done, with names removed.",
+    "Example": "why a transfer takes 11 days.",
+    "Featured": true,
+    "SortOrder": 1
+   },
+   {
+    "Title": "Draft the map",
+    "Description": "From the conversation that designs a new process.",
+    "Example": "a new vulnerable customer journey.",
+    "Featured": true,
+    "SortOrder": 2
+   },
+   {
+    "Title": "Rank what to do first",
+    "Description": "By volume, effort and risk, so the list makes itself.",
+    "Example": "forty ideas down to five.",
+    "Featured": true,
+    "SortOrder": 3
+   }
+  ],
+  "Reporting": [
+   {
+    "Title": "Answer a question",
+    "Description": "Bring the decision you need to make. It may not need a report at all.",
+    "Example": "should we extend Saturday cover?",
+    "Featured": true,
+    "SortOrder": 1
+   },
+   {
+    "Title": "Build or change a report",
+    "Description": "On the shared model, so it matches everyone else’s.",
+    "Example": "complaint volumes by product.",
+    "Featured": true,
+    "SortOrder": 2
+   },
+   {
+    "Title": "Explain a figure",
+    "Description": "We trace any number to its source with you.",
+    "Example": "why your area’s value fell in June.",
+    "Featured": true,
+    "SortOrder": 3
+   }
+  ],
+  "Data Engineering": [
+   {
+    "Title": "Connect a source",
+    "Description": "We agree who owns it, how often it lands and what a good load looks like.",
+    "Example": "telephony data for the journey view.",
+    "Featured": true,
+    "SortOrder": 1
+   },
+   {
+    "Title": "Fix a refresh",
+    "Description": "Late or wrong, tell us and we will say why.",
+    "Example": "yesterday’s volumes missing at 08:00.",
+    "Featured": true,
+    "SortOrder": 2
+   },
+   {
+    "Title": "Retire an extract",
+    "Description": "If someone downloads the same file each week, we replace it.",
+    "Example": "a Monday spreadsheet.",
+    "Featured": true,
+    "SortOrder": 3
+   }
+  ],
+  "Payment Operations": [
+   {
+    "Title": "Send, recall or trace a payment",
+    "Description": "Give us the reference and we will tell you where it is.",
+    "Example": "a lump sum a customer has not received.",
+    "Featured": true,
+    "SortOrder": 1
+   },
+   {
+    "Title": "Set up a payment type",
+    "Description": "With its calendar, approvals and checks agreed first.",
+    "Example": "a new annuity payment.",
+    "Featured": true,
+    "SortOrder": 2
+   },
+   {
+    "Title": "Plan around the calendar",
+    "Description": "Cut-off times for every payment type, a year ahead.",
+    "Example": "the Christmas payment run.",
+    "Featured": true,
+    "SortOrder": 3
+   }
+  ],
+  "Reconciliation": [
+   {
+    "Title": "Reconcile an account",
+    "Description": "Daily, with the breaks and their ages on one page.",
+    "Example": "a new investment platform account.",
+    "Featured": true,
+    "SortOrder": 1
+   },
+   {
+    "Title": "Take over a spreadsheet",
+    "Description": "If you match by hand, bring it and we will see what can clear itself.",
+    "Example": "a weekly premium check.",
+    "Featured": true,
+    "SortOrder": 2
+   },
+   {
+    "Title": "Explain a break",
+    "Description": "What it is, who owns it and when it will clear.",
+    "Example": "a payment that shows twice.",
+    "Featured": true,
+    "SortOrder": 3
+   }
+  ],
+  "Payment Controls": [
+   {
+    "Title": "Check a payee",
+    "Description": "Details confirmed with the bank before the first payment.",
+    "Example": "a new solicitor on a death claim.",
+    "Featured": true,
+    "SortOrder": 1
+   },
+   {
+    "Title": "Test a control",
+    "Description": "On a real sample, with the result written down.",
+    "Example": "a dual approval you have relied on for years.",
+    "Featured": true,
+    "SortOrder": 2
+   },
+   {
+    "Title": "Design one in",
+    "Description": "For a new payment type, before it goes live.",
+    "Example": "a limit on same-day payments.",
+    "Featured": true,
+    "SortOrder": 3
+   }
+  ]
+ }
 }

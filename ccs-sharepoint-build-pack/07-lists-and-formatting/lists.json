@@ -43,7 +43,8 @@
           ],
           "query": "<OrderBy><FieldRef Name='SortOrder'/></OrderBy>"
         }
-      ]
+      ],
+      "note": "On every team business site. seed.json holds the Automated Services rows under Capabilities and the three rows for each other team under TeamCapabilities."
     },
     {
       "name": "Skills",

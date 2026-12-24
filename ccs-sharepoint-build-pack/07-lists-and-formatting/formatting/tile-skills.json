@@ -53,8 +53,10 @@
                 "style": {
                   "font-size": "26px",
                   "font-weight": "700",
-                  "color": "#CE143D",
                   "line-height": "1"
+                },
+                "attributes": {
+                  "class": "ms-fontColor-themePrimary"
                 }
               },
               {

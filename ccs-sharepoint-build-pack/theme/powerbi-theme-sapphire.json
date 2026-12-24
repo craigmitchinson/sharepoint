@@ -1,23 +1,23 @@
 {
   "name": "CCS Payments",
   "dataColors": [
-    "#1B4FC4",
+    "#2059DC",
     "#7C89A6",
-    "#243B6B",
-    "#5B82E0",
+    "#1D3F9E",
+    "#3B82F6",
     "#DFB866",
-    "#A9BEF1",
+    "#A9CEFD",
     "#ACB5C7",
-    "#143B94"
+    "#0B1738"
   ],
   "background": "#FFFFFF",
   "foreground": "#252423",
-  "tableAccent": "#1B4FC4",
+  "tableAccent": "#2059DC",
   "good": "#39682E",
   "neutral": "#7C89A6",
-  "bad": "#143B94",
-  "maximum": "#1B4FC4",
-  "center": "#A9BEF1",
+  "bad": "#1D3F9E",
+  "maximum": "#2059DC",
+  "center": "#A9CEFD",
   "minimum": "#FFFFFF",
   "null": "#EDEBE9",
   "textClasses": {

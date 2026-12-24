@@ -84,7 +84,7 @@ Page sizes: a chart that sits in a half-width column (two-column section) is bui
 
 1. Add Deneb from AppSource (certified). Your Power BI admin must allow it (see `02-access-and-permissions.md`).
 2. Add a Deneb visual, add the fields named in the spec's `description`, open the editor, choose Vega-Lite, and paste the spec from `deneb/specs/`.
-3. In the Config tab, paste the config for the report's site: `deneb/ccs-config-{site}.json` (platform-navy, automated-operations, 24x7-services, colleague-tooling, data-and-insights, frontier). It holds every colour, font and style.
+3. In the Config tab, paste the config for the report's site: `deneb/ccs-config-{site}.json` (platform, ember, seafoam, crimson, magenta, sapphire, frontier). It holds every colour, font and style.
 4. The specs are drawn in Customer Journey Transformation crimson. For another site, replace the five accent values in the spec before pasting:
 
 | Crimson in the spec | Platform navy | 24/7 Customer Support | Colleague Experience | Data | Frontier |

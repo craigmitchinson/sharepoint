@@ -29,9 +29,10 @@
           "font-size": "12px",
           "font-weight": "600",
           "padding": "2px 8px",
-          "background-color": "#F6D5DC",
-          "color": "#A11030",
           "border-radius": "2px"
+        },
+        "attributes": {
+          "class": "ms-bgColor-themeLighter ms-fontColor-themeDark"
         }
       },
       {
@@ -83,16 +84,17 @@
             "elmType": "div",
             "style": {
               "flex": "1",
-              "padding": "12px",
-              "background-color": "#CE143D"
+              "padding": "12px"
             },
             "children": [
               {
                 "elmType": "div",
                 "txtContent": "After",
                 "style": {
-                  "font-size": "12px",
-                  "color": "#F6D5DC"
+                  "font-size": "12px"
+                },
+                "attributes": {
+                  "class": "ms-fontColor-themeLighter"
                 }
               },
               {
@@ -104,7 +106,10 @@
                   "color": "#FFFFFF"
                 }
               }
-            ]
+            ],
+            "attributes": {
+              "class": "ms-bgColor-themePrimary"
+            }
           }
         ]
       },

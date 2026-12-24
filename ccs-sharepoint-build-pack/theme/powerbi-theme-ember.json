@@ -1,23 +1,23 @@
 {
   "name": "CCS 24/7 Customer Support",
   "dataColors": [
-    "#C8401A",
+    "#C2410F",
     "#7C89A6",
-    "#243B6B",
-    "#E4734C",
+    "#9A2F0C",
+    "#F47A3C",
     "#DFB866",
-    "#F4B9A3",
+    "#FFC394",
     "#ACB5C7",
-    "#8A2A0E"
+    "#2A0A08"
   ],
   "background": "#FFFFFF",
   "foreground": "#252423",
-  "tableAccent": "#C8401A",
+  "tableAccent": "#C2410F",
   "good": "#39682E",
   "neutral": "#7C89A6",
-  "bad": "#8A2A0E",
-  "maximum": "#C8401A",
-  "center": "#F4B9A3",
+  "bad": "#9A2F0C",
+  "maximum": "#C2410F",
+  "center": "#FFC394",
   "minimum": "#FFFFFF",
   "null": "#EDEBE9",
   "textClasses": {

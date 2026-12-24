@@ -1,23 +1,23 @@
 {
   "name": "CCS Data",
   "dataColors": [
-    "#A6168F",
+    "#B8166F",
     "#7C89A6",
-    "#243B6B",
-    "#CB57B7",
+    "#8A0F55",
+    "#E0449A",
     "#DFB866",
-    "#E3A6D8",
+    "#F9B0D5",
     "#ACB5C7",
-    "#7D106B"
+    "#3A0624"
   ],
   "background": "#FFFFFF",
   "foreground": "#252423",
-  "tableAccent": "#A6168F",
+  "tableAccent": "#B8166F",
   "good": "#39682E",
   "neutral": "#7C89A6",
-  "bad": "#7D106B",
-  "maximum": "#A6168F",
-  "center": "#E3A6D8",
+  "bad": "#8A0F55",
+  "maximum": "#B8166F",
+  "center": "#F9B0D5",
   "minimum": "#FFFFFF",
   "null": "#EDEBE9",
   "textClasses": {

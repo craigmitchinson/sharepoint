@@ -6,7 +6,7 @@ CCS is an ordinary communication site at the top. No site is registered as a hub
 
 | Level | Site | Address | Links back to | Theme |
 |---|---|---|---|---|
-| Platform | Colleague & Customer Service | `/sites/ccs` | (top) | CCS platform (navy) |
+| Platform | Colleague & Customer Service | `/sites/ccs` | (top) | CCS platform (green) |
 | Lab | 24/7 Customer Support Lab | `/sites/ccs-support` | CCS, from its CCS menu | ember |
 | Lab | Colleague Experience Lab | `/sites/ccs-experience` | CCS, from its CCS menu | seafoam |
 | Lab | Customer Journey Transformation Lab | `/sites/ccs-journeys` | CCS, from its CCS menu | crimson |
@@ -49,7 +49,7 @@ Front door, Trust and controls, How we count value and Find a solution exist onl
 | CCS | Tools | `/sites/ccs/Lists/Tools` | Every tool and partner, who uses it, its status and licence owner |
 | CCS | Stories, Quotes | `/sites/ccs/Lists/Stories`, `/Lists/Quotes` | Outcome stories and quotes, tagged by Lab and team |
 | CCS | BrandAssets | `/sites/ccs/BrandAssets` | Organisation assets library: every file in `assets/` |
-| Each Lab hub | Programme | `/sites/ccs-{lab}/Lists/Programme` | The Lab's programme, by stage (Sense, Understand, Act, Prove) and state |
+| Each Lab site | Programme | `/sites/ccs-{lab}/Lists/Programme` | The Lab's programme, by stage (Sense, Understand, Act, Prove) and state |
 | Frontier | Ideas | `/sites/ccs-frontier/Lists/Ideas` | Ideas from any colleague, with likes |
 | Frontier | Experiments | `/sites/ccs-frontier/Lists/Experiments` | Each experiment by stage (Explore, Test, Decide, Handed over, Stopped) |
 | Frontier | Radar | `/sites/ccs-frontier/Lists/Radar` | The technology radar's entries |
@@ -107,7 +107,7 @@ Documents/
 | Thing | Pattern | Example |
 |---|---|---|
 | Site title | Plain name | Automated Services |
-| Lab hub title | Lab name + "Lab" | Customer Journey Transformation Lab |
+| Lab site title | Lab name + "Lab" | Customer Journey Transformation Lab |
 | Private site title | Plain name + "Team" | Automated Services Team |
 | Page file name | lower case, hyphens | `what-we-deliver.aspx` |
 | List | Singular or plural noun, no spaces | `Solutions`, `Requests`, `Programme` |

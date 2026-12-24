@@ -6,7 +6,7 @@ The addresses below are suggestions. A site address is fixed when the site is cr
 
 | Site | Type | Title | Address | Theme | Description |
 |---|---|---|---|---|---|
-| CCS platform | Communication | Colleague & Customer Service | `/sites/ccs` | CCS platform (navy) | The automation, tools and insight behind our colleagues and customers. One front door to every Lab and team. |
+| CCS platform | Communication | Colleague & Customer Service | `/sites/ccs` | CCS platform (green) | The automation, tools and insight behind our colleagues and customers. One front door to every Lab and team. |
 | Lab | Communication | 24/7 Customer Support Lab | `/sites/ccs-support` | CCS 24/7 Customer Support (ember) | Keeps every CCS service running around the clock: monitoring, incident response, resilience and safe releases. |
 | Lab | Communication | Colleague Experience Lab | `/sites/ccs-experience` | CCS Colleague Experience (seafoam) | The tools colleagues use every day: case and claims workspaces, knowledge, and the desktop that joins them up. |
 | Lab | Communication | Customer Journey Transformation Lab | `/sites/ccs-journeys` | CCS Customer Journey Transformation (crimson) | Digital workers, apps and agents that take routine work off colleagues, so time goes on decisions and customers. |

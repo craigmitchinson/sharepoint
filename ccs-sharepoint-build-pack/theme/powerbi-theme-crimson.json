@@ -1,23 +1,23 @@
 {
   "name": "CCS Customer Journey Transformation",
   "dataColors": [
-    "#CE143D",
+    "#C91F37",
     "#7C89A6",
-    "#243B6B",
-    "#E2728B",
+    "#A11030",
+    "#FF4D6D",
     "#DFB866",
-    "#ECA6B5",
+    "#FFB3C3",
     "#ACB5C7",
-    "#A11030"
+    "#4A0812"
   ],
   "background": "#FFFFFF",
   "foreground": "#252423",
-  "tableAccent": "#CE143D",
+  "tableAccent": "#C91F37",
   "good": "#39682E",
   "neutral": "#7C89A6",
   "bad": "#8F3A0E",
-  "maximum": "#CE143D",
-  "center": "#ECA6B5",
+  "maximum": "#C91F37",
+  "center": "#FFB3C3",
   "minimum": "#FFFFFF",
   "null": "#EDEBE9",
   "textClasses": {

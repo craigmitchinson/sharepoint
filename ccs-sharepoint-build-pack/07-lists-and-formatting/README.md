@@ -7,8 +7,8 @@
 | Site | Lists |
 |---|---|
 | CCS (`/sites/ccs`), once for the whole platform | Solutions, Requests, Contacts, Stories, Quotes, Labs, Teams, Tools |
-| Each Lab hub | Programme |
-| Customer Journey Transformation Lab hub | LabInvestigations (shown on the team's Our Lab work page) |
+| Each Lab site | Programme |
+| Automated Services Team private site | LabInvestigations |
 | Frontier (`/sites/ccs-frontier`) | Ideas, Experiments, Radar, and the Methods toolkit library |
 | Each team business site | Capabilities, Skills, Platforms, and the Evidence library |
 | Each team private site | Portfolio, ToilLedger, Learning, CapabilityGaps |

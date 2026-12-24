@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<title>Frontier Studio</title>
+<meta name="claude:search" content="An idea studio for the Frontier innovation forum. Colleagues suggest ideas in one sentence, give votes, compare two ideas head to head, and see who suggested and delivered each one, which Lab owns it and what it is worth. Ideas are circles on a floor that rearranges by problem, stage, Lab or worth. An idea board, suggestion box and innovation pipeline.">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="icon" href="img/frontier-mark.svg">
+<link rel="stylesheet" href="css/tokens.css">
+<link rel="stylesheet" href="css/studio.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to the ideas</a>
+<header class="top">
+  <a class="brand" href="#floor"><img src="img/frontier-mark.svg" alt="" width="24" height="38"><span>Frontier Studio</span></a>
+  <nav aria-label="Studio">
+    <a href="#floor" data-nav="floor">The floor</a>
+    <a href="#head-to-head" data-nav="head-to-head">Head to head</a>
+    <a href="#delivered" data-nav="delivered">Delivered</a>
+    <a href="#desk" data-nav="desk">Frontier desk</a>
+  </nav>
+  <div class="budget" id="budget" role="status" aria-live="polite"></div>
+  <a class="btn" href="#suggest" id="go-suggest">Suggest an idea</a>
+</header>
+<div class="stagewrap">
+  <main id="main" tabindex="-1"></main>
+  <aside id="drawer" class="drawer" aria-label="Idea" hidden></aside>
+</div>
+<div id="toast" class="toast" role="status" aria-live="polite"></div>
+<script src="js/data.js"></script>
+<script src="js/store.js"></script>
+<script src="js/studio.js"></script>
+</body>
+</html>

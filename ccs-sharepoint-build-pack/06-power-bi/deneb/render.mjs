@@ -1,6 +1,6 @@
 import * as vl from 'vega-lite'; import * as vega from 'vega'; import fs from 'fs';
 vega.expressionFunction('pbiFormat', (v, f) => { if (f.includes(',,')) return '£' + (v / 1e6).toFixed(1) + 'm'; return '£' + Math.round(v).toLocaleString('en-GB'); });
-const cfg = JSON.parse(fs.readFileSync(process.argv[2] || 'ccs-config-automated-operations.json'));
+const cfg = JSON.parse(fs.readFileSync(process.argv[2] || 'ccs-config-crimson.json'));
 const size = { 'kpi-card': [300, 150], 'gate-pipeline': [1240, 140], 'weekly-target-columns': [600, 300], 'technology-radar': [760, 440] };
 fs.mkdirSync('previews', { recursive: true });
 for (const f of fs.readdirSync('specs')) {

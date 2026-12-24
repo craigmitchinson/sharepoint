@@ -1,6 +1,6 @@
 # Access and permissions
 
-> **December 2026.** The estate is being built by a site owner with no admin help, so `01a-build-without-admin.md` and `05-page-build-sheets/` are the working instructions and take precedence over this file. There are no hubs, no tenant themes and no provisioning scripts in that route. Labs are now 24/7 Customer Support (ember), Colleague Experience (seafoam), Customer Journey Transformation (crimson), Data (magenta) and Payments (sapphire). Ember, seafoam, magenta and sapphire are provisional colours until the final Lab marks arrive.
+> The site-owner route needs none of the admin requests at the end of this file. They are here for Power BI, the agent and flows, which do need other teams.
 
 Access goes wrong when people are added one by one. Everything here is granted to groups, and every group has a named owner. Use Entra security groups for read access and Microsoft 365 groups only where a site is connected to Teams.
 
@@ -42,7 +42,7 @@ Every site has at least two owners, so access requests never wait for one person
 | List | Location | Rule |
 |---|---|---|
 | Solutions catalogue | `/sites/ccs/Lists/Solutions` | Readable by `CCS-AllColleagues` (the agent and the team sites depend on it). Editable by `CCS-ProductOwners` and Lab editors. |
-| Requests | `/sites/ccs/Lists/Requests` | Item-level permissions: read and edit own items only. `CCS-ProductOwners` get Edit on the list and see everything. Set with the provisioning script; check in List settings, Advanced settings. |
+| Requests | `/sites/ccs/Lists/Requests` | Item-level permissions: read and edit own items only. `CCS-ProductOwners` get Edit on the list and see everything. Set in List settings, Advanced settings. |
 | Teams, Tools, Labs | `/sites/ccs/Lists/...` | Readable by `CCS-AllColleagues` (every colleague reads them on the CCS site). Editable by `CCS-Platform-Editors`; each Lab Product Owner keeps their Lab's rows current. |
 | Ideas | `/sites/ccs-frontier/Lists/Ideas` | Break inheritance on this list only: `CCS-AllColleagues` Contribute, so anyone can raise an idea and like others. Frontier editors manage Status. |
 | Experiments, Radar | `/sites/ccs-frontier/Lists/...` | Readable by all; editable by `CCS-Frontier-Editors`. |
@@ -74,8 +74,6 @@ Microsoft 365 E7 includes Power BI Pro for everyone, so viewing works without ca
 Copy these requests into your service desk tool. Each names exactly what is needed so it isn't bounced back.
 
 **SharePoint admin**
-> Please register /sites/ccs (Colleague & Customer Service) as a hub site, and register /sites/ccs-support, /sites/ccs-journeys, /sites/ccs-experience and /sites/ccs-data as hub sites joined to it. Please associate /sites/ccs-frontier with the CCS hub. Please register /sites/ccs/BrandAssets as an organisation assets library (image type) and add the six tenant themes in the attached JSON files, named as the files are ("CCS platform-navy" and so on). Please add app.powerbi.com to HTML Field Security on these sites so the Embed web part can show Power BI. Owners as in the attached table.
-
 > Please run the oversharing report for the CCS sites and enable Restricted Content Discovery on any site that should not appear in Copilot answers, before we publish our agent.
 
 **Entra (identity) admin**
@@ -100,7 +98,6 @@ Copy these requests into your service desk tool. Each names exactly what is need
 | Power BI web part shows "You don't have access" | Viewer is not in the app audience | Add the group to the app audience, then republish the app |
 | Power BI web part shows the wrong area's figures | RLS role mapping or group membership | Check the person's `CCS-Area-*` membership and the role mapping in the semantic model |
 | Power BI web part is blank for everyone | Report moved or the embed link points at Dev | Re-pick the report from the production workspace in the web part |
-| An Embed web part showing Power BI says the content can't be shown | `app.powerbi.com` isn't allowed on that site | Site settings, HTML Field Security, add `app.powerbi.com` |
 | Someone sees other people's requests | Item-level permission was reset | List settings, Advanced settings: Read access "Read items that were created by the user" |
 | The agent says it has no information | The source isn't readable by that person, or isn't indexed yet | Check permissions; allow up to 24 hours after adding new content |
 | A flow stopped | It was owned by a person who left | Move it to the service account with connection references |

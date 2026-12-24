@@ -1,6 +1,6 @@
 # Building without admin rights
 
-Use this instead of steps 1 to 3 of `01-build-guide.md` when you can create sites and own them, but can't get a SharePoint, Entra or Power Platform admin. Everything here is done in the browser as a site owner. The page build sheets, list definitions, formatting JSON, assets and Deneb specs are unchanged.
+Use this to build as a site owner, with no SharePoint admin.
 
 ## What changes
 
@@ -25,19 +25,19 @@ In the theme designer, add the colours below with + Add color (custom colour, ty
 
 | Theme name | Colours to add | Combinations (background / accent) |
 |---|---|---|
-| CCS platform | #243B6B, #15223E, #D8DCE4, #ACB5C7 | #FFFFFF / #243B6B · #D8DCE4 / #243B6B · #243B6B / #FFFFFF · #15223E / #ACB5C7 |
-| CCS 24/7 Customer Support | #C8401A, #24100C, #FCEBE4, #F4B9A3 | #FFFFFF / #C8401A · #FCEBE4 / #8A2A0E · #C8401A / #FFFFFF · #24100C / #F4B9A3 |
-| CCS Colleague Experience | #0B7A69, #06382F, #E0F4EF, #9FDCCE | #FFFFFF / #0B7A69 · #E0F4EF / #085C4F · #0B7A69 / #FFFFFF · #06382F / #9FDCCE |
-| CCS Customer Journey Transformation | #CE143D, #4A0816, #FBE7EB, #ECA6B5 | #FFFFFF / #CE143D · #FBE7EB / #A11030 · #CE143D / #FFFFFF · #4A0816 / #ECA6B5 |
-| CCS Data | #A6168F, #3F0836, #F8E4F4, #E3A6D8 | #FFFFFF / #A6168F · #F8E4F4 / #7D106B · #A6168F / #FFFFFF · #3F0836 / #E3A6D8 |
-| CCS Payments | #1B4FC4, #0A1F52, #E3EAFB, #A9BEF1 | #FFFFFF / #1B4FC4 · #E3EAFB / #143B94 · #1B4FC4 / #FFFFFF · #0A1F52 / #A9BEF1 |
-| CCS Frontier | #4F2391, #1E0D3D, #EDE6F7, #D3C3EE | #FFFFFF / #4F2391 · #EDE6F7 / #4F2391 · #4F2391 / #FFFFFF · #1E0D3D / #BBA3EA |
+| CCS platform | #006A4D, #01291C, #E3F5EC, #A5E8C6 | #FFFFFF / #006A4D · #E3F5EC / #024731 · #006A4D / #FFFFFF · #01291C / #A5E8C6 |
+| CCS 24/7 Customer Support | #C2410F, #2A0A08, #FFF0E5, #FFC394 | #FFFFFF / #C2410F · #FFF0E5 / #9A2F0C · #C2410F / #FFFFFF · #2A0A08 / #FFC394 |
+| CCS Colleague Experience | #0A6E8C, #052A45, #E2F6F7, #9FE3EA | #FFFFFF / #0A6E8C · #E2F6F7 / #07536B · #0A6E8C / #FFFFFF · #052A45 / #9FE3EA |
+| CCS Customer Journey Transformation | #C91F37, #4A0812, #FDEAEE, #FFB3C3 | #FFFFFF / #C91F37 · #FDEAEE / #A11030 · #C91F37 / #FFFFFF · #4A0812 / #FFB3C3 |
+| CCS Data | #B8166F, #3A0624, #FCEAF4, #F9B0D5 | #FFFFFF / #B8166F · #FCEAF4 / #8A0F55 · #B8166F / #FFFFFF · #3A0624 / #F9B0D5 |
+| CCS Payments | #2059DC, #0B1738, #E8F0FE, #A9CEFD | #FFFFFF / #2059DC · #E8F0FE / #1D3F9E · #2059DC / #FFFFFF · #0B1738 / #A9CEFD |
+| CCS Frontier | #4F2391, #1E0D3D, #EDE6F7, #D3C3EE | #FFFFFF / #4F2391 · #EDE6F7 / #2E1458 · #4F2391 / #FFFFFF · #1E0D3D / #D3C3EE |
 
 The first colour is the primary (buttons, links, active navigation). The combinations become the section backgrounds you pick when editing a page: white, Soft (light tint), Strong (primary) and Dark (the title-image ground). Where the page build sheets say Neutral, use the grey section background if the theme still offers it, or white.
 
 If the designer won't take a value as typed, use the nearest it offers for that slot; the card, pill and chart colours come from the formatting JSON and Deneb config, so they stay exact regardless.
 
-Fallback with no site branding: the closest Microsoft themes are Cobalt (CCS), Red, Orange, Blue, Teal and Purple. Avoid Dark Blue and Dark Teal, which give the whole site a dark background.
+Fallback with no site branding: the closest Microsoft themes are Green (CCS), Orange (24/7 Customer Support), Teal (Colleague Experience), Red (Customer Journey Transformation), Purple (Frontier) and Blue (Payments). Data has no close match, so use Purple there too.
 
 Then, on every site: Change the look, Header: Compact, site title on, logo and thumbnail from `assets/logos` (Lab sites use their Lab mark, Frontier its own logo, CCS the platform logo). Footer: on, logo `footer-logo-ccs-platform-dark_300x300.png`. Navigation: Horizontal, Mega menu on.
 

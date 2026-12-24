@@ -156,7 +156,7 @@
  ],
  "Radar": [
   {
-   "Title": "Copilot Studio agents",
+   "Title": "Agents on Google Cloud",
    "Number": 1,
    "Quadrant": "Agents and AI",
    "Ring": "Adopt"
@@ -210,7 +210,7 @@
    "Ring": "Trial"
   },
   {
-   "Title": "WorkHQ",
+   "Title": "Event streaming",
    "Number": 10,
    "Quadrant": "Automation",
    "Ring": "Assess"

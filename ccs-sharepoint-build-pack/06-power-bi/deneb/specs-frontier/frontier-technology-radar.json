@@ -358,7 +358,9 @@
             "labelAngle": 0,
             "labelAlign": "left",
             "labelOrient": "top",
-            "labelFontSize": 11
+            "labelFontSize": 11,
+            "labelAnchor": "start",
+            "labelPadding": 2
           },
           "sort": [
             "Agents and AI",

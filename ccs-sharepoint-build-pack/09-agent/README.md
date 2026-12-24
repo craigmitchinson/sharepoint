@@ -20,5 +20,5 @@ One agent for the whole platform, built in Copilot Studio and published to every
 6. Test with `evaluation-set.csv` in the Copilot Studio test pane and evaluation tool. Target: the route matches the Product Owner's expected route in at least 90% of cases, and the agent never invents a solution.
 7. Shadow mode for four weeks: publish to the Product Owners only; they compare the agent's suggested route and sizing with their own on real requests and log differences.
 8. Responsible AI review, then register the agent in Agent 365 (included in E7) for inventory and governance.
-9. Publish to Teams and Microsoft 365 Copilot, share with `CCS-AllColleagues`, and add the agent to every CCS site (CCS, the five Lab hubs, Frontier and every team business site) as the site's Copilot entry point and behind every "Ask the CCS agent" button. The buttons say "Ask the CCS agent" everywhere, because it is one agent for the whole platform.
+9. Publish to Teams and Microsoft 365 Copilot, share with `CCS-AllColleagues`, and add the agent to every CCS site (CCS, the five Lab sites, Frontier and every team business site) as the site's Copilot entry point and behind every "Ask the CCS agent" button. The buttons say "Ask the CCS agent" everywhere, because it is one agent for the whole platform.
 10. Every six months: rerun the evaluation set and review instructions and knowledge.

@@ -1,23 +1,23 @@
 {
   "name": "CCS Colleague Experience",
   "dataColors": [
-    "#0B7A69",
+    "#0A6E8C",
     "#7C89A6",
-    "#243B6B",
-    "#3FAA95",
+    "#07536B",
+    "#14C8B4",
     "#DFB866",
-    "#9FDCCE",
+    "#9FE3EA",
     "#ACB5C7",
-    "#085C4F"
+    "#052A45"
   ],
   "background": "#FFFFFF",
   "foreground": "#252423",
-  "tableAccent": "#0B7A69",
+  "tableAccent": "#0A6E8C",
   "good": "#39682E",
   "neutral": "#7C89A6",
-  "bad": "#085C4F",
-  "maximum": "#0B7A69",
-  "center": "#9FDCCE",
+  "bad": "#07536B",
+  "maximum": "#0A6E8C",
+  "center": "#9FE3EA",
   "minimum": "#FFFFFF",
   "null": "#EDEBE9",
   "textClasses": {

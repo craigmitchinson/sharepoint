@@ -26,9 +26,11 @@
         "style": {
           "width": "36px",
           "height": "4px",
-          "background-color": "#CE143D",
           "margin-bottom": "12px",
           "flex-shrink": "0"
+        },
+        "attributes": {
+          "class": "ms-bgColor-themePrimary"
         }
       },
       {

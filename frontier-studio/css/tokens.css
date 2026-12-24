@@ -1,0 +1,30 @@
+/* Frontier Studio: design tokens. This is the only file to change to apply your own design system.
+   Nothing in studio.css or studio.js names a colour, a font or a corner radius directly. */
+:root{
+  color-scheme:light dark;
+  --font:"Segoe UI Variable Text","Segoe UI",system-ui,-apple-system,"Helvetica Neue",sans-serif;
+  --font-display:"Segoe UI Variable Display","Segoe UI",system-ui,-apple-system,"Helvetica Neue",sans-serif;
+  --bg:light-dark(#ffffff,#101012);          /* page */
+  --surface:light-dark(#f4f4f2,#1a1a1d);     /* the floor, quiet panels */
+  --raised:light-dark(#ffffff,#232327);      /* drawer, cards, menus */
+  --ink:light-dark(#151517,#f3f3f1);         /* text */
+  --muted:light-dark(#5c5c61,#a9a9ae);       /* secondary text */
+  --line:light-dark(#dcdcd8,#37373c);        /* rules and borders */
+  --action:light-dark(#151517,#f3f3f1);      /* main button, selected state */
+  --on-action:light-dark(#ffffff,#101012);
+  --focus:light-dark(#4f2391,#d3b8ff);
+  --good:light-dark(#1c6b3a,#7fd6a0);
+  --warn:light-dark(#8f3a0e,#ffb489);
+  /* the six kinds of problem: a tint for ideas in progress, a solid for delivered ones, text for each */
+  --p1:light-dark(#ffd9c2,#5a2a12); --p1-solid:light-dark(#b8450f,#ff9d66);
+  --p2:light-dark(#ffe9a8,#4d3c05); --p2-solid:light-dark(#7a5c00,#f2cc4d);
+  --p3:light-dark(#cdeccf,#173f22); --p3-solid:light-dark(#1f6f34,#7fd694);
+  --p4:light-dark(#c4e8f0,#0e3f4c); --p4-solid:light-dark(#0b6478,#6fd0e6);
+  --p5:light-dark(#d5dcff,#26306b); --p5-solid:light-dark(#3546b8,#a3b0ff);
+  --p6:light-dark(#f3d2ea,#55214a); --p6-solid:light-dark(#92307c,#f29bdc);
+  --radius:10px; --radius-s:6px;
+  --shadow:0 18px 50px light-dark(rgba(20,20,25,.18),rgba(0,0,0,.6));
+  --move:.75s cubic-bezier(.22,.9,.25,1);    /* how the floor rearranges itself */
+}
+:root[data-theme=light]{color-scheme:light}
+:root[data-theme=dark]{color-scheme:dark}
